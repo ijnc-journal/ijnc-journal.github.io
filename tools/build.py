@@ -462,6 +462,8 @@ def main():
     shutil.copytree(ASSETS, DOCS / "assets", dirs_exist_ok=True)
     if (WEB / "files").is_dir():  # downloadable files (e.g. style files)
         shutil.copytree(WEB / "files", DOCS / "files", dirs_exist_ok=True)
+    if (WEB / "static").is_dir():  # files served as-is at the site root (e.g. Search Console verification)
+        shutil.copytree(WEB / "static", DOCS, dirs_exist_ok=True)
 
     page_home(issues)
     page_archive(issues)
