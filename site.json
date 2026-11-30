@@ -31,7 +31,7 @@
            ["editorial-team", "/editorial-team/"]],
  "home": {
   "cover": {"file": "cover.png", "width": 150, "height": 212},
-  "intro": "IJNC is a biannual, open access journal that publishes peer-reviewed articles in all areas of networking and computing. Issues appear in January and July in both print and online versions.",
+  "intro": "IJNC is a biannual, open access journal that publishes peer-reviewed articles in all areas of networking and computing. Issues are published online in January and July.",
   "facts_extra": "Archived in <a href=\"https://www.jstage.jst.go.jp/browse/ijnc/\">J-STAGE</a>",
   "buttons": [["Submit a paper", "/submission/"], ["Browse all issues", "/issues/"]],
   "description": "International Journal of Networking and Computing (IJNC): a biannual open access journal on networking and computing."
