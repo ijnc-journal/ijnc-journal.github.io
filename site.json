@@ -1,0 +1,39 @@
+{
+ "title": "International Journal of Networking and Computing",
+ "abbrev": "IJNC",
+ "issn": [["Print", "2185-2839"], ["Online", "2185-2847"]],
+ "publisher": "Department of Information Engineering, Hiroshima University",
+ "address": "Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan",
+ "months": {"1": "January", "2": "July"},
+
+ "github_url": "https://ijnc-journal.github.io",
+ "github_base": "",
+ "legacy_domain": "www.ijnc.org",
+ "redirect_dir": "ijnc-redirect",
+ "ojs_path": "/index.php/ijnc",
+ "legacy_pages": {
+  "about": "/about/",
+  "about/editorialTeam": "/editorial-team/",
+  "about/submissions": "/submission/",
+  "about/contact": "/about/",
+  "about/editorialPolicies": "/about/",
+  "pages/view/submission": "/submission/",
+  "pages/view/online_ordering": "/submission/",
+  "pages/view/indexing": "/indexing/",
+  "pages/view/links": "/indexing/"
+ },
+
+ "logo": {"file": "ijnc.png", "width": 116, "height": 59},
+ "nav": [["Home", "/"], ["Current", "/current/"], ["Archives", "/issues/"], ["About", "/about/"],
+         ["Editorial Team", "/editorial-team/"], ["Submission", "/submission/"],
+         ["Indexing", "/indexing/"], ["Search", "/search/"]],
+ "pages": [["about", "/about/"], ["submission", "/submission/"], ["indexing", "/indexing/"],
+           ["editorial-team", "/editorial-team/"]],
+ "home": {
+  "cover": {"file": "cover.png", "width": 150, "height": 212},
+  "intro": "IJNC is a biannual, open access journal that publishes peer-reviewed articles in all areas of networking and computing. Issues appear in January and July in both print and online versions.",
+  "facts_extra": "Archived in <a href=\"https://www.jstage.jst.go.jp/browse/ijnc/\">J-STAGE</a>",
+  "buttons": [["Submit a paper", "/submission/"], ["Browse all issues", "/issues/"]],
+  "description": "International Journal of Networking and Computing (IJNC): a biannual open access journal on networking and computing."
+ }
+}

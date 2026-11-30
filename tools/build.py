@@ -1,13 +1,14 @@
-"""Generate the static IJNC site from data/.
+"""Generate a static journal site from data/ (journal-specific settings: site.json).
 
+  site.json            journal name, ISSN, URLs, navigation, home-page text, theme
   data/articles.json   issues + articles (source of truth; PDFs live in docs/pdf/)
-  data/pages/*.html    fixed pages (first line: <!-- title: ... -->)
+  data/pages/*.html    fixed pages (first line: <!-- title: ... -->), listed in site.json "pages"
   data/editorial.json  editorial board (optional)
 
 Outputs
-  docs/                 the journal site, served at GITHUB_URL + GITHUB_BASE (GitHub Pages, branch main, /docs)
-  ../ijnc-redirect/     redirect-only site for the legacy domain (separate repository, custom domain
-                        LEGACY_DOMAIN): old OJS URLs and every page path -> the same page on GitHub Pages
+  docs/                 the journal site, served at github_url + github_base (GitHub Pages, branch main, /docs)
+  ../<redirect_dir>/    redirect-only site for the legacy domain (separate repository, custom domain
+                        legacy_domain): old OJS URLs and every page path -> the same page on GitHub Pages
 
 Run:  python -I tools/build.py      then preview:  python -m http.server -d docs 8000
 """
@@ -17,28 +18,29 @@ from pathlib import Path
 WEB = Path(__file__).resolve().parent.parent
 DATA, DOCS = WEB / "data", WEB / "docs"
 ASSETS = WEB / "assets"
+CFG = json.loads((WEB / "site.json").read_text(encoding="utf-8"))
 
 # --- where the site is served ---------------------------------------------------
-#   organization/user site (repo "<name>.github.io") -> GITHUB_URL = "https://<name>.github.io", GITHUB_BASE = ""
-#   project site           (repo "ijnc-web")         -> GITHUB_URL = "https://<name>.github.io", GITHUB_BASE = "/ijnc-web"
-GITHUB_URL = "https://ijnc-journal.github.io"   # GitHub organization "ijnc-journal"
-GITHUB_BASE = ""
-# Legacy domain kept only to redirect old links. Set to None once the domain is retired
-# (then also delete the ijnc-redirect repository).
-LEGACY_DOMAIN = "www.ijnc.org"
-REDIRECT_OUT = WEB.parent / "ijnc-redirect"
+#   organization site (repo "<org>.github.io") -> github_url "https://<org>.github.io", github_base ""
+#   project site      (repo "<name>")          -> github_url "https://<org>.github.io", github_base "/<name>"
+GITHUB_URL = CFG["github_url"]
+GITHUB_BASE = CFG.get("github_base", "")
+# Legacy domain kept only to redirect old links; null once the domain is retired
+# (then also delete the redirect repository).
+LEGACY_DOMAIN = CFG.get("legacy_domain")
+REDIRECT_OUT = WEB.parent / CFG.get("redirect_dir", "redirect")
 
 SITE_URL = GITHUB_URL       # canonical origin
 BASE = GITHUB_BASE          # path prefix of every link
-JOURNAL = "International Journal of Networking and Computing"
-ISSN_PRINT, ISSN_ONLINE = "2185-2839", "2185-2847"
-PUBLISHER = "Department of Information Engineering, Hiroshima University"
-OJS = "/index.php/ijnc"             # legacy OJS base path (redirected by the legacy-domain site)
-
-MONTH = {1: "January", 2: "July"}
-NAV = [("Home", "/"), ("Current", "/current/"), ("Archives", "/issues/"), ("About", "/about/"),
-       ("Editorial Team", "/editorial-team/"), ("Submission", "/submission/"),
-       ("Indexing", "/indexing/"), ("Search", "/search/")]
+JOURNAL = CFG["title"]
+ABBR = CFG["abbrev"]
+ISSNS = CFG["issn"]                 # [["Print", "2185-2839"], ["Online", "2185-2847"]]
+PUBLISHER = CFG["publisher"]
+ADDRESS = CFG["address"]
+OJS = CFG["ojs_path"]               # legacy OJS base path (redirected by the legacy-domain site)
+MONTH = {int(k): v for k, v in CFG["months"].items()}
+NAV = [tuple(x) for x in CFG["nav"]]
+ISSN_STR = " · ".join(f"ISSN {n} ({t})" for t, n in ISSNS)
 
 sys.stdout.reconfigure(encoding="utf-8")
 esc = lambda s: html.escape(str(s), quote=True)
@@ -102,8 +104,16 @@ def layout(title, body, path, head="", description=""):
     nav = "".join(
         f'<a href="{u(p)}"{" aria-current=page" if (p == path or (p != "/" and path.startswith(p))) else ""}>{n}</a>'
         for n, p in NAV)
-    full_title = f"{esc(title)} | IJNC" if title else JOURNAL
+    full_title = f"{esc(title)} | {ABBR}" if title else JOURNAL
     desc = f'<meta name="description" content="{esc(description)}">' if description else ""
+    logo = CFG["logo"]
+    theme = CFG.get("theme")
+    theme_css = ""
+    if theme:  # override CSS color tokens (light / dark)
+        light = "".join(f"--{k}:{v};" for k, v in theme.get("light", {}).items())
+        dark = "".join(f"--{k}:{v};" for k, v in theme.get("dark", {}).items())
+        theme_css = (f"<style>:root{{{light}}}@media (prefers-color-scheme: dark)"
+                     f"{{:root:not([data-theme=\"light\"]){{{dark}}}}}</style>")
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -114,12 +124,13 @@ def layout(title, body, path, head="", description=""):
 <link rel="canonical" href="{SITE_URL}{path}">
 <link rel="stylesheet" href="{u('/assets/style.css')}">
 <link rel="icon" href="{u('/assets/favicon.png')}">
+{theme_css}
 {head}
 </head>
 <body>
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="{u('/')}"><img src="{u('/assets/ijnc.png')}" alt="IJNC" width="116" height="59"><span>{JOURNAL}</span></a>
+    <a class="brand" href="{u('/')}"><img src="{u('/assets/' + logo['file'])}" alt="{ABBR}" width="{logo['width']}" height="{logo['height']}"><span>{JOURNAL}</span></a>
     <nav class="nav">{nav}</nav>
   </div>
 </header>
@@ -128,8 +139,8 @@ def layout(title, body, path, head="", description=""):
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>{JOURNAL}</strong> · ISSN {ISSN_PRINT} (Print) · ISSN {ISSN_ONLINE} (Online)</p>
-    <p>Published by {PUBLISHER}, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+    <p><strong>{JOURNAL}</strong> · {ISSN_STR}</p>
+    <p>Published by {PUBLISHER}, {ADDRESS}.</p>
   </div>
 </footer>
 </body>
@@ -154,20 +165,27 @@ def toc(iss, heading_level=2):
 # --- pages --------------------------------------------------------------------
 def page_home(issues):
     cur = issues[0]
+    h = CFG["home"]
+    cover = h.get("cover")
+    cover_img = (f'<img class="cover" src="{u("/assets/" + cover["file"])}" alt="{ABBR} cover" '
+                 f'width="{cover["width"]}" height="{cover["height"]}">') if cover else ""
+    facts = ISSN_STR + (" · " + h["facts_extra"] if h.get("facts_extra") else "")
+    buttons = " ".join(f'<a class="button{" ghost" if i else ""}" href="{u(p)}">{esc(lbl)}</a>'
+                       for i, (lbl, p) in enumerate(h.get("buttons", [])))
     body = f"""
 <section class="hero">
-  <img class="cover" src="{u('/assets/cover.png')}" alt="IJNC cover" width="150" height="212">
+  {cover_img}
   <div>
     <h1>{JOURNAL}</h1>
-    <p>IJNC is a biannual, open access journal that publishes peer-reviewed articles in all areas of networking and computing. Issues appear in January and July in both print and online versions.</p>
-    <p class="facts">ISSN {ISSN_PRINT} (Print) · ISSN {ISSN_ONLINE} (Online) · Archived in <a href="https://www.jstage.jst.go.jp/browse/ijnc/">J-STAGE</a></p>
-    <p><a class="button" href="{u('/submission/')}">Submit a paper</a> <a class="button ghost" href="{u('/issues/')}">Browse all issues</a></p>
+    <p>{h['intro']}</p>
+    <p class="facts">{facts}</p>
+    <p>{buttons}</p>
   </div>
 </section>
 <h2 class="issue-heading">Current Issue: <a href="{u(cur['url'])}">{esc(cur['label'])}</a></h2>
 {toc(cur, 3)}
 """
-    write("/", layout("", body, "/", description=f"{JOURNAL} (IJNC): a biannual open access journal on networking and computing."))
+    write("/", layout("", body, "/", description=h["description"]))
     stub("/current/", cur["url"], sitemap=False)
 
 
@@ -210,8 +228,7 @@ def page_article(a):
         if au.get("affiliation"):
             m.append(("citation_author_institution", au["affiliation"]))
     m += [("citation_publication_date", iss["date"].replace("-", "/")),
-          ("citation_journal_title", JOURNAL), ("citation_journal_abbrev", "IJNC"),
-          ("citation_issn", ISSN_PRINT), ("citation_issn", ISSN_ONLINE),
+          ("citation_journal_title", JOURNAL), ("citation_journal_abbrev", ABBR)] + [("citation_issn", n) for _, n in ISSNS] + [
           ("citation_publisher", PUBLISHER),
           ("citation_volume", iss["volume"]), ("citation_issue", iss["number"])]
     if a.get("first_page"):
@@ -360,12 +377,9 @@ def legacy_paths(issues):
                         m[f"{OJS}/article/{op}/{aid}/{gid}/"] = a["pdf_url"]
     m.update({"/index.php/": "/", f"{OJS}/": "/", f"{OJS}/index/": "/", "/index.php/index/": "/",
               f"{OJS}/issue/archive/": "/issues/", f"{OJS}/issue/current/": issues[0]["url"],
-              f"{OJS}/about/": "/about/", f"{OJS}/about/editorialTeam/": "/editorial-team/",
-              f"{OJS}/about/submissions/": "/submission/", f"{OJS}/about/contact/": "/about/",
-              f"{OJS}/about/editorialPolicies/": "/about/",
-              f"{OJS}/pages/view/submission/": "/submission/", f"{OJS}/pages/view/indexing/": "/indexing/",
-              f"{OJS}/pages/view/links/": "/indexing/", f"{OJS}/pages/view/online_ordering/": "/submission/",
               f"{OJS}/search/": "/search/"})
+    for old, new in CFG.get("legacy_pages", {}).items():   # e.g. "about/editorialTeam": "/editorial-team/"
+        m[f"{OJS}/{old}/"] = new
     return m
 
 
@@ -401,7 +415,8 @@ def build_redirect_site(issues):
                 amap[aid] = a["url"]
             if a.get("ojs_galley_id") and a["pdf_url"]:
                 gmap[a["ojs_galley_id"]] = a["pdf_url"]
-    js_maps = json.dumps({"a": amap, "g": gmap, "i": imap, "cur": issues[0]["url"]}, separators=(",", ":"))
+    js_maps = json.dumps({"a": amap, "g": gmap, "i": imap, "cur": issues[0]["url"],
+                          "f": CFG.get("legacy_pages", {})}, separators=(",", ":"))
     (out / "404.html").write_text(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">
 <title>{JOURNAL}</title></head>
@@ -416,10 +431,8 @@ def build_redirect_site(issues):
   else if ((m = p.match(/\\/issue\\/view\\/(\\d+)/)) && M.i[m[1]]) t = M.i[m[1]];
   else if (/\\/issue\\/current/.test(p)) t = M.cur;
   else if (/\\/issue\\/archive/.test(p)) t = '/issues/';
-  else if (/\\/about\\/editorialTeam/.test(p)) t = '/editorial-team/';
-  else if (/\\/about/.test(p)) t = '/about/';
-  else if (/\\/pages\\/view\\/(submission|online_ordering)/.test(p)) t = '/submission/';
-  else if (/\\/pages\\/view\\/(indexing|links)/.test(p)) t = '/indexing/';
+  else if ((m = Object.keys(M.f).sort(function (x, y) {{ return y.length - x.length; }})
+                .filter(function (k) {{ return p.indexOf('/' + k) >= 0; }})).length) t = M.f[m[0]];
   else if (q.get('page') === 'article' && q.get('path[]') && M.a[q.get('path[]')]) t = M.a[q.get('path[]')];
   else if (/^\\/index\\.php/.test(p)) t = '/';
   else t = location.pathname + location.search + location.hash;   // same path on the new site
@@ -431,7 +444,7 @@ def build_redirect_site(issues):
     (out / ".nojekyll").write_text("")
     (out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
     (out / "README.md").write_text(
-        f"# {LEGACY_DOMAIN} redirect site\n\nGenerated by `tools/build.py` of the IJNC site. "
+        f"# {LEGACY_DOMAIN} redirect site\n\nGenerated by `tools/build.py` of the {ABBR} site. "
         f"Every URL of {LEGACY_DOMAIN} (including the old OJS URLs) redirects to {dest('/')}.\n"
         "Do not edit by hand. Delete this repository when the domain is retired.\n", encoding="utf-8")
     return len(paths)
@@ -447,8 +460,8 @@ def main():
         shutil.rmtree(p, ignore_errors=True) if p.is_dir() else p.unlink(missing_ok=True)
     DOCS.mkdir(exist_ok=True)
     shutil.copytree(ASSETS, DOCS / "assets", dirs_exist_ok=True)
-    (DOCS / "files").mkdir(exist_ok=True)
-    shutil.copy(WEB / "files" / "ijnc-style-files.zip", DOCS / "files")
+    if (WEB / "files").is_dir():  # downloadable files (e.g. style files)
+        shutil.copytree(WEB / "files", DOCS / "files", dirs_exist_ok=True)
 
     page_home(issues)
     page_archive(issues)
@@ -456,10 +469,8 @@ def main():
         page_issue(iss, issues)
         for a in iss["articles"]:
             page_article(a)
-    page_fixed("about", "/about/")
-    page_fixed("submission", "/submission/")
-    page_fixed("indexing", "/indexing/")
-    page_editorial()
+    for name, path in CFG["pages"]:
+        page_editorial() if name == "editorial-team" else page_fixed(name, path)
     page_search(issues)
     page_404()
 
