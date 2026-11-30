@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Implementation of a Grid Square Codes Generator on a RISC-V Processor | IJNC</title>
+<meta name="description" content="This paper implements an execution unit that generates grid square codes from latitude and longitude on a RISC-V processor and evaluates its performance. In recent years, a statistical analysis which uses grid square codes has been focused. Although grid square codes are obtained from latitude and l">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n01p10/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An Implementation of a Grid Square Codes Generator on a RISC-V Processor">
+<meta name="citation_author" content="Jubee Tada">
+<meta name="citation_author_institution" content="Yamagata University">
+<meta name="citation_author" content="Keiichi Sato">
+<meta name="citation_author_institution" content="Yamagata College of Industry and Technology">
+<meta name="citation_publication_date" content="2022/01/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="204">
+<meta name="citation_lastpage" content="217">
+<meta name="citation_doi" content="10.15803/ijnc.12.1_204">
+<meta name="citation_keywords" content="Floating-point arithmetic; Microprocessors; Field programmable gate arrays; Grid square statistics">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n01p10/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n01p10.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An Implementation of a Grid Square Codes Generator on a RISC-V Processor">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n01p10/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no1/">Vol. 12, No. 1 (January 2022)</a></p>
+<article class="article">
+<p class="section-label">Regular Papers</p>
+<h1>An Implementation of a Grid Square Codes Generator on a RISC-V Processor</h1>
+<ul class="authors"><li><span class="name">Jubee Tada</span><span class="aff">Yamagata University</span></li><li><span class="name">Keiichi Sato</span><span class="aff">Yamagata College of Industry and Technology</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 1, pp. 204–217, January 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n01p10.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.1_204">DOI: 10.15803/ijnc.12.1_204</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>This paper implements an execution unit that generates grid square codes from latitude and longitude on a RISC-V processor and evaluates its performance. In recent years, a statistical analysis which uses grid square codes has been focused. Although grid square codes are obtained from latitude and longitude based on several equations, this calculation requires a long computing time because it needs a lot of floating-point instructions. In this paper, an execution unit which generates grid square codes from latitude and longitude is designed, and the instruction which generates grid square codes by using the unit is implemented on a RISC-V processor. The proposed execution unit can generate the corresponding grid square code from latitude and longitude in one cycle. As a benchmark, a program that counts the number of times the randomly generated latitude and longitude match the specified grid square code is used. Experimental results show the in-order RISC-V processor with the proposed unit which implemented on an FPGA achieves a 36.6% reduction of execution time compared to the original processor. In addition, the performance evaluation of the out-of-order RISC-V processor with the proposed unit by using the gem5 simulator shows a 23.9% reduction of execution cycles compared to the original processor. This paper also designs an execution unit which converts grid square codes to latitude and longitude. We call this conversion ”Grid-to-Degree conversion”. Experimental results show the in-order RISC-V processor with the unit which implemented on an FPGA achieves a 3.65% reduction of execution time compared to the original processor.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Floating-point arithmetic</span><span>Microprocessors</span><span>Field programmable gate arrays</span><span>Grid square statistics</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jubee Tada and Keiichi Sato, "An Implementation of a Grid Square Codes Generator on a RISC-V Processor," <i>International Journal of Networking and Computing</i>, vol. 12, no. 1, pp. 204–217, 2022. doi: 10.15803/ijnc.12.1_204</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n01p10,
+  author  = {Jubee Tada and Keiichi Sato},
+  title   = {An Implementation of a Grid Square Codes Generator on a RISC-V Processor},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {1},
+  pages   = {204--217},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.1_204},
+  url     = {https://ijnc-journal.github.io/articles/v12n01p10/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implementations of a Parallel Algorithm for Computing Euclidean Distance Map in Multicore Processors and GPUs | IJNC</title>
+<meta name="description" content="Given a 2-D binary image of size n×n, Euclidean Distance Map (EDM) is a 2-D array of the same size such that each element is storing the Euclidean distance to the nearest black pixel. It is known that a sequential algorithm can compute the EDM in O(n2) and thus this algorithm is optimal. Also, work-">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v01n02p10/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Implementations of a Parallel Algorithm for Computing Euclidean Distance Map in Multicore Processors and GPUs">
+<meta name="citation_author" content="Duhu Man">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Kenji Uda">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Hironobu Ueyama">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yasuaki Ito">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Koji Nakano">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_publication_date" content="2011/07/09">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="260">
+<meta name="citation_lastpage" content="276">
+<meta name="citation_doi" content="10.15803/ijnc.1.2_260">
+<meta name="citation_keywords" content="Euclidean Distance Map; Proximate Points; Multicore Processors; GPUs">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v01n02p10/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v01n02p10.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Implementations of a Parallel Algorithm for Computing Euclidean Distance Map in Multicore Processors and GPUs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v01n02p10/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol1/no2/">Vol. 1, No. 2 (July 2011)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Selected Papers from the First International Conference on Networking and Computing</p>
+<h1>Implementations of a Parallel Algorithm for Computing Euclidean Distance Map in Multicore Processors and GPUs</h1>
+<ul class="authors"><li><span class="name">Duhu Man</span><span class="aff">Hiroshima University</span></li><li><span class="name">Kenji Uda</span><span class="aff">Hiroshima University</span></li><li><span class="name">Hironobu Ueyama</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yasuaki Ito</span><span class="aff">Hiroshima University</span></li><li><span class="name">Koji Nakano</span><span class="aff">Hiroshima University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 1, No. 2, pp. 260–276, July 2011</p>
+<p class="actions"><a class="button" href="/pdf/v01n02p10.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.1.2_260">DOI: 10.15803/ijnc.1.2_260</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Given a 2-D binary image of size n×n, Euclidean Distance Map (EDM) is a 2-D array of the same size such that each element is storing the Euclidean distance to the nearest black pixel. It is known that a sequential algorithm can compute the EDM in O(n2) and thus this algorithm is optimal. Also, work-time optimal parallel algorithms for shared memory model have been presented. However, the presented parallel algorithms are too complicated to implement in existing shared memory parallel machines. The main contribution of this paper is to develop a simple parallel algorithm for the EDM and implement it in two different parallel platforms: multicore processors and Graphics Processing Units (GPUs). We have implemented our parallel algorithm in a Linux server with four Intel hexad-core processors (Intel Xeon X7460 2.66GHz). We have also implemented it in the following two modern GPU systems, Tesla C1060 and GTX 480, respectively. The experimental results have shown that, for an input binary image with size of 9216×9216, our implementation in the multicore system achieves a speedup factor of 18 over the performance of a sequential algorithm using a single processor in the same system. Meanwhile, for the same input binary image, our implementation on the GPU achieves a speedup factor of 26 over the sequential algorithm implementation.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Euclidean Distance Map</span><span>Proximate Points</span><span>Multicore Processors</span><span>GPUs</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Duhu Man, Kenji Uda, Hironobu Ueyama, Yasuaki Ito and Koji Nakano, "Implementations of a Parallel Algorithm for Computing Euclidean Distance Map in Multicore Processors and GPUs," <i>International Journal of Networking and Computing</i>, vol. 1, no. 2, pp. 260–276, 2011. doi: 10.15803/ijnc.1.2_260</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v01n02p10,
+  author  = {Duhu Man and Kenji Uda and Hironobu Ueyama and Yasuaki Ito and Koji Nakano},
+  title   = {Implementations of a Parallel Algorithm for Computing Euclidean Distance Map in Multicore Processors and GPUs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {1},
+  number  = {2},
+  pages   = {260--276},
+  year    = {2011},
+  doi     = {10.15803/ijnc.1.2_260},
+  url     = {https://ijnc-journal.github.io/articles/v01n02p10/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

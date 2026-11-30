@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Flow Distribution Algorithm with Segment Routing for Software-Defined Networking | IJNC</title>
+<meta name="description" content="Previously, routers have been responsible for both data forwarding and network management. Software-Defined Networking (SDN) separates these functions into a data plane and a control plane in order to simplify network operations and enable the construction of programmable networks. However, flow upd">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v15n02p10/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A Flow Distribution Algorithm with Segment Routing for Software-Defined Networking">
+<meta name="citation_author" content="Momoka Mizuno">
+<meta name="citation_author_institution" content="University of Tsukuba">
+<meta name="citation_author" content="Shigetomo Kimura">
+<meta name="citation_author_institution" content="University of Tsukuba">
+<meta name="citation_publication_date" content="2025/07/14">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="15">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="220">
+<meta name="citation_lastpage" content="239">
+<meta name="citation_doi" content="10.15803/ijnc.15.2_220">
+<meta name="citation_keywords" content="Flow Distribution Algorithm; Segment Routing; Traffic Engineering; Software-Defined Networking">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v15n02p10/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v15n02p10.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A Flow Distribution Algorithm with Segment Routing for Software-Defined Networking">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v15n02p10/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol15/no2/">Vol. 15, No. 2 (July 2025)</a></p>
+<article class="article">
+<p class="section-label">Special issue on the Twelfth International Symposium on Networking and Computing</p>
+<h1>A Flow Distribution Algorithm with Segment Routing for Software-Defined Networking</h1>
+<ul class="authors"><li><span class="name">Momoka Mizuno</span><span class="aff">University of Tsukuba</span></li><li><span class="name">Shigetomo Kimura</span><span class="aff">University of Tsukuba</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 15, No. 2, pp. 220–239, July 2025</p>
+<p class="actions"><a class="button" href="/pdf/v15n02p10.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.15.2_220">DOI: 10.15803/ijnc.15.2_220</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Previously, routers have been responsible for both data forwarding and network management. Software-Defined Networking (SDN) separates these functions into a data plane and a control plane in order to simplify network operations and enable the construction of programmable networks. However, flow updates transmitted using the OpenFlow protocol introduce a communication overhead. Since Ternary Content Addressable Memory (TCAM) is used to quickly search flow entries, the associated costs rise significantly as the scale of the network increases. To address these problems, a method has been proposed that reduces flow entry update work and minimizes traffic overhead by aggregating some flows on a specific path in an SDN-managed network using SR (Segment Routing)-MPLS (Multi-Protocol Label Switching). However, while overall work is reduced, the load on the specific path used for the flow aggregation increases. This paper proposes a flow distribution algorithm with SR that efficiently utilizes network resources, while also addressing the two aforementioned limitations of Software-Defined Networking (SDN) to enable a more reliable SDN infrastructure. To evaluate the proposed algorithm, simulation experiments compared the proposed algorithm with the shortest-path algorithm on four network topologies with 13, 24, 48 or 58 nodes, and our results showed that the average standard deviation of the number of packets forwarded by each node under the proposed method was 861.04–1496.17 packets lower by comparison with the shortest-path method when the total number of transmitted packets was 50,000, and 1743.37–2950.34 packets lower when the total number of transmitted packets was 100,000. We also noted that the average path length for each packet under the proposed method was just 0.15–1.08 hops longer than that of the shortest-path method.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Flow Distribution Algorithm</span><span>Segment Routing</span><span>Traffic Engineering</span><span>Software-Defined Networking</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Momoka Mizuno and Shigetomo Kimura, "A Flow Distribution Algorithm with Segment Routing for Software-Defined Networking," <i>International Journal of Networking and Computing</i>, vol. 15, no. 2, pp. 220–239, 2025. doi: 10.15803/ijnc.15.2_220</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v15n02p10,
+  author  = {Momoka Mizuno and Shigetomo Kimura},
+  title   = {A Flow Distribution Algorithm with Segment Routing for Software-Defined Networking},
+  journal = {International Journal of Networking and Computing},
+  volume  = {15},
+  number  = {2},
+  pages   = {220--239},
+  year    = {2025},
+  doi     = {10.15803/ijnc.15.2_220},
+  url     = {https://ijnc-journal.github.io/articles/v15n02p10/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

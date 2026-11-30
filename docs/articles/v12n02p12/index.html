@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weighted Least Square Filter for Improving the Quality of Depth Map on FPGA | IJNC</title>
+<meta name="description" content="This paper proposes a post-filtering system for improving the quality of depth maps for 3D projection on FPGA. We propose to implement the Weighted Least Square (WLS) filter on Field-programmable Gate Array (FPGA), which can predict the disparities, which cannot be measured, by using the values of t">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n02p12/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Weighted Least Square Filter for Improving the Quality of Depth Map on FPGA">
+<meta name="citation_author" content="Renzhi Mao">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Kaijie Wei">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Hideharu Amano">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Yuki Kuno">
+<meta name="citation_author_institution" content="Marelli Corporation">
+<meta name="citation_author" content="Masatoshi Arai">
+<meta name="citation_author_institution" content="Saitama University">
+<meta name="citation_publication_date" content="2022/07/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="425">
+<meta name="citation_lastpage" content="445">
+<meta name="citation_doi" content="10.15803/ijnc.12.2_425">
+<meta name="citation_keywords" content="FPGA; Computer Graphics; 3D Projection; Smoothing Filter; Weighted Least Square">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n02p12/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n02p12.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Weighted Least Square Filter for Improving the Quality of Depth Map on FPGA">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n02p12/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no2/">Vol. 12, No. 2 (July 2022)</a></p>
+<article class="article">
+<p class="section-label">Special issued on the Ninth International Symposium on Networking and Computing</p>
+<h1>Weighted Least Square Filter for Improving the Quality of Depth Map on FPGA</h1>
+<ul class="authors"><li><span class="name">Renzhi Mao</span><span class="aff">Keio University</span></li><li><span class="name">Kaijie Wei</span><span class="aff">Keio University</span></li><li><span class="name">Hideharu Amano</span><span class="aff">Keio University</span></li><li><span class="name">Yuki Kuno</span><span class="aff">Marelli Corporation</span></li><li><span class="name">Masatoshi Arai</span><span class="aff">Saitama University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 2, pp. 425–445, July 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n02p12.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.2_425">DOI: 10.15803/ijnc.12.2_425</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>This paper proposes a post-filtering system for improving the quality of depth maps for 3D projection on FPGA. We propose to implement the Weighted Least Square (WLS) filter on Field-programmable Gate Array (FPGA), which can predict the disparities, which cannot be measured, by using the values of the neighboring pixels. In our design, we optimized the architecture of WLS filter at the algorithm level. For hardware acceleration, we use the High-Level Synthesis (HLS) description to accelerate the algorithm. To break through the bottleneck brought by the limited memory resources on FPGA, we used UltraScale Architecture Memory Resources (URAM) on board and reduced memory consumption of Block RAMs (BRAM) from 140% to 80%. Through our approach, we can improve the quality of the depth map on the FPGA named M-KUBOS. And, the WLS filter can smooth the depth map with 130 MHz operational frequency on M-KUBOS at the speed of 10 frames per second (FPS), which achieves a 76.43% performance acceleration compared to the software execution on the ARM Cortex A9 at 1.2 GHz clock.</p></div>
+<h2>Keywords</h2><p class="kw"><span>FPGA</span><span>Computer Graphics</span><span>3D Projection</span><span>Smoothing Filter</span><span>Weighted Least Square</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Renzhi Mao, Kaijie Wei, Hideharu Amano, Yuki Kuno and Masatoshi Arai, "Weighted Least Square Filter for Improving the Quality of Depth Map on FPGA," <i>International Journal of Networking and Computing</i>, vol. 12, no. 2, pp. 425–445, 2022. doi: 10.15803/ijnc.12.2_425</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n02p12,
+  author  = {Renzhi Mao and Kaijie Wei and Hideharu Amano and Yuki Kuno and Masatoshi Arai},
+  title   = {Weighted Least Square Filter for Improving the Quality of Depth Map on FPGA},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {2},
+  pages   = {425--445},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.2_425},
+  url     = {https://ijnc-journal.github.io/articles/v12n02p12/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search | IJNC</title>
+
+<link rel="canonical" href="https://ijnc-journal.github.io/search/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/" aria-current=page>Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<h1>Search</h1>
+<p class="muted">Search titles, authors and keywords of all 336 articles.</p>
+<input id="q" class="search" type="search" placeholder="e.g. GPU, routing, Nakano" autofocus>
+<p id="count" class="muted"></p>
+<ol id="results" class="toc"></ol>
+<script>
+(function () {
+  var base = "", data = [], q = document.getElementById('q');
+  var res = document.getElementById('results'), cnt = document.getElementById('count');
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function run() {
+    var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    if (!terms.length) { res.innerHTML = ''; cnt.textContent = ''; return; }
+    var hits = data.filter(function (d) {
+      var s = (d.t + ' ' + d.a + ' ' + d.k).toLowerCase();
+      return terms.every(function (t) { return s.indexOf(t) >= 0; });
+    });
+    cnt.textContent = hits.length + ' result' + (hits.length === 1 ? '' : 's');
+    res.innerHTML = hits.slice(0, 200).map(function (d) {
+      return '<li><a class="t" href="' + base + d.u + '">' + esc(d.t) + '</a><div class="meta"><span class="au">' +
+        esc(d.a) + '</span><span class="pp">' + esc(d.i) + '</span></div></li>';
+    }).join('');
+  }
+  fetch(base + '/search/index.json').then(function (r) { return r.json(); }).then(function (d) {
+    data = d; var p = new URLSearchParams(location.search).get('q'); if (p) q.value = p; run();
+  });
+  q.addEventListener('input', run);
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

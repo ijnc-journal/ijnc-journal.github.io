@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A PRAM-NUMA Model of Computation for Addressing Low-TLP Workloads | IJNC</title>
+<meta name="description" content="It is possible to implement the parallel random access machine (PRAM) on a chip multiprocessor (CMP) efficiently with an emulated shared memory (ESM) architecture to gain easy parallel programmability crucial to wider penetration of CMPs to general purpose computing. This implementation relies on ex">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v01n01p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A PRAM-NUMA Model of Computation for Addressing Low-TLP Workloads">
+<meta name="citation_author" content="Martti Forsell">
+<meta name="citation_author_institution" content="VTT">
+<meta name="citation_publication_date" content="2011/01/14">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="21">
+<meta name="citation_lastpage" content="35">
+<meta name="citation_doi" content="10.15803/ijnc.1.1_21">
+<meta name="citation_keywords" content="Parallel computing; Computational models; Thread-level parallelism; PRAM; NUMA">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v01n01p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v01n01p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A PRAM-NUMA Model of Computation for Addressing Low-TLP Workloads">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v01n01p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol1/no1/">Vol. 1, No. 1 (January 2011)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the 12th Workshop on Advances in Parallel and Distributed Computational Models</p>
+<h1>A PRAM-NUMA Model of Computation for Addressing Low-TLP Workloads</h1>
+<ul class="authors"><li><span class="name">Martti Forsell</span><span class="aff">VTT</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 1, No. 1, pp. 21–35, January 2011</p>
+<p class="actions"><a class="button" href="/pdf/v01n01p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.1.1_21">DOI: 10.15803/ijnc.1.1_21</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>It is possible to implement the parallel random access machine (PRAM) on a chip multiprocessor (CMP) efficiently with an emulated shared memory (ESM) architecture to gain easy parallel programmability crucial to wider penetration of CMPs to general purpose computing. This implementation relies on exploitation of the slack of parallel applications to hide the latency of the memory system instead of caches, sufficient bisection bandwidth to guarantee high throughput, and hashing to avoid hot spots in intercommunication. Unfortunately this solution can not handle workloads with low thread-level parallelism (TLP) efficiently because then there is not enough parallel slackness available for hiding the latency. In this paper we show that integrating non-uniform memory access (NUMA) support to the PRAM implementation architecture can solve this problem and provide a natural way for migration of the legacy code written for a sequential or multi-core NUMA machine. The obtained PRAM-NUMA hybrid model is defined and architectural implementation of it is outlined on our ECLIPSE ESM CMP framework. A high-level programming language example is given.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Parallel computing</span><span>Computational models</span><span>Thread-level parallelism</span><span>PRAM</span><span>NUMA</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Martti Forsell, "A PRAM-NUMA Model of Computation for Addressing Low-TLP Workloads," <i>International Journal of Networking and Computing</i>, vol. 1, no. 1, pp. 21–35, 2011. doi: 10.15803/ijnc.1.1_21</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v01n01p03,
+  author  = {Martti Forsell},
+  title   = {A PRAM-NUMA Model of Computation for Addressing Low-TLP Workloads},
+  journal = {International Journal of Networking and Computing},
+  volume  = {1},
+  number  = {1},
+  pages   = {21--35},
+  year    = {2011},
+  doi     = {10.15803/ijnc.1.1_21},
+  url     = {https://ijnc-journal.github.io/articles/v01n01p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analyzing Use of OpenCL on the Cell Broadband Engine and a Proposal for OpenCL Extensions | IJNC</title>
+<meta name="description" content="Current processor architectures are diverse and heterogeneous. Examples include multicore chips, GPUs and the Cell Broadband Engine (CBE). The recent Open Compute Language (OpenCL) standard aims at efficiency and portability. This paper explores its efficiency when implemented on the CBE, without us">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v01n01p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Analyzing Use of OpenCL on the Cell Broadband Engine and a Proposal for OpenCL Extensions">
+<meta name="citation_author" content="Jens Breitbart">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_author" content="Claudia Fohry">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_publication_date" content="2011/01/14">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="114">
+<meta name="citation_lastpage" content="130">
+<meta name="citation_doi" content="10.15803/ijnc.1.1_114">
+<meta name="citation_keywords" content="OpenCL extensions; Cell Broadband Engine Architecture; GPU; programming model evaluation">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v01n01p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v01n01p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Analyzing Use of OpenCL on the Cell Broadband Engine and a Proposal for OpenCL Extensions">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v01n01p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol1/no1/">Vol. 1, No. 1 (January 2011)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the 12th Workshop on Advances in Parallel and Distributed Computational Models</p>
+<h1>Analyzing Use of OpenCL on the Cell Broadband Engine and a Proposal for OpenCL Extensions</h1>
+<ul class="authors"><li><span class="name">Jens Breitbart</span><span class="aff">University of Kassel</span></li><li><span class="name">Claudia Fohry</span><span class="aff">University of Kassel</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 1, No. 1, pp. 114–130, January 2011</p>
+<p class="actions"><a class="button" href="/pdf/v01n01p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.1.1_114">DOI: 10.15803/ijnc.1.1_114</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Current processor architectures are diverse and heterogeneous. Examples include multicore chips, GPUs and the Cell Broadband Engine (CBE). The recent Open Compute Language (OpenCL) standard aims at efficiency and portability. This paper explores its efficiency when implemented on the CBE, without using CBE-specific features such as explicit asynchronous memory transfers. We based our experiments on two applications: matrix multiplication, and the client side of the Einstein@Home distributed computing project. Both were programmed in OpenCL, and then translated to the CBE. For matrix multiplication, we deployed different levels of OpenCL performance optimization, and observed that they pay off on the CBE. For Einstein@Home, our translated OpenCL version achieves almost the same speed as a native CBE version. We experimented with two versions of the OpenCL to CBE mapping, in which the PPE component of the CBE does or does not take the role of a compute unit.</p><p>Another major contribution of the paper is a proposal for two OpenCL extensions that we analyzed for both CBE and NVIDIA GPUs. First, we suggest an additional memory level in OpenCL, called static local memory. With little programming expense, it can lead to significant speedups such as for reduction a factor of seven on the CBE and about 20% on NVIDIA GPUs. Second, we introduce static work-groups to support user-defined mappings of tasks. Static work-groups may simplify programming and lead to speedups of 35% (CBE) and 100% (GPU) for all-parallel-prefix-sums.</p></div>
+<h2>Keywords</h2><p class="kw"><span>OpenCL extensions</span><span>Cell Broadband Engine Architecture</span><span>GPU</span><span>programming model evaluation</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jens Breitbart and Claudia Fohry, "Analyzing Use of OpenCL on the Cell Broadband Engine and a Proposal for OpenCL Extensions," <i>International Journal of Networking and Computing</i>, vol. 1, no. 1, pp. 114–130, 2011. doi: 10.15803/ijnc.1.1_114</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v01n01p09,
+  author  = {Jens Breitbart and Claudia Fohry},
+  title   = {Analyzing Use of OpenCL on the Cell Broadband Engine and a Proposal for OpenCL Extensions},
+  journal = {International Journal of Networking and Computing},
+  volume  = {1},
+  number  = {1},
+  pages   = {114--130},
+  year    = {2011},
+  doi     = {10.15803/ijnc.1.1_114},
+  url     = {https://ijnc-journal.github.io/articles/v01n01p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

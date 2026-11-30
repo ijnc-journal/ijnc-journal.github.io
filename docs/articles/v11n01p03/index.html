@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic DAG Scheduling Under Memory Constraints for Shared-Memory Platforms | IJNC</title>
+<meta name="description" content="This work focuses on dynamic DAG scheduling under memory constraints. We target a shared-memory platform equipped with p parallel processors. The goal is to bound the maximum amount of memory that may be needed by any schedule using p processors to execute the DAG. We refine the classical model that">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n01p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Dynamic DAG Scheduling Under Memory Constraints for Shared-Memory Platforms">
+<meta name="citation_author" content="Gabriel Bathie">
+<meta name="citation_author_institution" content="Laboratoire LIP, ENS Lyon">
+<meta name="citation_author" content="Loris Marchal">
+<meta name="citation_author_institution" content="Laboratoire LIP, ENS Lyon">
+<meta name="citation_author" content="Yves Robert">
+<meta name="citation_author_institution" content="ENS Lyon, CNRS &amp; Inria; University of Tennessee Knoxville">
+<meta name="citation_author" content="Samuel Thibault">
+<meta name="citation_author_institution" content="Laboratoire LaBRI, Univ. Bordeaux">
+<meta name="citation_publication_date" content="2021/01/08">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="27">
+<meta name="citation_lastpage" content="49">
+<meta name="citation_doi" content="10.15803/ijnc.11.1_27">
+<meta name="citation_keywords" content="Workflow; task graph; dynamic scheduler; memory constraint; complexity">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n01p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n01p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Dynamic DAG Scheduling Under Memory Constraints for Shared-Memory Platforms">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n01p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no1/">Vol. 11, No. 1 (January 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2020</p>
+<h1>Dynamic DAG Scheduling Under Memory Constraints for Shared-Memory Platforms</h1>
+<ul class="authors"><li><span class="name">Gabriel Bathie</span><span class="aff">Laboratoire LIP, ENS Lyon</span></li><li><span class="name">Loris Marchal</span><span class="aff">Laboratoire LIP, ENS Lyon</span></li><li><span class="name">Yves Robert</span><span class="aff">ENS Lyon, CNRS &amp; Inria; University of Tennessee Knoxville</span></li><li><span class="name">Samuel Thibault</span><span class="aff">Laboratoire LaBRI, Univ. Bordeaux</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 1, pp. 27–49, January 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n01p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.1_27">DOI: 10.15803/ijnc.11.1_27</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>This work focuses on dynamic DAG scheduling under memory constraints. We target a shared-memory platform equipped with p parallel processors. The goal is to bound the maximum amount of memory that may be needed by any schedule using p processors to execute the DAG. We refine the classical model that computes maximum cuts by introducing two types of memory edges in the DAG, black edges for regular precedence constraints and red edges for actual memory consumption during execution. A valid edge cut cannot include more than p red edges. This limitation had never been taken into account in previous works, and dramatically changes the complexity of the problem, which was polynomial and becomes NP-hard. We introduce an Integer Linear Program (ILP) to solve it, together with an efficient heuristic based on rounding the rational solution of the ILP. In addition, we propose an exact polynomial algorithm for series-parallel graphs. We further study the extension of the approach where the scheduler is dynamically constrained to select tasks (among ready tasks) so that the total memory used does not exceed some threshold. We provide an extensive set of experiments, both with randomly-generated graphs and with graphs arising from practical applications, which demonstrate the impact of resource constraints on peak memory usage.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Workflow</span><span>task graph</span><span>dynamic scheduler</span><span>memory constraint</span><span>complexity</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Gabriel Bathie, Loris Marchal, Yves Robert and Samuel Thibault, "Dynamic DAG Scheduling Under Memory Constraints for Shared-Memory Platforms," <i>International Journal of Networking and Computing</i>, vol. 11, no. 1, pp. 27–49, 2021. doi: 10.15803/ijnc.11.1_27</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n01p03,
+  author  = {Gabriel Bathie and Loris Marchal and Yves Robert and Samuel Thibault},
+  title   = {Dynamic DAG Scheduling Under Memory Constraints for Shared-Memory Platforms},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {1},
+  pages   = {27--49},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.1_27},
+  url     = {https://ijnc-journal.github.io/articles/v11n01p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

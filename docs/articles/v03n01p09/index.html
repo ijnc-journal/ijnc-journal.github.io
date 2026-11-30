@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Injection Based Dynamic Power Management and a Policy for Multiprocessor Systems | IJNC</title>
+<meta name="description" content="Power consumption has become a critical issue in designing computer systems. Dynamic power management is an approach that aims to reduce power consumption at system level by selectively placing components into low power states. Time-out and prediction based policies are often adopted in practical sy">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n01p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Injection Based Dynamic Power Management and a Policy for Multiprocessor Systems">
+<meta name="citation_author" content="Wei Sun">
+<meta name="citation_author_institution" content="NEC Corporation">
+<meta name="citation_publication_date" content="2013/01/21">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="137">
+<meta name="citation_lastpage" content="152">
+<meta name="citation_doi" content="10.15803/ijnc.3.1_137">
+<meta name="citation_keywords" content="Power management; Injection; Policy; Multiprocessor systems">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n01p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n01p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Injection Based Dynamic Power Management and a Policy for Multiprocessor Systems">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n01p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no1/">Vol. 3, No. 1 (January 2013)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>Injection Based Dynamic Power Management and a Policy for Multiprocessor Systems</h1>
+<ul class="authors"><li><span class="name">Wei Sun</span><span class="aff">NEC Corporation</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 1, pp. 137–152, January 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n01p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.1_137">DOI: 10.15803/ijnc.3.1_137</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Power consumption has become a critical issue in designing computer systems. Dynamic power management is an approach that aims to reduce power consumption at system level by selectively placing components into low power states. Time-out and prediction based policies are often adopted in practical systems. However, they have to accurately determine the time in low power state and otherwise the saved power consumption is not worth the loss of performance. In this paper, a power management for multiprocessor systems is proposed to optimally reduce the power consumption of multiple processors. The key feature of the proposed power management is that how long to place a processor into low power state is determined in advance but not decided when a processor becomes idle. Thus, many off-time quanta are pre-determined beforehand. The proposed power management schedules the off-time quanta to processors and a processor is placed into low power state if an off-time quantum is assigned to it. It seems that processors execute special tasks which just reduce the power supplied to them. Hence, the off-time quanta are also named sleep tasks, which are virtual and injected into the original task traffic. By doing so, the inaccurate time length of sleep tasks hardly impacts on the performance, because if a processor is blocked by a sleep task there is another one available except that all the others are blocked at the same time. Then a probabilistic policy is also proposed to optimally assign sleep tasks from the waiting queue to the processors for minimum loss of performance. In the proposed policy, high priority is given to real tasks and sleep tasks are serviced only on necessity. The analysis of the probabilistic policy is performed on a queueing model and shows that the policy is asymptotically optimal. The proposed power management and policy are further examined in empirical studies.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Power management</span><span>Injection</span><span>Policy</span><span>Multiprocessor systems</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Wei Sun, "Injection Based Dynamic Power Management and a Policy for Multiprocessor Systems," <i>International Journal of Networking and Computing</i>, vol. 3, no. 1, pp. 137–152, 2013. doi: 10.15803/ijnc.3.1_137</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n01p09,
+  author  = {Wei Sun},
+  title   = {Injection Based Dynamic Power Management and a Policy for Multiprocessor Systems},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {1},
+  pages   = {137--152},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.1_137},
+  url     = {https://ijnc-journal.github.io/articles/v03n01p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

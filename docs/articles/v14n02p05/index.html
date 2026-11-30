@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method for Detecting DoH Communications from Non-Encrypted Information at a Middlebox | IJNC</title>
+<meta name="description" content="DNS over HTTPS (DoH) enhances user privacy by encrypting DNS communications over HTTPS instead of plaintext. When all DNS messages are sent in plaintext, DNS queries can be examined and domain filtering applied if the queried domain name is identified as a phishing site or other such undesirable sit">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v14n02p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Method for Detecting DoH Communications from Non-Encrypted Information at a Middlebox">
+<meta name="citation_author" content="Yuya Takanashi">
+<meta name="citation_author_institution" content="University of Tsukuba">
+<meta name="citation_author" content="Shigetomo Kimura">
+<meta name="citation_author_institution" content="University of Tsukuba">
+<meta name="citation_publication_date" content="2024/07/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="14">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="157">
+<meta name="citation_lastpage" content="185">
+<meta name="citation_doi" content="10.15803/ijnc.14.2_157">
+<meta name="citation_keywords" content="DoH Detection Method; Non-Encrypted Information; DNS over HTTPS; DNS; HTTPS">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v14n02p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v14n02p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Method for Detecting DoH Communications from Non-Encrypted Information at a Middlebox">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v14n02p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol14/no2/">Vol. 14, No. 2 (July 2024)</a></p>
+<article class="article">
+<p class="section-label">Special issue on the Eleventh International Symposium on Networking and Computing</p>
+<h1>Method for Detecting DoH Communications from Non-Encrypted Information at a Middlebox</h1>
+<ul class="authors"><li><span class="name">Yuya Takanashi</span><span class="aff">University of Tsukuba</span></li><li><span class="name">Shigetomo Kimura</span><span class="aff">University of Tsukuba</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 14, No. 2, pp. 157–185, July 2024</p>
+<p class="actions"><a class="button" href="/pdf/v14n02p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.14.2_157">DOI: 10.15803/ijnc.14.2_157</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>DNS over HTTPS (DoH) enhances user privacy by encrypting DNS communications over HTTPS instead of plaintext. When all DNS messages are sent in plaintext, DNS queries can be examined and domain filtering applied if the queried domain name is identified as a phishing site or other such undesirable site. However, if DNS messages are encrypted over HTTPS, it can create many problems for network administrators. This paper proposes a method for detecting DoH communications from only non-encrypted information on a middlebox between user and resolvers by exploiting the fact that users always send a DNS query before they access a new domain. The middlebox can also identify the destination of the detected DoH traffic so that network administrators can recommend users to send DNS messages to a local DoH resolver with domain filtering instead of sending them to an open DoH resolver. In experiments to detect DoH communications during real communication from a web browser we achieved detection accuracy rates reaching 100% under certain parameters when the number of access IP addresses exceeded 350. To confirm the accuracy and generalizability of our experiments, the proposed method was also applied to captured HTTPS traffic data involving different web browsers and different DoH resolvers with an almost identical level of detection accuracy.</p></div>
+<h2>Keywords</h2><p class="kw"><span>DoH Detection Method</span><span>Non-Encrypted Information</span><span>DNS over HTTPS</span><span>DNS</span><span>HTTPS</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yuya Takanashi and Shigetomo Kimura, "Method for Detecting DoH Communications from Non-Encrypted Information at a Middlebox," <i>International Journal of Networking and Computing</i>, vol. 14, no. 2, pp. 157–185, 2024. doi: 10.15803/ijnc.14.2_157</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v14n02p05,
+  author  = {Yuya Takanashi and Shigetomo Kimura},
+  title   = {Method for Detecting DoH Communications from Non-Encrypted Information at a Middlebox},
+  journal = {International Journal of Networking and Computing},
+  volume  = {14},
+  number  = {2},
+  pages   = {157--185},
+  year    = {2024},
+  doi     = {10.15803/ijnc.14.2_157},
+  url     = {https://ijnc-journal.github.io/articles/v14n02p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predicting Performance of Communications and Computations under Memory Contention in Distributed HPC Systems | IJNC</title>
+<meta name="description" content="To amortize the cost of MPI communications, distributed parallel HPC applications can overlap network communications with computations in the hope that it improves global application performance. When using this technique, both computations and communications are running at the same time. But comput">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v13n01p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Predicting Performance of Communications and Computations under Memory Contention in Distributed HPC Systems">
+<meta name="citation_author" content="Alexandre Denis">
+<meta name="citation_author_institution" content="INRIA">
+<meta name="citation_author" content="Emmanuel Jeannot">
+<meta name="citation_author_institution" content="INRIA">
+<meta name="citation_author" content="Philippe Swartvagher">
+<meta name="citation_author_institution" content="INRIA">
+<meta name="citation_publication_date" content="2023/01/07">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="13">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="62">
+<meta name="citation_lastpage" content="91">
+<meta name="citation_doi" content="10.15803/ijnc.13.1_62">
+<meta name="citation_keywords" content="HPC; MPI; Memory Contention; NUMA; Bandwidth; Predictive Models; Multicore Processing">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v13n01p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v13n01p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Predicting Performance of Communications and Computations under Memory Contention in Distributed HPC Systems">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v13n01p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol13/no1/">Vol. 13, No. 1 (January 2023)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2022</p>
+<h1>Predicting Performance of Communications and Computations under Memory Contention in Distributed HPC Systems</h1>
+<ul class="authors"><li><span class="name">Alexandre Denis</span><span class="aff">INRIA</span></li><li><span class="name">Emmanuel Jeannot</span><span class="aff">INRIA</span></li><li><span class="name">Philippe Swartvagher</span><span class="aff">INRIA</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 13, No. 1, pp. 62–91, January 2023</p>
+<p class="actions"><a class="button" href="/pdf/v13n01p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.13.1_62">DOI: 10.15803/ijnc.13.1_62</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>To amortize the cost of MPI communications, distributed parallel HPC applications can overlap network communications with computations in the hope that it improves global application performance. When using this technique, both computations and communications are running at the same time. But computation usually also performs some data movements. Since data for computations and for communications use the same memory system, memory contention may occur when computations are memory-bound and large messages are transmitted through the network at the same time. In this paper we propose a model to predict memory bandwidth for computations and for communications when they are executed side by side, according to data locality and taking contention into account. Elaboration of the model allowed to better understand locations of bottleneck in the memory system and what are the strategies of the memory system in case of contention. The model was evaluated on many platforms with different characteristics, and showed a prediction error in average lower than 4 %.</p></div>
+<h2>Keywords</h2><p class="kw"><span>HPC</span><span>MPI</span><span>Memory Contention</span><span>NUMA</span><span>Bandwidth</span><span>Predictive Models</span><span>Multicore Processing</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Alexandre Denis, Emmanuel Jeannot and Philippe Swartvagher, "Predicting Performance of Communications and Computations under Memory Contention in Distributed HPC Systems," <i>International Journal of Networking and Computing</i>, vol. 13, no. 1, pp. 62–91, 2023. doi: 10.15803/ijnc.13.1_62</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v13n01p05,
+  author  = {Alexandre Denis and Emmanuel Jeannot and Philippe Swartvagher},
+  title   = {Predicting Performance of Communications and Computations under Memory Contention in Distributed HPC Systems},
+  journal = {International Journal of Networking and Computing},
+  volume  = {13},
+  number  = {1},
+  pages   = {62--91},
+  year    = {2023},
+  doi     = {10.15803/ijnc.13.1_62},
+  url     = {https://ijnc-journal.github.io/articles/v13n01p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

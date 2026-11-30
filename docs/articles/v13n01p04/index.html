@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Transfer API and its Performance Model for Rank-Level Approximate Computing on HPC Systems | IJNC</title>
+<meta name="description" content="The application of approximate computing (AC) in optimizing tradeoffs among performance, power consumption, and accuracy of computation results can be improved by adjusting data precision in applications. The importance of AC has increased over the years as it is used to maximize performance even wi">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v13n01p04/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Data Transfer API and its Performance Model for Rank-Level Approximate Computing on HPC Systems">
+<meta name="citation_author" content="Yoshiyuki Morie">
+<meta name="citation_author_institution" content="Teikyo University">
+<meta name="citation_author" content="Yasutaka Wada">
+<meta name="citation_author_institution" content="Meisei University">
+<meta name="citation_author" content="Ryohei Kobayashi">
+<meta name="citation_author_institution" content="University of Tsukuba">
+<meta name="citation_author" content="Ryuichi Sakamoto">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_publication_date" content="2023/01/07">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="13">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="48">
+<meta name="citation_lastpage" content="61">
+<meta name="citation_doi" content="10.15803/ijnc.13.1_48">
+<meta name="citation_keywords" content="Approximate Computing; Data Transfer API; High Performance Computing Systems; Performance Modeling">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v13n01p04/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v13n01p04.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Data Transfer API and its Performance Model for Rank-Level Approximate Computing on HPC Systems">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v13n01p04/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol13/no1/">Vol. 13, No. 1 (January 2023)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2022</p>
+<h1>Data Transfer API and its Performance Model for Rank-Level Approximate Computing on HPC Systems</h1>
+<ul class="authors"><li><span class="name">Yoshiyuki Morie</span><span class="aff">Teikyo University</span></li><li><span class="name">Yasutaka Wada</span><span class="aff">Meisei University</span></li><li><span class="name">Ryohei Kobayashi</span><span class="aff">University of Tsukuba</span></li><li><span class="name">Ryuichi Sakamoto</span><span class="aff">Tokyo Institute of Technology</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 13, No. 1, pp. 48–61, January 2023</p>
+<p class="actions"><a class="button" href="/pdf/v13n01p04.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.13.1_48">DOI: 10.15803/ijnc.13.1_48</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The application of approximate computing (AC) in optimizing tradeoffs among performance, power consumption, and accuracy of computation results can be improved by adjusting data precision in applications. The importance of AC has increased over the years as it is used to maximize performance even with limited power budget and hardware resources in high performance computing (HPC) systems that require more precise computations. To apply AC for HPC applications effectively, we must consider the character of each message passing interface (MPI) rank in an application and optimize it by adjusting its data precision. This rank-level AC ensures that ranks and threads in an application run with data precision and perform data transfer while converting the precision of target data. In this paper, we have proposed and evaluated data pack/unpack application programming interfaces (APIs), which are applicable for standard MPI programs run on HPC systems, for converting the precision of target data. The proposed APIs enable us to express data transfer among ranks with different precisions. In addition, we have also developed a reasonable performance model to select an appropriate data transfer API for maximizing performance with rank-level AC based on performance evaluation with various HPC systems.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Approximate Computing</span><span>Data Transfer API</span><span>High Performance Computing Systems</span><span>Performance Modeling</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yoshiyuki Morie, Yasutaka Wada, Ryohei Kobayashi and Ryuichi Sakamoto, "Data Transfer API and its Performance Model for Rank-Level Approximate Computing on HPC Systems," <i>International Journal of Networking and Computing</i>, vol. 13, no. 1, pp. 48–61, 2023. doi: 10.15803/ijnc.13.1_48</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v13n01p04,
+  author  = {Yoshiyuki Morie and Yasutaka Wada and Ryohei Kobayashi and Ryuichi Sakamoto},
+  title   = {Data Transfer API and its Performance Model for Rank-Level Approximate Computing on HPC Systems},
+  journal = {International Journal of Networking and Computing},
+  volume  = {13},
+  number  = {1},
+  pages   = {48--61},
+  year    = {2023},
+  doi     = {10.15803/ijnc.13.1_48},
+  url     = {https://ijnc-journal.github.io/articles/v13n01p04/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

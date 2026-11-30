@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkpointing Strategies for Shared High-Performance Computing Platforms | IJNC</title>
+<meta name="description" content="Input/output (I/O) from various sources often contend for scarcely available bandwidth. For example, checkpoint/restart (CR) protocols can help to ensure application progress in failure-prone environments. However, CR I/O alongside an application&#x27;s normal, requisite I/O can increase I/O contention a">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v09n01p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Checkpointing Strategies for Shared High-Performance Computing Platforms">
+<meta name="citation_author" content="Thomas Herault">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_author" content="Yves Robert">
+<meta name="citation_author_institution" content="ENS Lyon; University of Tennessee">
+<meta name="citation_author" content="Aurelien Bouteiller">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_author" content="Dorian Arnold">
+<meta name="citation_author_institution" content="Emory University">
+<meta name="citation_author" content="Kurt B. Ferreira">
+<meta name="citation_author_institution" content="Center for Computing Research, Sandia National Laboratories">
+<meta name="citation_author" content="George Bosilca">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_author" content="Jack Dongarra">
+<meta name="citation_author_institution" content="University of Manchester; University of Tennessee">
+<meta name="citation_publication_date" content="2019/01/16">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="9">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="28">
+<meta name="citation_lastpage" content="52">
+<meta name="citation_doi" content="10.15803/ijnc.9.1_28">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v09n01p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v09n01p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Checkpointing Strategies for Shared High-Performance Computing Platforms">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v09n01p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol9/no1/">Vol. 9, No. 1 (January 2019)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2018</p>
+<h1>Checkpointing Strategies for Shared High-Performance Computing Platforms</h1>
+<ul class="authors"><li><span class="name">Thomas Herault</span><span class="aff">University of Tennessee</span></li><li><span class="name">Yves Robert</span><span class="aff">ENS Lyon; University of Tennessee</span></li><li><span class="name">Aurelien Bouteiller</span><span class="aff">University of Tennessee</span></li><li><span class="name">Dorian Arnold</span><span class="aff">Emory University</span></li><li><span class="name">Kurt B. Ferreira</span><span class="aff">Center for Computing Research, Sandia National Laboratories</span></li><li><span class="name">George Bosilca</span><span class="aff">University of Tennessee</span></li><li><span class="name">Jack Dongarra</span><span class="aff">University of Manchester; University of Tennessee</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 9, No. 1, pp. 28–52, January 2019</p>
+<p class="actions"><a class="button" href="/pdf/v09n01p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.9.1_28">DOI: 10.15803/ijnc.9.1_28</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Input/output (I/O) from various sources often contend for scarcely available bandwidth. For example, checkpoint/restart (CR) protocols can help to ensure application progress in failure-prone environments.  However, CR I/O alongside an application's normal, requisite I/O can increase I/O contention and might negatively impact performance. In this work, we consider different aspects (system-level scheduling policies and hardware) that optimize the overall performance of concurrently executing CR-based applications that share I/O resources. We provide a theoretical model and derive a set of necessary constraints to minimize the global waste on a given platform. Our results demonstrate that Young/Daly's optimal checkpoint interval, despite providing a sensible metric for a single, undisturbed application, is not sufficient to optimally address resource contention at scale.  We show that by combining optimal checkpointing periods with contention-aware system-level I/O scheduling strategies, we can significantly improve overall application performance and maximize the platform throughput. Finally, we evaluate how specialized hardware, namely burst buffers, may help to mitigate the I/O contention problem.  Overall, these results provide critical analysis and direct guidance on how to design efficient, CR ready, large -scale platforms without a large investment in the I/O subsystem.</p></div>
+
+<h2>How to Cite</h2>
+<p class="cite">Thomas Herault, Yves Robert, Aurelien Bouteiller, Dorian Arnold, Kurt B. Ferreira, George Bosilca and Jack Dongarra, "Checkpointing Strategies for Shared High-Performance Computing Platforms," <i>International Journal of Networking and Computing</i>, vol. 9, no. 1, pp. 28–52, 2019. doi: 10.15803/ijnc.9.1_28</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v09n01p03,
+  author  = {Thomas Herault and Yves Robert and Aurelien Bouteiller and Dorian Arnold and Kurt B. Ferreira and George Bosilca and Jack Dongarra},
+  title   = {Checkpointing Strategies for Shared High-Performance Computing Platforms},
+  journal = {International Journal of Networking and Computing},
+  volume  = {9},
+  number  = {1},
+  pages   = {28--52},
+  year    = {2019},
+  doi     = {10.15803/ijnc.9.1_28},
+  url     = {https://ijnc-journal.github.io/articles/v09n01p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

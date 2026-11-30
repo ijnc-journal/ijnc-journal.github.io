@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Rearrange Unit for Efficient Data Computation | IJNC</title>
+<meta name="description" content="Recently, the demand for computation-intensive applications such as multimedia and AI applications has increased. Data-parallel execution units are typically used for calculations in these applications to increase computational throughput. However, the data required for computation may need to be ac">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n02p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Data Rearrange Unit for Efficient Data Computation">
+<meta name="citation_author" content="Akiyuki Mamiya">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Nobuyuki Yamasaki">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_publication_date" content="2022/07/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="295">
+<meta name="citation_lastpage" content="316">
+<meta name="citation_doi" content="10.15803/ijnc.12.2_295">
+<meta name="citation_keywords" content="convolutional neural network; data-parallel; data rearrange">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n02p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n02p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Data Rearrange Unit for Efficient Data Computation">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n02p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no2/">Vol. 12, No. 2 (July 2022)</a></p>
+<article class="article">
+<p class="section-label">Special issued on the Ninth International Symposium on Networking and Computing</p>
+<h1>Data Rearrange Unit for Efficient Data Computation</h1>
+<ul class="authors"><li><span class="name">Akiyuki Mamiya</span><span class="aff">Keio University</span></li><li><span class="name">Nobuyuki Yamasaki</span><span class="aff">Keio University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 2, pp. 295–316, July 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n02p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.2_295">DOI: 10.15803/ijnc.12.2_295</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Recently, the demand for computation-intensive applications such as multimedia and AI applications has increased. Data-parallel execution units are typically used for calculations in these applications to increase computational throughput. However, the data required for computation may need to be accessed at discontinuous memory addresses, which can reduce computation efficiency. Generally, normal memory access instructions access data blocks of continuously allocated memory addresses, containing both valid and invalid data for computation. These memory access patterns result in low computation density in the data parallel execution units, wasting computation resources. Therefore, simply increasing the number of data-parallel execution units leads to an increase in wasted computational resources, which will become a significant issue in embedded systems where multiple resource limitations exist. It is essential to improve computational efficiency to perform practical computation in such systems. This paper introduces a Data Rearrange Unit (DRU), which gathers and rearranges valid computation data between main memory and execution units. The DRU improves the performance of multimedia and AI application by significantly reducing the access rate from/to main memory and increasing computation efficiency. It is applicable to most hardware architectures, and its effectiveness can be further enhanced by the execution unit interface that directly connects the DRU to the execution unit. We demonstrate the effectiveness of our DRU by implementation on the RMTP SoC, improving convolution throughput on a data-parallel execution unit by a maximum of 94 times while only increasing the total cell area by about 12.7%.</p></div>
+<h2>Keywords</h2><p class="kw"><span>convolutional neural network</span><span>data-parallel</span><span>data rearrange</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Akiyuki Mamiya and Nobuyuki Yamasaki, "Data Rearrange Unit for Efficient Data Computation," <i>International Journal of Networking and Computing</i>, vol. 12, no. 2, pp. 295–316, 2022. doi: 10.15803/ijnc.12.2_295</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n02p05,
+  author  = {Akiyuki Mamiya and Nobuyuki Yamasaki},
+  title   = {Data Rearrange Unit for Efficient Data Computation},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {2},
+  pages   = {295--316},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.2_295},
+  url     = {https://ijnc-journal.github.io/articles/v12n02p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

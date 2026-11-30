@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Adaptive Connection-Establishment Timeout Configuration Method for Bluetooth MANETs in Control Packet Loss Environments | IJNC</title>
+<meta name="description" content="Bluetooth MANETs, which consist of Bluetooth-enabled terminals, are a prospective methodology for mobile ad hoc networks (MANETs). Since Bluetooth is a connection-oriented and a low-power-consumption communication method, terminals must execute time-consuming connection establishment procedures in a">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v10n01p02/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An Adaptive Connection-Establishment Timeout Configuration Method for Bluetooth MANETs in Control Packet Loss Environments">
+<meta name="citation_author" content="Temma Ohtani">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_author" content="Eitaro Kohno">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_author" content="Akifumi Nomasaki">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_author" content="Yoshiaki Kakuda">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_publication_date" content="2020/01/09">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="10">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="25">
+<meta name="citation_lastpage" content="43">
+<meta name="citation_doi" content="10.15803/ijnc.10.1_25">
+<meta name="citation_keywords" content="Bluetooth MANETs; Adaptive connection-establishment timeout configuration; Control packet loss">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v10n01p02/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v10n01p02.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An Adaptive Connection-Establishment Timeout Configuration Method for Bluetooth MANETs in Control Packet Loss Environments">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v10n01p02/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol10/no1/">Vol. 10, No. 1 (January 2020)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>An Adaptive Connection-Establishment Timeout Configuration Method for Bluetooth MANETs in Control Packet Loss Environments</h1>
+<ul class="authors"><li><span class="name">Temma Ohtani</span><span class="aff">Hiroshima City University</span></li><li><span class="name">Eitaro Kohno</span><span class="aff">Hiroshima City University</span></li><li><span class="name">Akifumi Nomasaki</span><span class="aff">Hiroshima City University</span></li><li><span class="name">Yoshiaki Kakuda</span><span class="aff">Hiroshima City University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 10, No. 1, pp. 25–43, January 2020</p>
+<p class="actions"><a class="button" href="/pdf/v10n01p02.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.10.1_25">DOI: 10.15803/ijnc.10.1_25</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Bluetooth MANETs, which consist of Bluetooth-enabled terminals, are a prospective methodology for mobile ad hoc networks (MANETs). Since Bluetooth is a connection-oriented and a low-power-consumption communication method, terminals must execute time-consuming connection establishment procedures in advance. We have to solve the following two problems for Bluetooth MANETs: (1) since terminals move within fields, terminals must establish their connection within a limited time. In addition, (2) since Bluetooth has a shorter range than other technologies, established connections are easily disrupted. In order to solve problem (1), a low-latency connection establishment method has been proposed. However, there is no countermeasure for problem (2). Therefore, the possibility of rapid re-establishment for connections ought to be investigated.<br>In this paper, we have proposed a new adaptive connection-establishment timeout configuration method for environments with control packet loss. Our proposed method employs an adjustment mechanism for control packet loss. We have also implemented our proposed method on Raspberry Pi in order to evaluate our proposed method. To design our proposed method, we have conducted preliminary experiments to investigate the effects on varied connection-establishment timeouts. As a result, we have found that the minimum connection-establishment timeout is 2 seconds. At the same time, we have found that connection establishment failure rates increased as connection-establishment timeouts became shorter than 2 seconds. Especially, when connection-establishment timeouts were less than 2 seconds, the latency of the connection establishment became extremely long. This is due to the presence of a race condition between the processing time of control packets and the connection-establishment timeouts. From these results, we have set an adjustable interval of connection-establishment timeouts between 2 to 5 seconds. 5 seconds is the native default value of Bluetooth’s connection-establishment time-out. We have also conducted experiments of our proposed method in varying packet loss rate scenarios, and have confirmed the effectiveness of our proposed method.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Bluetooth MANETs</span><span>Adaptive connection-establishment timeout configuration</span><span>Control packet loss</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Temma Ohtani, Eitaro Kohno, Akifumi Nomasaki and Yoshiaki Kakuda, "An Adaptive Connection-Establishment Timeout Configuration Method for Bluetooth MANETs in Control Packet Loss Environments," <i>International Journal of Networking and Computing</i>, vol. 10, no. 1, pp. 25–43, 2020. doi: 10.15803/ijnc.10.1_25</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v10n01p02,
+  author  = {Temma Ohtani and Eitaro Kohno and Akifumi Nomasaki and Yoshiaki Kakuda},
+  title   = {An Adaptive Connection-Establishment Timeout Configuration Method for Bluetooth MANETs in Control Packet Loss Environments},
+  journal = {International Journal of Networking and Computing},
+  volume  = {10},
+  number  = {1},
+  pages   = {25--43},
+  year    = {2020},
+  doi     = {10.15803/ijnc.10.1_25},
+  url     = {https://ijnc-journal.github.io/articles/v10n01p02/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

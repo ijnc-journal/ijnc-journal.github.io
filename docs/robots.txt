@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ijnc-journal.github.io/sitemap.xml

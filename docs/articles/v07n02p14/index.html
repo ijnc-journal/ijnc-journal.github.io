@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On the Cost of Waking Up | IJNC</title>
+<meta name="description" content="Often, in a distributed system, a task must be performed in which all entities must be involved; however only some of them are active, while the others are inactive, unaware of the new computation that has to take place. In these situations, all entities must become active, a task known as Wake-Up. ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v07n02p14/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="On the Cost of Waking Up">
+<meta name="citation_author" content="Stefan Dobrev">
+<meta name="citation_author_institution" content="Slovak Academy of Sciences">
+<meta name="citation_author" content="Rastislav Královic">
+<meta name="citation_author_institution" content="Comenius University">
+<meta name="citation_author" content="Nicola Santoro">
+<meta name="citation_author_institution" content="Carleton University">
+<meta name="citation_publication_date" content="2017/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="7">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="336">
+<meta name="citation_lastpage" content="348">
+<meta name="citation_doi" content="10.15803/ijnc.7.2_336">
+<meta name="citation_keywords" content="distributed algorithms; message complexity; sense of direction; complete networks; complete bipartite graphs; hypercubes; wake-up; reset; election">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v07n02p14/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v07n02p14.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="On the Cost of Waking Up">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v07n02p14/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol7/no2/">Vol. 7, No. 2 (July 2017)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fourth International Symposium on Computing and Networking</p>
+<h1>On the Cost of Waking Up</h1>
+<ul class="authors"><li><span class="name">Stefan Dobrev</span><span class="aff">Slovak Academy of Sciences</span></li><li><span class="name">Rastislav Královic</span><span class="aff">Comenius University</span></li><li><span class="name">Nicola Santoro</span><span class="aff">Carleton University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 7, No. 2, pp. 336–348, July 2017</p>
+<p class="actions"><a class="button" href="/pdf/v07n02p14.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.7.2_336">DOI: 10.15803/ijnc.7.2_336</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Often, in a distributed system, a task must be performed in which all entities must be involved; however only some of them are active, while the others are inactive, unaware of the new computation that has to take place. In these situations, all entities must become active, a task known as Wake-Up. It is not difficult to see that Broadcast is just the special case of the Wake-Up problem, when there is only one initially active entity. Both problems can be solved with the same trivial but expensive solution: Flooding. More efficient broadcast protocols exist for some classes of dense interconnection networks. The research question we examine is whether also wake-up can be performed significantly better in three classes of regular interconnection networks: hypercubes, complete networks, and regular complete bipartite graphs.</p><p>In a <em>d</em>-dimensional <em>hypercube</em> network of <em>n</em> nodes, the cost of broadcasting is Theta(<em>n</em>) even if the edge labeling is arbitrary and the network is asynchronous. We show that, instead, wake-up requires Omega(<em>n</em> log <em>n</em>) message transmissions in the worst case, even if the network is synchronous and has sense of direction. Similarly, in a regular <em>complete bipartite</em> network <em>K</em><sub><em>p,p</em></sub> of <em>n</em>=2<em>p</em> anonymous entities the cost of broadcasting is Theta(<em>n</em>) even if the edge labeling is arbitrary and the network is asynchronous; instead, we show that wake-up requires Theta(<em>n</em><sup>2</sup>) message transmissions in the worst case, even if the network is synchronous and has sense of direction.</p><p>In a <em>complete</em> network <em>K</em><sub><em>n</em></sub> of <em>n</em> entities, the cost of broadcasting is minimal: <em>n</em>-1 message transmissions suffice even if the entities are anonymous. In this paper we prove that the cost of wake-up is order of magnitude higher. In the case of anonymous entities, Omega(<em>n</em><sup>2</sup>) message transmissions are needed in the worst case, even if the network is fully synchronous and has sense of direction. In the case of entities with distinct ids, Omega(<em>n </em>log <em>n</em>) transmissions need to be performed and the bound is tight. This shows that, when the entities have Ids, Wake-Up is computationally as costly as the apparently more complex Election problem.</p></div>
+<h2>Keywords</h2><p class="kw"><span>distributed algorithms</span><span>message complexity</span><span>sense of direction</span><span>complete networks</span><span>complete bipartite graphs</span><span>hypercubes</span><span>wake-up</span><span>reset</span><span>election</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Stefan Dobrev, Rastislav Královic and Nicola Santoro, "On the Cost of Waking Up," <i>International Journal of Networking and Computing</i>, vol. 7, no. 2, pp. 336–348, 2017. doi: 10.15803/ijnc.7.2_336</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v07n02p14,
+  author  = {Stefan Dobrev and Rastislav Královic and Nicola Santoro},
+  title   = {On the Cost of Waking Up},
+  journal = {International Journal of Networking and Computing},
+  volume  = {7},
+  number  = {2},
+  pages   = {336--348},
+  year    = {2017},
+  doi     = {10.15803/ijnc.7.2_336},
+  url     = {https://ijnc-journal.github.io/articles/v07n02p14/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

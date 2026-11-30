@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceleration of AES encryption on CUDA GPU | IJNC</title>
+<meta name="description" content="GPU exhibits the capability for applications with a high level of parallelism despite its low cost. The support of integer and logical instructions by the latest generation of GPUs enables us to implement cipher algorithms more easily. However, decisions such as parallel processing granularity and m">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v02n01p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Acceleration of AES encryption on CUDA GPU">
+<meta name="citation_author" content="Keisuke Iwai">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Naoki Nishikawa">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Takakazu Kurokawa">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_publication_date" content="2012/01/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="2">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="131">
+<meta name="citation_lastpage" content="145">
+<meta name="citation_doi" content="10.15803/ijnc.2.1_131">
+<meta name="citation_keywords" content="GPGPU; AES; Accelerator">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v02n01p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v02n01p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Acceleration of AES encryption on CUDA GPU">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v02n01p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol2/no1/">Vol. 2, No. 1 (January 2012)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>Acceleration of AES encryption on CUDA GPU</h1>
+<ul class="authors"><li><span class="name">Keisuke Iwai</span><span class="aff">National Defense Academy</span></li><li><span class="name">Naoki Nishikawa</span><span class="aff">National Defense Academy</span></li><li><span class="name">Takakazu Kurokawa</span><span class="aff">National Defense Academy</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 2, No. 1, pp. 131–145, January 2012</p>
+<p class="actions"><a class="button" href="/pdf/v02n01p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.2.1_131">DOI: 10.15803/ijnc.2.1_131</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>GPU exhibits the capability for applications with a high level of parallelism despite its low cost. The support of integer and logical instructions by the latest generation of GPUs enables us to implement cipher algorithms more easily. However, decisions such as parallel processing granularity and memory allocation impose a heavy burden on programmers. Therefore, this paper presents results of several experiments that were conducted to elucidate the relation between memory allocation styles of variables of AES and granularity as the parallelism exploited from AES encoding processes using CUDA with an NVIDIA GeForce GTX285 (Nvidia Corp.). Results of these experiments showed that the 16 bytes/thread granularity had the highest performance. It achieved approximately 35 Gbps throughput. It also exhibited differences of memory allocation and granularity effects around 2%–30% for performance in standard implementation. It shows that the decision of granularity and memory allocation is the most important factor for effective processing in AES encryption on GPU. Moreover, implementation with overlapping between processing and data transfer yielded 22.5 Gbps throughput including the data transfer time.</p></div>
+<h2>Keywords</h2><p class="kw"><span>GPGPU</span><span>AES</span><span>Accelerator</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Keisuke Iwai, Naoki Nishikawa and Takakazu Kurokawa, "Acceleration of AES encryption on CUDA GPU," <i>International Journal of Networking and Computing</i>, vol. 2, no. 1, pp. 131–145, 2012. doi: 10.15803/ijnc.2.1_131</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v02n01p09,
+  author  = {Keisuke Iwai and Naoki Nishikawa and Takakazu Kurokawa},
+  title   = {Acceleration of AES encryption on CUDA GPU},
+  journal = {International Journal of Networking and Computing},
+  volume  = {2},
+  number  = {1},
+  pages   = {131--145},
+  year    = {2012},
+  doi     = {10.15803/ijnc.2.1_131},
+  url     = {https://ijnc-journal.github.io/articles/v02n01p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Structures and Algorithms for Counting Problems on Graphs using GPU | IJNC</title>
+<meta name="description" content="The availability and utility of large numbers of Graphical Processing Units (GPUs) have enabled parallel computations using extensive multi-threading. Sequential access to global memory and contention at the size-limited shared memory have been main impediments to fully exploiting potential performa">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n02p08/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Data Structures and Algorithms for Counting Problems on Graphs using GPU">
+<meta name="citation_author" content="Amlan Chatterjee">
+<meta name="citation_author_institution" content="University of Oklahoma">
+<meta name="citation_author" content="Sridhar Radhakrishnan">
+<meta name="citation_author_institution" content="University of Oklahoma">
+<meta name="citation_author" content="John K. Antonio">
+<meta name="citation_author_institution" content="University of Oklahoma">
+<meta name="citation_publication_date" content="2013/07/10">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="264">
+<meta name="citation_lastpage" content="288">
+<meta name="citation_doi" content="10.15803/ijnc.3.2_264">
+<meta name="citation_keywords" content="Counting Subgraphs; GPU Computation; CUDA">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n02p08/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n02p08.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Data Structures and Algorithms for Counting Problems on Graphs using GPU">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n02p08/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no2/">Vol. 3, No. 2 (July 2013)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>Data Structures and Algorithms for Counting Problems on Graphs using GPU</h1>
+<ul class="authors"><li><span class="name">Amlan Chatterjee</span><span class="aff">University of Oklahoma</span></li><li><span class="name">Sridhar Radhakrishnan</span><span class="aff">University of Oklahoma</span></li><li><span class="name">John K. Antonio</span><span class="aff">University of Oklahoma</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 2, pp. 264–288, July 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n02p08.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.2_264">DOI: 10.15803/ijnc.3.2_264</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The availability and utility of large numbers of Graphical Processing Units (GPUs) have enabled parallel computations using extensive multi-threading. Sequential access to global memory and contention at the size-limited shared memory have been main impediments to fully exploiting potential performance in architectures having a massive number of GPUs. After performing extensive study of data structures and complexity analysis of various data access methodologies, we propose novel memory storage and retrieval techniques that enable parallel graph computations to overcome the above issues. More specifically, given a graph G = (V,E) and an integer k <= |V |, we provide both storage techniques and algorithms to count the number of: a) connected subgraphs of size k; b) k cliques; and c) k independent sets, all of which can be exponential in number. Our storage techniques are based on creating a breadth-first search tree and storing it along with non-tree edges in a novel way. Our experiments solve the above mentioned problems by using both naive and advanced data structures on the CPU and GPU. Speedup is achieved by solving the problems on the GPU even using a brute-force approach as compared to the implementations on the CPU. Utilizing the knowledge of BFS-tree properties, the performance gain on the GPU increases and ultimately outperforms the CPU by a factor of at least 5 for graphs that completely fit in the shared memory and by a factor of 10 for larger graphs stored using the global memory. The counting problems mentioned above have many uses, including the analysis of social networks.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Counting Subgraphs</span><span>GPU Computation</span><span>CUDA</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Amlan Chatterjee, Sridhar Radhakrishnan and John K. Antonio, "Data Structures and Algorithms for Counting Problems on Graphs using GPU," <i>International Journal of Networking and Computing</i>, vol. 3, no. 2, pp. 264–288, 2013. doi: 10.15803/ijnc.3.2_264</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n02p08,
+  author  = {Amlan Chatterjee and Sridhar Radhakrishnan and John K. Antonio},
+  title   = {Data Structures and Algorithms for Counting Problems on Graphs using GPU},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {2},
+  pages   = {264--288},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.2_264},
+  url     = {https://ijnc-journal.github.io/articles/v03n02p08/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Application Productivity and Performance Evaluation of Transparent Locality-aware One-sided Communication Primitives | IJNC</title>
+<meta name="description" content="Nowadays, the individual nodes of a distributed parallel computer consist of multi- or many-core processors allowing to execute more than one process per node. The large difference in communication speed within a node through shared memory, versus across nodes through the network interconnect, requi">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v07n02p04/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Application Productivity and Performance Evaluation of Transparent Locality-aware One-sided Communication Primitives">
+<meta name="citation_author" content="Huan Zhou">
+<meta name="citation_author_institution" content="University of Stuttgart">
+<meta name="citation_author" content="José Gracia">
+<meta name="citation_author_institution" content="University of Stuttgart">
+<meta name="citation_publication_date" content="2017/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="7">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="136">
+<meta name="citation_lastpage" content="153">
+<meta name="citation_doi" content="10.15803/ijnc.7.2_136">
+<meta name="citation_keywords" content="Locality-awareness; MPI; DART; DART-MPI; blocking; non-blocking; one-sided communication; programmer productivity">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v07n02p04/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v07n02p04.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Application Productivity and Performance Evaluation of Transparent Locality-aware One-sided Communication Primitives">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v07n02p04/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol7/no2/">Vol. 7, No. 2 (July 2017)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fourth International Symposium on Computing and Networking</p>
+<h1>Application Productivity and Performance Evaluation of Transparent Locality-aware One-sided Communication Primitives</h1>
+<ul class="authors"><li><span class="name">Huan Zhou</span><span class="aff">University of Stuttgart</span></li><li><span class="name">José Gracia</span><span class="aff">University of Stuttgart</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 7, No. 2, pp. 136–153, July 2017</p>
+<p class="actions"><a class="button" href="/pdf/v07n02p04.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.7.2_136">DOI: 10.15803/ijnc.7.2_136</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Nowadays, the individual nodes of a distributed parallel computer consist of multi- or many-core processors allowing to execute more than one process per node. The large difference in communication speed within a node through shared memory, versus across nodes through the network interconnect, requires to use locality-aware communication schemes for any efficient distributed application. However, writing an efficient locality-aware MPI code is complex and error-prone, because the developer has to use very different APIs for communication operations within and across nodes, respectively, and manage inter-process synchronization. In this paper, we analyze and enhance a recent one-sided communication model, namely DART-MPI, which is implemented on top of MPI-3. In this runtime system, the complexities of handling locality-awareness of MPI memory access operations, either remote or local, and the related synchronization calls are hidden inside the related DART-MPI interfaces resulting in concise code and improved application and developer productivity. We have carried out in-depth evaluation of our DART-MPI system. Foremost, a micro benchmark is conducted to help understanding the prime performance overhead of implementing APIs in DART-MPI system, which is small and becomes negligible with the growing message sizes. We then compare the performance of DART-MPI and flat MPI without locality awareness, in particular blocking and non-blocking memory operations, using a realistic scientific application on a large-scale supercomputer. The comparison demonstrates that in most cases the DART-MPI version of this application shows better performance than the flat MPI version. Further, we compare the DART-MPI version to a functionally equivalent MPI version, which thus includes code to deal with data-locality, and show that DART-MPI realizes almost the full potential of highly optimized MPI while maintaining high productivity for non-expert programmers.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Locality-awareness</span><span>MPI</span><span>DART</span><span>DART-MPI</span><span>blocking</span><span>non-blocking</span><span>one-sided communication</span><span>programmer productivity</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Huan Zhou and José Gracia, "Application Productivity and Performance Evaluation of Transparent Locality-aware One-sided Communication Primitives," <i>International Journal of Networking and Computing</i>, vol. 7, no. 2, pp. 136–153, 2017. doi: 10.15803/ijnc.7.2_136</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v07n02p04,
+  author  = {Huan Zhou and José Gracia},
+  title   = {Application Productivity and Performance Evaluation of Transparent Locality-aware One-sided Communication Primitives},
+  journal = {International Journal of Networking and Computing},
+  volume  = {7},
+  number  = {2},
+  pages   = {136--153},
+  year    = {2017},
+  doi     = {10.15803/ijnc.7.2_136},
+  url     = {https://ijnc-journal.github.io/articles/v07n02p04/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

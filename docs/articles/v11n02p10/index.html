@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient Mixed-Precision Tall-and-Skinny Matrix-Matrix Multiplication for GPUs | IJNC</title>
+<meta name="description" content="General matrix-matrix multiplication (GEMM) is a commonly used BLAS level-3 routine in big data analysis and scientific computations. To further enhance the capability for GEMM computation on GPUs, manufacturers have introduced dedicated hardware for tensor and matrix operations into modern GPU arch">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p10/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Efficient Mixed-Precision Tall-and-Skinny Matrix-Matrix Multiplication for GPUs">
+<meta name="citation_author" content="Hao Tang">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Kazuhiko Komatsu">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Masayuki Sato">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Hiroaki Kobayashi">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="267">
+<meta name="citation_lastpage" content="282">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_267">
+<meta name="citation_keywords" content="GEMM; GPU; Optimization">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p10/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p10.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Efficient Mixed-Precision Tall-and-Skinny Matrix-Matrix Multiplication for GPUs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p10/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>Efficient Mixed-Precision Tall-and-Skinny Matrix-Matrix Multiplication for GPUs</h1>
+<ul class="authors"><li><span class="name">Hao Tang</span><span class="aff">Tohoku University</span></li><li><span class="name">Kazuhiko Komatsu</span><span class="aff">Tohoku University</span></li><li><span class="name">Masayuki Sato</span><span class="aff">Tohoku University</span></li><li><span class="name">Hiroaki Kobayashi</span><span class="aff">Tohoku University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 267–282, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p10.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_267">DOI: 10.15803/ijnc.11.2_267</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>General matrix-matrix multiplication (GEMM) is a commonly used BLAS level-3 routine in big data analysis and scientific computations. To further enhance the capability for GEMM computation on GPUs, manufacturers have introduced dedicated hardware for tensor and matrix operations into modern GPU architectures, which is called the Tensor Core unit. Mixed-precision GEMM based on the Tensor Core units has been introduced into many BLAS libraries and deep learning frameworks. However, these implementations are usually designed for large square matrices while these implementations tend to have a low performance for irregular-shaped matrices, especially for tall-and-skinny matrices. This paper discusses on optimizing the GEMM computation suited for tall-and-skinny matrices on GPUs with three optimization methods: task mapping, memory access, and efficient use of Tensor core units by filling multiple fragments. First, the task mapping pattern of GEMM is optimized to make the implementation avoid launching too many thread blocks even when the sizes of input matrices are large. Second, the memory access pattern is optimized for half-precision tall-and-skinny matrices stored in the row-major layout. Third, Tensor Core units are effectively used even for extremely skinny matrices by filling multiple fragments into a Tensor Core operation. To examine the effectiveness of the proposed optimization methods, the experiments are conducted in two cases of GEMM that take tall-and-skinny matrices as input. With the proposed optimization methods, the evaluation results show that the optimized GEMM algorithms can make 1.07× to 3.19× and 1.04× to 3.70× speedups compared with the latest cuBLAS library on NVIDIA V100 and NVIDIA A100, respectively. By reducing the usage of the Tensor Core operations and utilizing the optimized memory access pattern, the optimized GEMM algorithms can save the energy consumptions of V100 and A100 by 34% to 74% and 62% to 82%, respectively.</p></div>
+<h2>Keywords</h2><p class="kw"><span>GEMM</span><span>GPU</span><span>Optimization</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Hao Tang, Kazuhiko Komatsu, Masayuki Sato and Hiroaki Kobayashi, "Efficient Mixed-Precision Tall-and-Skinny Matrix-Matrix Multiplication for GPUs," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 267–282, 2021. doi: 10.15803/ijnc.11.2_267</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p10,
+  author  = {Hao Tang and Kazuhiko Komatsu and Masayuki Sato and Hiroaki Kobayashi},
+  title   = {Efficient Mixed-Precision Tall-and-Skinny Matrix-Matrix Multiplication for GPUs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {267--282},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_267},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p10/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

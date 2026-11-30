@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PZLAST: an ultra-fast sequence similarity search tool implemented on a MIMD processor | IJNC</title>
+<meta name="description" content="We have developed an ultra-fast sequence similarity search tool named PZLAST on a MIMD processor PEZY-SC2. In this paper, we show the merit of MIMD features in reducing the load imbalance among the threads. They are also effective in the implementation of the alignment for long sequences. Additional">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n02p13/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="PZLAST: an ultra-fast sequence similarity search tool implemented on a MIMD processor">
+<meta name="citation_author" content="Hitoshi Ishikawa">
+<meta name="citation_author_institution" content="PEZY Computing, K.K.">
+<meta name="citation_author" content="Hiroshi Mori">
+<meta name="citation_author_institution" content="National Institute of Genetics">
+<meta name="citation_author" content="Koichi Higashi">
+<meta name="citation_author_institution" content="National Institute of Genetics">
+<meta name="citation_author" content="Yoshiaki Kato">
+<meta name="citation_author_institution" content="RIKEN">
+<meta name="citation_author" content="Tomofumi Sakai">
+<meta name="citation_author_institution" content="Infinite Curation, Inc">
+<meta name="citation_author" content="Toshikazu Ebisuzaki">
+<meta name="citation_author_institution" content="RIKEN">
+<meta name="citation_author" content="Ken Kurokawa">
+<meta name="citation_author_institution" content="National Institute of Genetics">
+<meta name="citation_publication_date" content="2022/07/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="446">
+<meta name="citation_lastpage" content="466">
+<meta name="citation_doi" content="10.15803/ijnc.12.2_446">
+<meta name="citation_keywords" content="Sequence Similarity Search Tool; MIMD Processor; PEZY-SC; PEZY-SC2; BLAST; CLAST; PZLAST">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n02p13/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n02p13.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="PZLAST: an ultra-fast sequence similarity search tool implemented on a MIMD processor">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n02p13/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no2/">Vol. 12, No. 2 (July 2022)</a></p>
+<article class="article">
+<p class="section-label">Special issued on the Ninth International Symposium on Networking and Computing</p>
+<h1>PZLAST: an ultra-fast sequence similarity search tool implemented on a MIMD processor</h1>
+<ul class="authors"><li><span class="name">Hitoshi Ishikawa</span><span class="aff">PEZY Computing, K.K.</span></li><li><span class="name">Hiroshi Mori</span><span class="aff">National Institute of Genetics</span></li><li><span class="name">Koichi Higashi</span><span class="aff">National Institute of Genetics</span></li><li><span class="name">Yoshiaki Kato</span><span class="aff">RIKEN</span></li><li><span class="name">Tomofumi Sakai</span><span class="aff">Infinite Curation, Inc</span></li><li><span class="name">Toshikazu Ebisuzaki</span><span class="aff">RIKEN</span></li><li><span class="name">Ken Kurokawa</span><span class="aff">National Institute of Genetics</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 2, pp. 446–466, July 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n02p13.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.2_446">DOI: 10.15803/ijnc.12.2_446</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>We have developed an ultra-fast sequence similarity search tool named PZLAST on a MIMD processor PEZY-SC2. In this paper, we show the merit of MIMD features in reducing the load imbalance among the threads. They are also effective in the implementation of the alignment for long sequences. Additionally, we point out two problems related to the implementation on an ultra-parallel computation accelerator as follows: (1) Deciding the optimal amount of inputs prior to the run is extremely difficult and usually even impossible, and (2) Keeping up the parallelism efficiently throughout the whole computation is not always possible. A feedback strategy and an accumulation strategy are proposed to overcome these problems and their results are shown to be valuable in reducing the accidental memory overflow in runtime and speeding up the processing time.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Sequence Similarity Search Tool</span><span>MIMD Processor</span><span>PEZY-SC</span><span>PEZY-SC2</span><span>BLAST</span><span>CLAST</span><span>PZLAST</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Hitoshi Ishikawa, Hiroshi Mori, Koichi Higashi, Yoshiaki Kato, Tomofumi Sakai, Toshikazu Ebisuzaki and Ken Kurokawa, "PZLAST: an ultra-fast sequence similarity search tool implemented on a MIMD processor," <i>International Journal of Networking and Computing</i>, vol. 12, no. 2, pp. 446–466, 2022. doi: 10.15803/ijnc.12.2_446</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n02p13,
+  author  = {Hitoshi Ishikawa and Hiroshi Mori and Koichi Higashi and Yoshiaki Kato and Tomofumi Sakai and Toshikazu Ebisuzaki and Ken Kurokawa},
+  title   = {PZLAST: an ultra-fast sequence similarity search tool implemented on a MIMD processor},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {2},
+  pages   = {446--466},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.2_446},
+  url     = {https://ijnc-journal.github.io/articles/v12n02p13/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

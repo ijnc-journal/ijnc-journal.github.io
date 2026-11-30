@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Region of Interest-Based Parameter Optimization for Approximate Image Processing on FPGAs | IJNC</title>
+<meta name="description" content="In recent years, technological advancements in computer hardware systems have been lagging behind the demand for increased computational power, especially in application domains such as signal and image processing. Approximate computing is a design paradigm for efficient system design to overcome th">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p19/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Region of Interest-Based Parameter Optimization for Approximate Image Processing on FPGAs">
+<meta name="citation_author" content="Manu Manuel">
+<meta name="citation_author_institution" content="Technical University of Munich">
+<meta name="citation_author" content="Arne Kreddig">
+<meta name="citation_author_institution" content="SmartRay GmbH">
+<meta name="citation_author" content="Simon Conrady">
+<meta name="citation_author_institution" content="Arnold &amp; Richter Cine Technik">
+<meta name="citation_author" content="Nguyen Anh Vu Doan">
+<meta name="citation_author_institution" content="Technical University of Munich">
+<meta name="citation_author" content="Walter Stechele">
+<meta name="citation_author_institution" content="Technical University of Munich">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="438">
+<meta name="citation_lastpage" content="462">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_438">
+<meta name="citation_keywords" content="FPGA; Approximate Computing; Design Space Exploration; Multi-Objective Optimization; NSGA-II; Genetic Algorithm; Image Processing">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p19/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p19.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Region of Interest-Based Parameter Optimization for Approximate Image Processing on FPGAs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p19/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>Region of Interest-Based Parameter Optimization for Approximate Image Processing on FPGAs</h1>
+<ul class="authors"><li><span class="name">Manu Manuel</span><span class="aff">Technical University of Munich</span></li><li><span class="name">Arne Kreddig</span><span class="aff">SmartRay GmbH</span></li><li><span class="name">Simon Conrady</span><span class="aff">Arnold &amp; Richter Cine Technik</span></li><li><span class="name">Nguyen Anh Vu Doan</span><span class="aff">Technical University of Munich</span></li><li><span class="name">Walter Stechele</span><span class="aff">Technical University of Munich</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 438–462, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p19.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_438">DOI: 10.15803/ijnc.11.2_438</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In recent years, technological advancements in computer hardware systems have been lagging behind the demand for increased computational power, especially in application domains such as signal and image processing. Approximate computing is a design paradigm for efficient system design to overcome this bottleneck by exploiting the resilience of such applications to inaccuracy in their computations and trading offquality for hardware resource savings. Over the years, many approximation techniques have been proposed on various abstraction layers and demonstrated their effectiveness in different applications. Combining multiple methods in a larger system can further increase the resulting benefits. However, this often leads to a non-trivial optimization task of finding the best parameterization across all employed methods. The interaction and influence of error propagation between individual components demand a global optimization of parameters that simultaneously considers all the parameters for each of the approximation techniques used. In this work, we propose a methodology for exploring such highly complex design spaces using a multi-objective genetic algorithm in an FPGA-based system. Simple models are used for the estimation of resource demands in terms of power together with the anticipated quality degradation. The optimization is carried out to determine the trade-off between these objectives. We demonstrate the effectiveness of our approach on a typical color processing pipeline by tailoring the encoding and genetic operations to the needs of this application. To focus the optimization into a relevant region of interest, we propose ROI-NSGA, a novel variant of nondominated solution selection, and compare its optimization efficiency with the traditional NSGA-II approach for the examined case study. Our results show that the models are able to guide the optimization, and that the genetic operations and selections are capable to find Pareto-optimal solutions, among which the desired quality-resource trade-off can be chosen. Besides, the ROI-NSGA based optimization outperforms the results obtained for the case study using the NSGA-II approach within the region of interest.</p></div>
+<h2>Keywords</h2><p class="kw"><span>FPGA</span><span>Approximate Computing</span><span>Design Space Exploration</span><span>Multi-Objective Optimization</span><span>NSGA-II</span><span>Genetic Algorithm</span><span>Image Processing</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Manu Manuel, Arne Kreddig, Simon Conrady, Nguyen Anh Vu Doan and Walter Stechele, "Region of Interest-Based Parameter Optimization for Approximate Image Processing on FPGAs," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 438–462, 2021. doi: 10.15803/ijnc.11.2_438</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p19,
+  author  = {Manu Manuel and Arne Kreddig and Simon Conrady and Nguyen Anh Vu Doan and Walter Stechele},
+  title   = {Region of Interest-Based Parameter Optimization for Approximate Image Processing on FPGAs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {438--462},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_438},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p19/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

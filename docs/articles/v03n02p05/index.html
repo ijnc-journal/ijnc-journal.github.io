@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naxim: A Fast and Retargetable Network-on-Chip Simulator with QEMU and SystemC | IJNC</title>
+<meta name="description" content="Systems-on-Chip (SoC) architectures have been shifting from single-core to multi-core solutions, and they are at present evolving towards many-core ones. Network-on-Chip (NoC) is considered as a promising interconnection scheme for many-core SoCs since it offers better scalability than traditional b">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n02p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Naxim: A Fast and Retargetable Network-on-Chip Simulator with QEMU and SystemC">
+<meta name="citation_author" content="Keita Nakajima">
+<meta name="citation_author_institution" content="Nagoya University">
+<meta name="citation_author" content="Shuto Kurebayashi">
+<meta name="citation_author_institution" content="Ritsumeikan University">
+<meta name="citation_author" content="Yusuke Fukutsuka">
+<meta name="citation_author_institution" content="Ritsumeikan University">
+<meta name="citation_author" content="Takuji Hieda">
+<meta name="citation_author_institution" content="Ritsumeikan University">
+<meta name="citation_author" content="Ittetsu Taniguchi">
+<meta name="citation_author_institution" content="Ritsumeikan University">
+<meta name="citation_author" content="Hiroyuki Tomiyama">
+<meta name="citation_author_institution" content="Ritsumeikan University">
+<meta name="citation_author" content="Hiroaki Takada">
+<meta name="citation_author_institution" content="Nagoya University">
+<meta name="citation_publication_date" content="2013/07/10">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="217">
+<meta name="citation_lastpage" content="227">
+<meta name="citation_doi" content="10.15803/ijnc.3.2_217">
+<meta name="citation_keywords" content="instruction-set simulation; Network-on-chip; SystemC; Software development support">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n02p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n02p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Naxim: A Fast and Retargetable Network-on-Chip Simulator with QEMU and SystemC">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n02p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no2/">Vol. 3, No. 2 (July 2013)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Selected Papers from the Third International Conference on Networking and Computing</p>
+<h1>Naxim: A Fast and Retargetable Network-on-Chip Simulator with QEMU and SystemC</h1>
+<ul class="authors"><li><span class="name">Keita Nakajima</span><span class="aff">Nagoya University</span></li><li><span class="name">Shuto Kurebayashi</span><span class="aff">Ritsumeikan University</span></li><li><span class="name">Yusuke Fukutsuka</span><span class="aff">Ritsumeikan University</span></li><li><span class="name">Takuji Hieda</span><span class="aff">Ritsumeikan University</span></li><li><span class="name">Ittetsu Taniguchi</span><span class="aff">Ritsumeikan University</span></li><li><span class="name">Hiroyuki Tomiyama</span><span class="aff">Ritsumeikan University</span></li><li><span class="name">Hiroaki Takada</span><span class="aff">Nagoya University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 2, pp. 217–227, July 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n02p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.2_217">DOI: 10.15803/ijnc.3.2_217</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Systems-on-Chip (SoC) architectures have been shifting from single-core to multi-core solutions, and they are at present evolving towards many-core ones. Network-on-Chip (NoC) is considered as a promising interconnection scheme for many-core SoCs since it offers better scalability than traditional bus-based interconnection. In this work, we have developed a fast simulator of NoC architectures using QEMU and SystemC. QEMU is an open-source CPU emulator which is widely used in many simulation platforms such as Android Emulator. In the proposed simulator, each CPU core is emulated by a QEMU, and the network part including NoC routers is modeled with SystemC. The SystemC simulator and QEMUs are connected by TCP sockets on a host computer. Our simulator is fast because QEMUs run in parallel on a multi-core host computer or even multiple host computers. Also, our simulator is highly retargetable because QEMU provides a variety of CPU models and we use QEMU as is. In our experiments, our simulator successfully simulates a 108-core NoC in a practical time. We have also confirmed the scalability and retargetability of our NoC simulator.</p></div>
+<h2>Keywords</h2><p class="kw"><span>instruction-set simulation</span><span>Network-on-chip</span><span>SystemC</span><span>Software development support</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Keita Nakajima, Shuto Kurebayashi, Yusuke Fukutsuka, Takuji Hieda, Ittetsu Taniguchi, Hiroyuki Tomiyama and Hiroaki Takada, "Naxim: A Fast and Retargetable Network-on-Chip Simulator with QEMU and SystemC," <i>International Journal of Networking and Computing</i>, vol. 3, no. 2, pp. 217–227, 2013. doi: 10.15803/ijnc.3.2_217</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n02p05,
+  author  = {Keita Nakajima and Shuto Kurebayashi and Yusuke Fukutsuka and Takuji Hieda and Ittetsu Taniguchi and Hiroyuki Tomiyama and Hiroaki Takada},
+  title   = {Naxim: A Fast and Retargetable Network-on-Chip Simulator with QEMU and SystemC},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {2},
+  pages   = {217--227},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.2_217},
+  url     = {https://ijnc-journal.github.io/articles/v03n02p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

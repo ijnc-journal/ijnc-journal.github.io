@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A self-stabilizing token circulation with graceful handover on bidirectional ring networks | IJNC</title>
+<meta name="description" content="In self-organizing distributed systems in which there is no centralized controller, cooperation of processes and fault-tolerance are crucial. The former can be formalized by process synchronization, which is one of the fundamental problems in concurrent, parallel and distributed computing. The latte">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n01p06/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A self-stabilizing token circulation with graceful handover on bidirectional ring networks">
+<meta name="citation_author" content="Hirotsugu Kakugawa">
+<meta name="citation_author_institution" content="Ryukoku University">
+<meta name="citation_author" content="Sayaka Kamei">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yoshiaki Katayama">
+<meta name="citation_author_institution" content="Nagoya Institute of Technology">
+<meta name="citation_publication_date" content="2022/01/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="103">
+<meta name="citation_lastpage" content="130">
+<meta name="citation_doi" content="10.15803/ijnc.12.1_103">
+<meta name="citation_keywords" content="token ring; mutual inclusion; mutual exclusion; self-stabilization">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n01p06/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n01p06.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A self-stabilizing token circulation with graceful handover on bidirectional ring networks">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n01p06/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no1/">Vol. 12, No. 1 (January 2022)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2021</p>
+<h1>A self-stabilizing token circulation with graceful handover on bidirectional ring networks</h1>
+<ul class="authors"><li><span class="name">Hirotsugu Kakugawa</span><span class="aff">Ryukoku University</span></li><li><span class="name">Sayaka Kamei</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yoshiaki Katayama</span><span class="aff">Nagoya Institute of Technology</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 1, pp. 103–130, January 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n01p06.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.1_103">DOI: 10.15803/ijnc.12.1_103</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In self-organizing distributed systems in which there is no centralized controller, cooperation of processes and fault-tolerance are crucial. The former can be formalized by process synchronization, which is one of the fundamental problems in concurrent, parallel and distributed computing. The latter can be formalized by self-stabilization. A self-stabilizing distributed algorithm is a class of fault-tolerant distributed algorithms that tolerates a finite number of any kind of transient faults. It can be considered as a self-organizing system because it does not need a globally synchronized initialization nor reset, and the system automatically converges to some legitimate configuration. In this paper, we propose a self-stabilizing distributed algorithm for a token ring with the graceful handover on bidirectional ring networks with the message-passing communication model. The motivation of this work is to design a protocol, by a formal approach, which is useful for the self-organizing multi-node security camera system that guarantees continuous observation. More specifically, a system consists of several nodes each of which is equipped with a video camera, some of the nodes are active in monitoring, and others are inactive to save energy. The problem is to design an algorithm with the graceful handover of active nodes. That is, at least one node is active at any time, in other words, there is no time instant at which no node is active. This problem is formalized as the mutual inclusion problem, which is a process synchronization problem such that at least one process is in the critical section. To this end, we propose an algorithm for circulating two tokens on bidirectional ring networks under the state-reading model by extending Dijkstra’s self-stabilizing token ring. We also propose the concept of the model gap tolerance property for the graceful handover. The proposed algorithm is self-stabilizing, and it guarantees the graceful handover in message-passing distributed systems.</p></div>
+<h2>Keywords</h2><p class="kw"><span>token ring</span><span>mutual inclusion</span><span>mutual exclusion</span><span>self-stabilization</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Hirotsugu Kakugawa, Sayaka Kamei and Yoshiaki Katayama, "A self-stabilizing token circulation with graceful handover on bidirectional ring networks," <i>International Journal of Networking and Computing</i>, vol. 12, no. 1, pp. 103–130, 2022. doi: 10.15803/ijnc.12.1_103</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n01p06,
+  author  = {Hirotsugu Kakugawa and Sayaka Kamei and Yoshiaki Katayama},
+  title   = {A self-stabilizing token circulation with graceful handover on bidirectional ring networks},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {1},
+  pages   = {103--130},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.1_103},
+  url     = {https://ijnc-journal.github.io/articles/v12n01p06/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation of Large-Scale Simulation Codes for an OpenACC Platform Using the Xevolver Framework | IJNC</title>
+<meta name="description" content="As the diversity of high-performance computing (HPC) systems increases, even legacy HPC applications often need to use accelerators for higher performance. To migrate large-scale legacy HPC applications to modern HPC systems equipped with accelerators, a promising way is to use OpenACC because its d">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v06n02p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Translation of Large-Scale Simulation Codes for an OpenACC Platform Using the Xevolver Framework">
+<meta name="citation_author" content="Kazuhiko Komatsu">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Ryusuke Egawa">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Shoichi Hirasawa">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Hiroyuki Takizawa">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Ken&#x27;ichi Itakura">
+<meta name="citation_author_institution" content="Japan Agency for Marine-Earth Science and Technology">
+<meta name="citation_author" content="Hiroaki Kobayashi">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_publication_date" content="2016/07/26">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="6">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="167">
+<meta name="citation_lastpage" content="180">
+<meta name="citation_doi" content="10.15803/ijnc.6.2_167">
+<meta name="citation_keywords" content="Code Translation Framework; Performance Portability; Maintainability">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v06n02p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v06n02p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Translation of Large-Scale Simulation Codes for an OpenACC Platform Using the Xevolver Framework">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v06n02p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol6/no2/">Vol. 6, No. 2 (July 2016)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Third International Symposium on Computing and Networking</p>
+<h1>Translation of Large-Scale Simulation Codes for an OpenACC Platform Using the Xevolver Framework</h1>
+<ul class="authors"><li><span class="name">Kazuhiko Komatsu</span><span class="aff">Tohoku University</span></li><li><span class="name">Ryusuke Egawa</span><span class="aff">Tohoku University</span></li><li><span class="name">Shoichi Hirasawa</span><span class="aff">Tohoku University</span></li><li><span class="name">Hiroyuki Takizawa</span><span class="aff">Tohoku University</span></li><li><span class="name">Ken&#x27;ichi Itakura</span><span class="aff">Japan Agency for Marine-Earth Science and Technology</span></li><li><span class="name">Hiroaki Kobayashi</span><span class="aff">Tohoku University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 6, No. 2, pp. 167–180, July 2016</p>
+<p class="actions"><a class="button" href="/pdf/v06n02p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.6.2_167">DOI: 10.15803/ijnc.6.2_167</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>As the diversity of high-performance computing (HPC) systems increases, even legacy HPC applications often need to use accelerators for higher performance. To migrate large-scale legacy HPC applications to modern HPC systems equipped with accelerators, a promising way is to use OpenACC because its directive-based approach can prevent drastic code modifications. This paper shows translation of a large-scale simulation code for an OpenACC platform by keeping the maintainability of the original code. Although OpenACC enables an application to use accelerators by adding a small number of directives, it requires modifying the original code to achieve a high performance in most cases, which tends to degrade the code maintainability and performance portability. To avoid such code modifications, this paper adopts a code translation framework, Xevolver. Instead of directly modifying a code, a pair of a custom code translation rule and a custom directive is defined, and is applied to the original code using the Xevolver framework. This paper first shows that simply inserting OpenACC directives does not lead to high performance and non-trivial code modifications are required in practice. In addition, the code modifications sometimes decrease the performance when migrating a code to other platforms, which leads to low performance portability.  The direct code modifications can be avoided by using pairs of an externally-defined translation rule and a custom directive to keep the original code unchanged as much as possible. Finally, the performance evaluation shows that the performance portability can be improved by selectively applying translation with the Xevolver framework compared with directly modifying a code.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Code Translation Framework</span><span>Performance Portability</span><span>Maintainability</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Kazuhiko Komatsu, Ryusuke Egawa, Shoichi Hirasawa, Hiroyuki Takizawa, Ken&#x27;ichi Itakura and Hiroaki Kobayashi, "Translation of Large-Scale Simulation Codes for an OpenACC Platform Using the Xevolver Framework," <i>International Journal of Networking and Computing</i>, vol. 6, no. 2, pp. 167–180, 2016. doi: 10.15803/ijnc.6.2_167</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v06n02p03,
+  author  = {Kazuhiko Komatsu and Ryusuke Egawa and Shoichi Hirasawa and Hiroyuki Takizawa and Ken&#x27;ichi Itakura and Hiroaki Kobayashi},
+  title   = {Translation of Large-Scale Simulation Codes for an OpenACC Platform Using the Xevolver Framework},
+  journal = {International Journal of Networking and Computing},
+  volume  = {6},
+  number  = {2},
+  pages   = {167--180},
+  year    = {2016},
+  doi     = {10.15803/ijnc.6.2_167},
+  url     = {https://ijnc-journal.github.io/articles/v06n02p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

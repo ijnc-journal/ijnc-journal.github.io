@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipelined Execution of Windowed Image Computations | IJNC</title>
+<meta name="description" content="Many image processing operations manipulate an individual pixel using the values of other pixels in the neighborhood. Such operations are called windowed operations. The size of the windowed operation is a measure of the size of the given pixel&#x27;s neighborhood. A windowed computation applies a window">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n01p06/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Pipelined Execution of Windowed Image Computations">
+<meta name="citation_author" content="Ramachandran Vaidyanathan">
+<meta name="citation_author_institution" content="Louisiana State University">
+<meta name="citation_author" content="Phaneendra Vinukonda">
+<meta name="citation_author_institution" content="Microsoft Corporation">
+<meta name="citation_author" content="Alyssa C. Lessing">
+<meta name="citation_author_institution" content="Louisiana State University">
+<meta name="citation_publication_date" content="2013/01/21">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="75">
+<meta name="citation_lastpage" content="97">
+<meta name="citation_doi" content="10.15803/ijnc.3.1_75">
+<meta name="citation_keywords" content="image processing; pipelining; windowed computation">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n01p06/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n01p06.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Pipelined Execution of Windowed Image Computations">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n01p06/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no1/">Vol. 3, No. 1 (January 2013)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2012</p>
+<h1>Pipelined Execution of Windowed Image Computations</h1>
+<ul class="authors"><li><span class="name">Ramachandran Vaidyanathan</span><span class="aff">Louisiana State University</span></li><li><span class="name">Phaneendra Vinukonda</span><span class="aff">Microsoft Corporation</span></li><li><span class="name">Alyssa C. Lessing</span><span class="aff">Louisiana State University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 1, pp. 75–97, January 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n01p06.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.1_75">DOI: 10.15803/ijnc.3.1_75</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Many image processing operations manipulate an individual pixel using the values of other pixels in the neighborhood. Such operations are called windowed operations. The size of the windowed operation is a measure of the size of the given pixel's neighborhood. A windowed computation applies a windowed operation on all pixels of the image. An image processing application is typically a sequence of windowed computations. While windowed computations admit high parallelism, the cost of inputting and outputting the image often restricts the computation to a few computational units.</p><p>In this paper we analytically study the running of a sequence of <em>z</em> windowed computations, each of size <em>w</em>, on a <em>z</em>-stage pipelined computational model. For an <em>N×N</em> image and <em>n×n</em> input/output bandwidth per stage, we show that the sequence of windowed computations can be run in at most <em>N<sup>2</sup>/n<sup>2</sup>(1+δ)</em> steps, where <em>δ=(n/N+6n<sup>3</sup>/(wN<sup>2</sup>)+zw/N+zn<sup>2</sup>N<sup>2</sup>)</em>. This produces a speed-up of <em>z/(1+δ)</em> over a single stage; <em>\delta</em>, the overhead is quite small. We also show that the memory requirement per stage is <em>O(wN+n<sup>2</sup>)</em>. With values of <em>N</em>, <em>n</em> and <em>w</em> that reflect the current state-of-the-art, over 20 pipeline stages can be sustained with less than 5% overhead for a 10M-pixel image. Each of these stages would require less than 128 Kbytes of storage.</p></div>
+<h2>Keywords</h2><p class="kw"><span>image processing</span><span>pipelining</span><span>windowed computation</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Ramachandran Vaidyanathan, Phaneendra Vinukonda and Alyssa C. Lessing, "Pipelined Execution of Windowed Image Computations," <i>International Journal of Networking and Computing</i>, vol. 3, no. 1, pp. 75–97, 2013. doi: 10.15803/ijnc.3.1_75</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n01p06,
+  author  = {Ramachandran Vaidyanathan and Phaneendra Vinukonda and Alyssa C. Lessing},
+  title   = {Pipelined Execution of Windowed Image Computations},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {1},
+  pages   = {75--97},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.1_75},
+  url     = {https://ijnc-journal.github.io/articles/v03n01p06/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

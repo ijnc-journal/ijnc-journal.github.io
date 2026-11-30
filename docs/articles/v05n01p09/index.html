@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identification and Elimination of Platform-Specific Code Smells in High Performance Computing Applications | IJNC</title>
+<meta name="description" content="A code smell is a code pattern that might indicate a code or design problem, which makes the application code hard to evolve and maintain. Automatic detection of code smells has been studied to help users find which parts of their application codes should be refactored. However, code smells have not">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v05n01p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Identification and Elimination of Platform-Specific Code Smells in High Performance Computing Applications">
+<meta name="citation_author" content="Chunyan Wang">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Shoichi Hirasawa">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Hiroyuki Takizawa">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Hiroaki Kobayashi">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_publication_date" content="2015/01/09">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="5">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="180">
+<meta name="citation_lastpage" content="199">
+<meta name="citation_doi" content="10.15803/ijnc.5.1_180">
+<meta name="citation_keywords" content="platform-specific code smell; XML representation; HPC">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v05n01p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v05n01p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Identification and Elimination of Platform-Specific Code Smells in High Performance Computing Applications">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v05n01p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol5/no1/">Vol. 5, No. 1 (January 2015)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2014</p>
+<h1>Identification and Elimination of Platform-Specific Code Smells in High Performance Computing Applications</h1>
+<ul class="authors"><li><span class="name">Chunyan Wang</span><span class="aff">Tohoku University</span></li><li><span class="name">Shoichi Hirasawa</span><span class="aff">Tohoku University</span></li><li><span class="name">Hiroyuki Takizawa</span><span class="aff">Tohoku University</span></li><li><span class="name">Hiroaki Kobayashi</span><span class="aff">Tohoku University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 5, No. 1, pp. 180–199, January 2015</p>
+<p class="actions"><a class="button" href="/pdf/v05n01p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.5.1_180">DOI: 10.15803/ijnc.5.1_180</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p> A code smell is a code pattern that might indicate a code or design problem, which makes the application code hard to evolve and maintain. Automatic detection of code smells has been studied to help users find which parts of their application codes should be refactored. However, code smells have not been defined in a formal manner. Moreover, existing detection tools are designed mainly for object-oriented applications, but rarely provided for high performance computing (HPC) applications. HPC applications are usually optimized for a particular platform to achieve a high performance, and hence have special code smells called platform-specific code smells (PSCSs). The purpose of this work is to develop a code smell alert system to help users find PSCSs of HPC applications to improve the performance portability across different platforms. This paper presents a PSCS alert system that is based on an abstract syntax tree (AST) and XML. Code patterns of PSCSs are defined in a formal way using the AST information represented in XML. XML Path Language (XPath) is used to describe those patterns. A database is built to store the transformation recipes written in XSLT files for eliminating detected PSCSs. The recall and precision evaluation results obtained by using real applications show that the proposed system can detect potential PSCSs accurately. The evaluation on performance portability of real applications demonstrates that eliminating PSCSs leads to significant performance  changes and therefore the code portions with detected PSCSs have to be refactored to improve the performance portability across multiple platforms. </p></div>
+<h2>Keywords</h2><p class="kw"><span>platform-specific code smell</span><span>XML representation</span><span>HPC</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Chunyan Wang, Shoichi Hirasawa, Hiroyuki Takizawa and Hiroaki Kobayashi, "Identification and Elimination of Platform-Specific Code Smells in High Performance Computing Applications," <i>International Journal of Networking and Computing</i>, vol. 5, no. 1, pp. 180–199, 2015. doi: 10.15803/ijnc.5.1_180</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v05n01p09,
+  author  = {Chunyan Wang and Shoichi Hirasawa and Hiroyuki Takizawa and Hiroaki Kobayashi},
+  title   = {Identification and Elimination of Platform-Specific Code Smells in High Performance Computing Applications},
+  journal = {International Journal of Networking and Computing},
+  volume  = {5},
+  number  = {1},
+  pages   = {180--199},
+  year    = {2015},
+  doi     = {10.15803/ijnc.5.1_180},
+  url     = {https://ijnc-journal.github.io/articles/v05n01p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

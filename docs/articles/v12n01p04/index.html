@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Task-Level Resilience: Checkpointing vs. Supervision | IJNC</title>
+<meta name="description" content="With the advent of exascale computing, issues such as application irregularity and permanent hardware failure are growing in importance. Irregularity is often addressed by task-based parallel programming implemented with work stealing. At the task level, resilience can be provided by two principal a">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n01p04/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Task-Level Resilience: Checkpointing vs. Supervision">
+<meta name="citation_author" content="Jonas Posner">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_author" content="Mia Reitz">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_author" content="Claudia Fohry">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_publication_date" content="2022/01/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="47">
+<meta name="citation_lastpage" content="72">
+<meta name="citation_doi" content="10.15803/ijnc.12.1_47">
+<meta name="citation_keywords" content="Fault Tolerance; Resilience; Work Stealing; Asynchronous Many-Task Programming; Runtime Systems">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n01p04/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n01p04.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Task-Level Resilience: Checkpointing vs. Supervision">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n01p04/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no1/">Vol. 12, No. 1 (January 2022)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2021</p>
+<h1>Task-Level Resilience: Checkpointing vs. Supervision</h1>
+<ul class="authors"><li><span class="name">Jonas Posner</span><span class="aff">University of Kassel</span></li><li><span class="name">Mia Reitz</span><span class="aff">University of Kassel</span></li><li><span class="name">Claudia Fohry</span><span class="aff">University of Kassel</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 1, pp. 47–72, January 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n01p04.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.1_47">DOI: 10.15803/ijnc.12.1_47</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>With the advent of exascale computing, issues such as application irregularity and permanent hardware failure are growing in importance. Irregularity is often addressed by task-based parallel programming implemented with work stealing. At the task level, resilience can be provided by two principal approaches, namely checkpointing and supervision. For both, particular algorithms have been worked out recently. They perform local recovery and continue the program execution on a reduced set of resources. The checkpointing algorithms regularly save task descriptors explicitly, while the supervision algorithms exploit their natural duplication during work stealing and may be coupled with steal tracking to minimize the number of task re-executions. Thus far, the two groups of algorithms have been targeted at different task models: checkpointing algorithms at dynamic independent tasks, and supervision algorithms at nested fork-join programs. This paper transfers the most advanced supervision algorithm to the dynamic independent tasks model, thus enabling a comparison between checkpointing and supervision. Our comparison includes experiments, running time predictions, and simulations of job set executions. Results consistently show typical resilience overheads below 1% for both approaches. The overheads are lower for supervision in practically relevant cases, but checkpointing takes over for order millions of processes.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Fault Tolerance</span><span>Resilience</span><span>Work Stealing</span><span>Asynchronous Many-Task Programming</span><span>Runtime Systems</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jonas Posner, Mia Reitz and Claudia Fohry, "Task-Level Resilience: Checkpointing vs. Supervision," <i>International Journal of Networking and Computing</i>, vol. 12, no. 1, pp. 47–72, 2022. doi: 10.15803/ijnc.12.1_47</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n01p04,
+  author  = {Jonas Posner and Mia Reitz and Claudia Fohry},
+  title   = {Task-Level Resilience: Checkpointing vs. Supervision},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {1},
+  pages   = {47--72},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.1_47},
+  url     = {https://ijnc-journal.github.io/articles/v12n01p04/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

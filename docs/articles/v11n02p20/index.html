@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An External Definition of the One-Hot Constraint and Fast QUBO Generation for High-Performance Combinatorial Clustering | IJNC</title>
+<meta name="description" content="Recently, a clustering method using a combinatorial optimization problem, called combinatorial clustering, has been drawing attention due to the rapid spreads of quantum annealing and simulated annealing. Combinatorial clustering is performed by minimizing an objective function under a condition to ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p20/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An External Definition of the One-Hot Constraint and Fast QUBO Generation for High-Performance Combinatorial Clustering">
+<meta name="citation_author" content="Masahito Kumagai">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Kazuhiko Komatsu">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Fumiyo Takano">
+<meta name="citation_author_institution" content="NEC Corporation">
+<meta name="citation_author" content="Takuya Araki">
+<meta name="citation_author_institution" content="NEC Corporation">
+<meta name="citation_author" content="Masayuki Sato">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Hiroaki Kobayashi">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="463">
+<meta name="citation_lastpage" content="491">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_463">
+<meta name="citation_keywords" content="Combinatorial Clustering; Simulated Annealing; Quantum Annealing; Constraint Function">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p20/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p20.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An External Definition of the One-Hot Constraint and Fast QUBO Generation for High-Performance Combinatorial Clustering">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p20/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>An External Definition of the One-Hot Constraint and Fast QUBO Generation for High-Performance Combinatorial Clustering</h1>
+<ul class="authors"><li><span class="name">Masahito Kumagai</span><span class="aff">Tohoku University</span></li><li><span class="name">Kazuhiko Komatsu</span><span class="aff">Tohoku University</span></li><li><span class="name">Fumiyo Takano</span><span class="aff">NEC Corporation</span></li><li><span class="name">Takuya Araki</span><span class="aff">NEC Corporation</span></li><li><span class="name">Masayuki Sato</span><span class="aff">Tohoku University</span></li><li><span class="name">Hiroaki Kobayashi</span><span class="aff">Tohoku University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 463–491, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p20.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_463">DOI: 10.15803/ijnc.11.2_463</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Recently, a clustering method using a combinatorial optimization problem, called combinatorial clustering, has been drawing attention due to the rapid spreads of quantum annealing and simulated annealing. Combinatorial clustering is performed by minimizing an objective function under a condition to satisfy a one-hot constraint. The objective function and the constraint function are generally formulated to a unified objective function of a QUBO (Quadratic Unconstrained Binary Optimization) problem using the method of the Lagrange multiplier. The coefficients of the QUBO function can be represented by a square matrix, which is called the QUBO matrix. Although the Lagrange multiplier needs to be large enough to avoid violating the constraint, it is usually hard to be set appropriately due to the limitation of the bit precision. For example, the latest quantum annealer can handle values represented by only six or fewer bits. Even conventional computing systems cannot control the larger value of the Lagrange multiplier as the number of data points increases. Besides, the execution time for combinatorial clustering increases exponentially as the problem size increases. This is because the time for the QUBO matrix generation is long and a dominant factor of the total execution time when the problem size is large. To solve these problems, this paper proposes combinatorial clustering that overcomes the limitation of the method of the Lagrange multiplier. The proposed method uses a QUBO solver that can externally define the one-hot constraint independent from the objective function, and the externally-defined constraint is satisfied by the operations with multiple bit-flips. As the QUBO function contains only the objective function, the method of the Lagrange multiplier is not necessary. The proposed method can optimize the objective function sufficiently even when the problem size is large. Since the constraint function is not included in the QUBO function, the proposed method also reduces the time for the QUBO matrix generation. The experimental results obtained using the artificial and real data show that the proposed method can improve the quality of annealing-based clustering results in all data sets. The experimental results also clarify that the quality of the proposed method is almost equal to or better than that of quasi-optimal clustering methods such as K-means. The evaluation using the multiple traveling salesman problem shows that the proposed method can obtain shorter tour lengths than the conventional annealing-based clustering in all 13 cases and K-means++ in 6 out of 12 cases with a significant difference. Furthermore, the proposed method can accelerate the execution time for combinatorial clustering because there is no need to calculate the coefficients of the constraint function.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Combinatorial Clustering</span><span>Simulated Annealing</span><span>Quantum Annealing</span><span>Constraint Function</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Masahito Kumagai, Kazuhiko Komatsu, Fumiyo Takano, Takuya Araki, Masayuki Sato and Hiroaki Kobayashi, "An External Definition of the One-Hot Constraint and Fast QUBO Generation for High-Performance Combinatorial Clustering," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 463–491, 2021. doi: 10.15803/ijnc.11.2_463</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p20,
+  author  = {Masahito Kumagai and Kazuhiko Komatsu and Fumiyo Takano and Takuya Araki and Masayuki Sato and Hiroaki Kobayashi},
+  title   = {An External Definition of the One-Hot Constraint and Fast QUBO Generation for High-Performance Combinatorial Clustering},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {463--491},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_463},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p20/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

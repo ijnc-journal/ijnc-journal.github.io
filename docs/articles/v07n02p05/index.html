@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implementation and Evaluation of FPGA-based Annealing Processor for Ising Model by use of Resource Sharing | IJNC</title>
+<meta name="description" content="The non-von Neumann computer architecture has been widely studied to prepare us for the post-Moore era. The authors implemented this kind of architecture, which finds the lower energy state of the Ising model using circuit operations inspired by simulated annealing in SRAM-based integrated circuits.">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v07n02p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Implementation and Evaluation of FPGA-based Annealing Processor for Ising Model by use of Resource Sharing">
+<meta name="citation_author" content="Chihiro Yoshimura">
+<meta name="citation_author_institution" content="Hitachi, Ltd.">
+<meta name="citation_author" content="Masato Hayashi">
+<meta name="citation_author_institution" content="Hitachi, Ltd.">
+<meta name="citation_author" content="Takuya Okuyama">
+<meta name="citation_author_institution" content="Hitachi, Ltd.">
+<meta name="citation_author" content="Masanao Yamaoka">
+<meta name="citation_author_institution" content="Hitachi, Ltd.">
+<meta name="citation_publication_date" content="2017/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="7">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="154">
+<meta name="citation_lastpage" content="172">
+<meta name="citation_doi" content="10.15803/ijnc.7.2_154">
+<meta name="citation_keywords" content="FPGA; Ising model; annealing; sharing; random pulse">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v07n02p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v07n02p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Implementation and Evaluation of FPGA-based Annealing Processor for Ising Model by use of Resource Sharing">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v07n02p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol7/no2/">Vol. 7, No. 2 (July 2017)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fourth International Symposium on Computing and Networking</p>
+<h1>Implementation and Evaluation of FPGA-based Annealing Processor for Ising Model by use of Resource Sharing</h1>
+<ul class="authors"><li><span class="name">Chihiro Yoshimura</span><span class="aff">Hitachi, Ltd.</span></li><li><span class="name">Masato Hayashi</span><span class="aff">Hitachi, Ltd.</span></li><li><span class="name">Takuya Okuyama</span><span class="aff">Hitachi, Ltd.</span></li><li><span class="name">Masanao Yamaoka</span><span class="aff">Hitachi, Ltd.</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 7, No. 2, pp. 154–172, July 2017</p>
+<p class="actions"><a class="button" href="/pdf/v07n02p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.7.2_154">DOI: 10.15803/ijnc.7.2_154</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The non-von Neumann computer architecture has been widely studied to prepare us for the post-Moore era. The authors implemented this kind of architecture, which finds the lower energy state of the Ising model using circuit operations inspired by simulated annealing in SRAM-based integrated circuits. Our previous prototype was suited for the Ising model because of its simple and typical structure such as its three-dimensional lattice topology, but it could not be used in real world applications. A reconfigurable prototyping environment is needed to develop the architecture and to make it suitable for applications.</p><p>Here, we describe an FPGA-based prototyping environment to develop the annealing processor's architecture for the Ising model. We implemented the new architecture using a prototyping environment. The new architecture performs approximated simulated annealing for the Ising model, and it supports a highly complex topology. It consists of units having fully-connected multiple spins. Multiple units are placed in a two-dimensional lattice topology, and neighboring units are connected to perform interactions between spins. The number of logic elements was reduced by sharing the operator among multiple spins within the unit. Furthermore, a pseudo-random number generator, which produces random pulse sequences for annealing, is also shared among all the units. As a result, the number of logic elements was reduced to less than 1/10, and the solution accuracy became comparable to that of a conventional computer's simulated annealing.</p></div>
+<h2>Keywords</h2><p class="kw"><span>FPGA</span><span>Ising model</span><span>annealing</span><span>sharing</span><span>random pulse</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Chihiro Yoshimura, Masato Hayashi, Takuya Okuyama and Masanao Yamaoka, "Implementation and Evaluation of FPGA-based Annealing Processor for Ising Model by use of Resource Sharing," <i>International Journal of Networking and Computing</i>, vol. 7, no. 2, pp. 154–172, 2017. doi: 10.15803/ijnc.7.2_154</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v07n02p05,
+  author  = {Chihiro Yoshimura and Masato Hayashi and Takuya Okuyama and Masanao Yamaoka},
+  title   = {Implementation and Evaluation of FPGA-based Annealing Processor for Ising Model by use of Resource Sharing},
+  journal = {International Journal of Networking and Computing},
+  volume  = {7},
+  number  = {2},
+  pages   = {154--172},
+  year    = {2017},
+  doi     = {10.15803/ijnc.7.2_154},
+  url     = {https://ijnc-journal.github.io/articles/v07n02p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

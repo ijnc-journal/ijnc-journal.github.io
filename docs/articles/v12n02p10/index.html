@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluation of Directive-based Heterogeneous Redundant Design Approaches for Functional Safety Systems on FPGAs | IJNC</title>
+<meta name="description" content="Field programmable gate arrays (FPGAs) are now used in a wide range of application fields including aerospace, medical, and industrial infrastructure systems, where not only soft errors but also common cause faults must be treated in systems design. Although the heterogeneous redundant design is pre">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n02p10/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Evaluation of Directive-based Heterogeneous Redundant Design Approaches for Functional Safety Systems on FPGAs">
+<meta name="citation_author" content="Taichi Saikai">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Kotoko Miyata">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Taito Manabe">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Yuichiro Shibata">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_publication_date" content="2022/07/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="387">
+<meta name="citation_lastpage" content="405">
+<meta name="citation_doi" content="10.15803/ijnc.12.2_387">
+<meta name="citation_keywords" content="redundant design; diversity; high-level synthesis; compiler options">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n02p10/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n02p10.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Evaluation of Directive-based Heterogeneous Redundant Design Approaches for Functional Safety Systems on FPGAs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n02p10/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no2/">Vol. 12, No. 2 (July 2022)</a></p>
+<article class="article">
+<p class="section-label">Special issued on the Ninth International Symposium on Networking and Computing</p>
+<h1>Evaluation of Directive-based Heterogeneous Redundant Design Approaches for Functional Safety Systems on FPGAs</h1>
+<ul class="authors"><li><span class="name">Taichi Saikai</span><span class="aff">Nagasaki University</span></li><li><span class="name">Kotoko Miyata</span><span class="aff">Nagasaki University</span></li><li><span class="name">Taito Manabe</span><span class="aff">Nagasaki University</span></li><li><span class="name">Yuichiro Shibata</span><span class="aff">Nagasaki University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 2, pp. 387–405, July 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n02p10.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.2_387">DOI: 10.15803/ijnc.12.2_387</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Field programmable gate arrays (FPGAs) are now used in a wide range of application fields including aerospace, medical, and industrial infrastructure systems, where not only soft errors but also common cause faults must be treated in systems design. Although the heterogeneous redundant design is preferable in such application fields, it tends to be a large burden on system designers. Even with high-level synthesis (HLS) technologies, which have enabled productive design processes without register transfer level (RTL) descriptions, an efficient design approach for redundant design is not always clear. In this paper, we present and evaluates two heterogeneous redundant circuit design approaches for FPGAs: a resource-level approach and strategy-level approach. The resource-level approach focuses on diversity in FPGA technology mapping. For example, two different implementations for a multiplier, one with look-up tables (LUTs) and the other with digital signal processing (DSP) blocks, can form heterogeneous redundancy. The strategy-level approach makes the use of the optimization options offered by an FPGA design tool, called strategies, as a source of diversity. For example, two different implementations can be derived from the same hardware description with area oriented optimization and performance oriented optimization. With both approaches, heterogeneous implementation variants can be generated from the same hardware description code. For evaluation, we implemented homogeneous and heterogeneous redundant designs for proportional-integral-derivative (PID) control with those approaches and evaluated their error detection capability and reliability with overclock simulation. The resource-level approach showed that heterogeneous redundant designs by the proposed method have a high error detection rate in both RTL and HLS implementations in an application-level circuit. Although the detection rate of the strategy-level approach was not as high as that of the resource-level one, it was shown to have a certain diversification effect.</p></div>
+<h2>Keywords</h2><p class="kw"><span>redundant design</span><span>diversity</span><span>high-level synthesis</span><span>compiler options</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Taichi Saikai, Kotoko Miyata, Taito Manabe and Yuichiro Shibata, "Evaluation of Directive-based Heterogeneous Redundant Design Approaches for Functional Safety Systems on FPGAs," <i>International Journal of Networking and Computing</i>, vol. 12, no. 2, pp. 387–405, 2022. doi: 10.15803/ijnc.12.2_387</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n02p10,
+  author  = {Taichi Saikai and Kotoko Miyata and Taito Manabe and Yuichiro Shibata},
+  title   = {Evaluation of Directive-based Heterogeneous Redundant Design Approaches for Functional Safety Systems on FPGAs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {2},
+  pages   = {387--405},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.2_387},
+  url     = {https://ijnc-journal.github.io/articles/v12n02p10/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

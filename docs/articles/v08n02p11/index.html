@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance Optimization Strategies for WRF Physics Schemes Used in Weather Modeling | IJNC</title>
+<meta name="description" content="Performance optimization in the petascale era and beyond in the exascale era has and will require modifications of legacy codes to take advantage of new architectures with large core counts and SIMD units. The Numerical Weather Prediction (NWP) physics codes considered here are optimized using threa">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v08n02p11/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Performance Optimization Strategies for WRF Physics Schemes Used in Weather Modeling">
+<meta name="citation_author" content="T.A.J. Ouermi">
+<meta name="citation_author_institution" content="University of Utah">
+<meta name="citation_author" content="Robert M. Kirby">
+<meta name="citation_author_institution" content="University of Utah">
+<meta name="citation_author" content="Martin Berzins">
+<meta name="citation_author_institution" content="University of Utah">
+<meta name="citation_publication_date" content="2018/07/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="8">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="301">
+<meta name="citation_lastpage" content="327">
+<meta name="citation_doi" content="10.15803/ijnc.8.2_301">
+<meta name="citation_keywords" content="Parallel; Optimization; Physics Schemes; Numerical Weather Prediction; Structure of Arrays">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v08n02p11/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v08n02p11.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Performance Optimization Strategies for WRF Physics Schemes Used in Weather Modeling">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v08n02p11/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol8/no2/">Vol. 8, No. 2 (July 2018)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fifth International Symposium on Computing and Networking</p>
+<h1>Performance Optimization Strategies for WRF Physics Schemes Used in Weather Modeling</h1>
+<ul class="authors"><li><span class="name">T.A.J. Ouermi</span><span class="aff">University of Utah</span></li><li><span class="name">Robert M. Kirby</span><span class="aff">University of Utah</span></li><li><span class="name">Martin Berzins</span><span class="aff">University of Utah</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 8, No. 2, pp. 301–327, July 2018</p>
+<p class="actions"><a class="button" href="/pdf/v08n02p11.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.8.2_301">DOI: 10.15803/ijnc.8.2_301</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Performance optimization in the petascale era and beyond in the exascale era has and will require modifications of legacy codes to take advantage of new architectures with large core counts and SIMD units. The Numerical Weather Prediction (NWP) physics codes considered here are optimized using thread-local structures of arrays (SOA). High-level and low-level optimization strategies are applied to the WRF Single-Moment 6-Class Microphysics Scheme (WSM6) and Global Forecast System (GFS) physics codes used in the NEPTUNE forecast code. By building on previous work optimizing WSM6 on the Intel Knights Landing (KNL), it is shown how to further optimize WMS6 and GFS physics, and GFS radiation on Intel KNL, Haswell, and potentially on future micro-architectures with many cores and SIMD vector units. The optimization techniques used herein employ thread-local structures of arrays (SOA), an OpenMP directive, OMP SIMD, and minor code transformations to enable better utilization of SIMD units, increase parallelism, improve locality, and reduce memory traffic. The optimized versions of WSM6, GFS physics, GFS radiation run 70, 27, and 23 faster (respectively) on KNL and 26, 18 and 30 faster (respectively) on Haswell than their respective original serial versions. Although this work targets WRF physics schemes, the findings are transferable to other performance optimization contexts and provide insight into the optimization of codes with complex physical models for present and near-future architectures with many core and vector units.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Parallel</span><span>Optimization</span><span>Physics Schemes</span><span>Numerical Weather Prediction</span><span>Structure of Arrays</span></p>
+<h2>How to Cite</h2>
+<p class="cite">T.A.J. Ouermi, Robert M. Kirby and Martin Berzins, "Performance Optimization Strategies for WRF Physics Schemes Used in Weather Modeling," <i>International Journal of Networking and Computing</i>, vol. 8, no. 2, pp. 301–327, 2018. doi: 10.15803/ijnc.8.2_301</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v08n02p11,
+  author  = {T.A.J. Ouermi and Robert M. Kirby and Martin Berzins},
+  title   = {Performance Optimization Strategies for WRF Physics Schemes Used in Weather Modeling},
+  journal = {International Journal of Networking and Computing},
+  volume  = {8},
+  number  = {2},
+  pages   = {301--327},
+  year    = {2018},
+  doi     = {10.15803/ijnc.8.2_301},
+  url     = {https://ijnc-journal.github.io/articles/v08n02p11/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

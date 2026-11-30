@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non-volatile memory driver to drastically reduce input-output response time and maintain Linux device-mapper framework | IJNC</title>
+<meta name="description" content="Automated tiered storage with fast memory and slow flash storage (ATSMF) is a hybrid storage system located between non-volatile memories (NVMs) and solid state drives (SSDs). ATSMF reduces the average response time for input-output (IO) accesses by migrating concentrated IO-access areas from an SSD">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v10n02p06/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Non-volatile memory driver to drastically reduce input-output response time and maintain Linux device-mapper framework">
+<meta name="citation_author" content="Kazuichi Oe">
+<meta name="citation_author_institution" content="FUJITSU LABORATORIES LTD.">
+<meta name="citation_author" content="Takeshi Nanri">
+<meta name="citation_author_institution" content="Kyushu University">
+<meta name="citation_publication_date" content="2020/07/13">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="10">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="127">
+<meta name="citation_lastpage" content="143">
+<meta name="citation_doi" content="10.15803/ijnc.10.2_127">
+<meta name="citation_keywords" content="Hybrid storage system; dynamic random-access memory; non-volatile memory (NVM); flash storage; NVM driver; Linux device-mapper">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v10n02p06/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v10n02p06.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Non-volatile memory driver to drastically reduce input-output response time and maintain Linux device-mapper framework">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v10n02p06/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol10/no2/">Vol. 10, No. 2 (July 2020)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Seventh International Symposium on Computing and Networking</p>
+<h1>Non-volatile memory driver to drastically reduce input-output response time and maintain Linux device-mapper framework</h1>
+<ul class="authors"><li><span class="name">Kazuichi Oe</span><span class="aff">FUJITSU LABORATORIES LTD.</span></li><li><span class="name">Takeshi Nanri</span><span class="aff">Kyushu University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 10, No. 2, pp. 127–143, July 2020</p>
+<p class="actions"><a class="button" href="/pdf/v10n02p06.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.10.2_127">DOI: 10.15803/ijnc.10.2_127</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Automated tiered storage with fast memory and slow flash storage (ATSMF) is a hybrid storage system located between non-volatile memories (NVMs) and solid state drives (SSDs). ATSMF reduces the average response time for input-output (IO) accesses by migrating concentrated IO-access areas from an SSD to an NVM. However, the current ATSMF implementation cannot sufficiently reduce the average response time because of the bottleneck caused by the Linux brd driver, which is used for the NVM access driver. The response time of the brd driver is more than ten times longer than memory-access speed. To sufficiently reduce the average response time, we developed a block-level driver for an NVM called a "two-mode (2M) memory driver." This driver has a .map-access mode and direct-access mode to reduce the response time while maintaining compatibility with the Linux device-mapper framework. The direct-access mode has a drastically lower response time than the Linux brd driver because the ATSMF driver can directly execute the IO-access function of the 2M memory driver. Experimental results indicate that ATSMF using the 2M memory driver reduced the IO access response time to less than that of ATSMF using the Linux brd driver in most cases.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Hybrid storage system</span><span>dynamic random-access memory</span><span>non-volatile memory (NVM)</span><span>flash storage</span><span>NVM driver</span><span>Linux device-mapper</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Kazuichi Oe and Takeshi Nanri, "Non-volatile memory driver to drastically reduce input-output response time and maintain Linux device-mapper framework," <i>International Journal of Networking and Computing</i>, vol. 10, no. 2, pp. 127–143, 2020. doi: 10.15803/ijnc.10.2_127</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v10n02p06,
+  author  = {Kazuichi Oe and Takeshi Nanri},
+  title   = {Non-volatile memory driver to drastically reduce input-output response time and maintain Linux device-mapper framework},
+  journal = {International Journal of Networking and Computing},
+  volume  = {10},
+  number  = {2},
+  pages   = {127--143},
+  year    = {2020},
+  doi     = {10.15803/ijnc.10.2_127},
+  url     = {https://ijnc-journal.github.io/articles/v10n02p06/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

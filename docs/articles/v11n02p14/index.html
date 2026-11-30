@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProgressiveNN: Achieving Computational Scalability with Dynamic Bit-Precision Adjustment by MSB-first Accumulative Computation | IJNC</title>
+<meta name="description" content="Computational scalability allows neural networks on embedded systems to provide desirable inference performance while satisfying severe power consumption and computational resource constraints. This paper presents a simple yet scalable inference method called ProgressiveNN, consisting of bitwise bin">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p14/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="ProgressiveNN: Achieving Computational Scalability with Dynamic Bit-Precision Adjustment by MSB-first Accumulative Computation">
+<meta name="citation_author" content="Junnosuke Suzuki">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Tomohiro Kaneko">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Kota Ando">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Kazutoshi Hirose">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Kazushi Kawamura">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Thiem Van Chu">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Masato Motomura">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Jaehoon Yu">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="338">
+<meta name="citation_lastpage" content="353">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_338">
+<meta name="citation_keywords" content="deep neural network; bit-wise quantization; progressive inference; batch normalization retraining; dynamic bit-precision">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p14/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p14.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="ProgressiveNN: Achieving Computational Scalability with Dynamic Bit-Precision Adjustment by MSB-first Accumulative Computation">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p14/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>ProgressiveNN: Achieving Computational Scalability with Dynamic Bit-Precision Adjustment by MSB-first Accumulative Computation</h1>
+<ul class="authors"><li><span class="name">Junnosuke Suzuki</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Tomohiro Kaneko</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Kota Ando</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Kazutoshi Hirose</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Kazushi Kawamura</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Thiem Van Chu</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Masato Motomura</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Jaehoon Yu</span><span class="aff">Tokyo Institute of Technology</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 338–353, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p14.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_338">DOI: 10.15803/ijnc.11.2_338</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Computational scalability allows neural networks on embedded systems to provide desirable inference performance while satisfying severe power consumption and computational resource constraints. This paper presents a simple yet scalable inference method called ProgressiveNN, consisting of bitwise binary (BWB) quantization, accumulative bit-serial (ABS) inference, and batch normalization (BN) retraining. ProgressiveNN does not require any network structure modification and obtains the network parameters from a single training. BWB quantization decomposes and transforms each parameter into a bitwise format for ABS inference, which then utilizes the parameters in the most-significant-bit-first order, enabling progressive inference. The evaluation result shows that the proposed method provides computational scalability from 12.5% to 100% for ResNet18 on CIFAR-10/100 with a single set of network parameters. It also shows that BN retraining suppresses accuracy degradation of training performed with low computational cost and restores inference accuracy to 65% at 1-bit width inference. This paper also presents a method to dynamically adjust the bit-precision of the ProgressiveNN to achieve a better trade-off between computational resource use and accuracy for practical applications using sequential data with proximity resemblance. The evaluation result indicates that the accuracy increases by 1.3% with an average bit-length of 2 compared with only the 2-bit BWB network.</p></div>
+<h2>Keywords</h2><p class="kw"><span>deep neural network</span><span>bit-wise quantization</span><span>progressive inference</span><span>batch normalization retraining</span><span>dynamic bit-precision</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Junnosuke Suzuki, Tomohiro Kaneko, Kota Ando, Kazutoshi Hirose, Kazushi Kawamura, Thiem Van Chu, Masato Motomura and Jaehoon Yu, "ProgressiveNN: Achieving Computational Scalability with Dynamic Bit-Precision Adjustment by MSB-first Accumulative Computation," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 338–353, 2021. doi: 10.15803/ijnc.11.2_338</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p14,
+  author  = {Junnosuke Suzuki and Tomohiro Kaneko and Kota Ando and Kazutoshi Hirose and Kazushi Kawamura and Thiem Van Chu and Masato Motomura and Jaehoon Yu},
+  title   = {ProgressiveNN: Achieving Computational Scalability with Dynamic Bit-Precision Adjustment by MSB-first Accumulative Computation},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {338--353},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_338},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p14/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU-accelerated Exhaustive Verification of the Collatz Conjecture | IJNC</title>
+<meta name="description" content="The main contribution of this paper is to present an implementation that performs the exhaustive search to verify the Collatz conjecture using a GPU. Consider the following operation on an arbitrary positive number: if the number is even, divide it by two, and if the number is odd, triple it and add">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v07n01p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="GPU-accelerated Exhaustive Verification of the Collatz Conjecture">
+<meta name="citation_author" content="Takumi Honda">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yasuaki Ito">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Koji Nakano">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_publication_date" content="2017/01/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="7">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="69">
+<meta name="citation_lastpage" content="85">
+<meta name="citation_doi" content="10.15803/ijnc.7.1_69">
+<meta name="citation_keywords" content="Collatz conjecture; GPGPU; Parallel processing; Exhaustive verification; Coalesced access; Bank conflict">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v07n01p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v07n01p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="GPU-accelerated Exhaustive Verification of the Collatz Conjecture">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v07n01p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol7/no1/">Vol. 7, No. 1 (January 2017)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>GPU-accelerated Exhaustive Verification of the Collatz Conjecture</h1>
+<ul class="authors"><li><span class="name">Takumi Honda</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yasuaki Ito</span><span class="aff">Hiroshima University</span></li><li><span class="name">Koji Nakano</span><span class="aff">Hiroshima University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 7, No. 1, pp. 69–85, January 2017</p>
+<p class="actions"><a class="button" href="/pdf/v07n01p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.7.1_69">DOI: 10.15803/ijnc.7.1_69</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The main contribution of this paper is to present an implementation that performs the exhaustive search to verify the Collatz conjecture using a GPU. Consider the following operation on an arbitrary positive number: if the number is even, divide it by two, and if the number is odd, triple it and add one. The Collatz conjecture asserts that, starting from any positive number m, repeated iteration of the operations eventually produces the value 1. We have implemented it on NVIDIA GeForce GTX TITAN~X and evaluated the performance. The experimental results show that, our GPU implementation can verify 1.31x10^12 64-bit numbers per second. While the sequential CPU implementation on Intel Core i7-4790 can verify 5.25x10^9 64-bit numbers per second. Thus, our implementation on the GPU attains a speed-up factor of 249 over the sequential CPU implementation. Additionally, we accelerated the computation of counting the number of the above operations until a number reaches 1, called delay that is one of the mathematical interests for the Collatz conjecture by the GPU. Using a similar idea, we achieved a speed-up factor of 73.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Collatz conjecture</span><span>GPGPU</span><span>Parallel processing</span><span>Exhaustive verification</span><span>Coalesced access</span><span>Bank conflict</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Takumi Honda, Yasuaki Ito and Koji Nakano, "GPU-accelerated Exhaustive Verification of the Collatz Conjecture," <i>International Journal of Networking and Computing</i>, vol. 7, no. 1, pp. 69–85, 2017. doi: 10.15803/ijnc.7.1_69</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v07n01p05,
+  author  = {Takumi Honda and Yasuaki Ito and Koji Nakano},
+  title   = {GPU-accelerated Exhaustive Verification of the Collatz Conjecture},
+  journal = {International Journal of Networking and Computing},
+  volume  = {7},
+  number  = {1},
+  pages   = {69--85},
+  year    = {2017},
+  doi     = {10.15803/ijnc.7.1_69},
+  url     = {https://ijnc-journal.github.io/articles/v07n01p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

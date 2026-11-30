@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High-Performance Symmetric Block Ciphers on Multicore CPU and GPUs | IJNC</title>
+<meta name="description" content="As the data protection with encryption becomes important day by day, the encryption processing using General Purpose computation on a Graphic Processing Unit (GPGPU) has been noticed as one of the methods to realize high-speed data protection technology. GPUs have evolved in recent years into powerf">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v02n02p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="High-Performance Symmetric Block Ciphers on Multicore CPU and GPUs">
+<meta name="citation_author" content="Naoki Nishikawa">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Keisuke Iwai">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Takakazu Kurokawa">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_publication_date" content="2012/07/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="2">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="251">
+<meta name="citation_lastpage" content="268">
+<meta name="citation_doi" content="10.15803/ijnc.2.2_251">
+<meta name="citation_keywords" content="GPU; CUDA; Multicore CPU; Symmetric Block Cipher">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v02n02p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v02n02p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="High-Performance Symmetric Block Ciphers on Multicore CPU and GPUs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v02n02p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol2/no2/">Vol. 2, No. 2 (July 2012)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Selected Papers from the Second International Conference on Networking and Computing</p>
+<h1>High-Performance Symmetric Block Ciphers on Multicore CPU and GPUs</h1>
+<ul class="authors"><li><span class="name">Naoki Nishikawa</span><span class="aff">National Defense Academy</span></li><li><span class="name">Keisuke Iwai</span><span class="aff">National Defense Academy</span></li><li><span class="name">Takakazu Kurokawa</span><span class="aff">National Defense Academy</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 2, No. 2, pp. 251–268, July 2012</p>
+<p class="actions"><a class="button" href="/pdf/v02n02p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.2.2_251">DOI: 10.15803/ijnc.2.2_251</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>As the data protection with encryption becomes important day by day, the encryption processing using General Purpose computation on a Graphic Processing Unit (GPGPU) has been noticed as one of the methods to realize high-speed data protection technology. GPUs have evolved in recent years into powerful parallel computing devices, with a high cost-performance ratio. However, many factors affect GPU performance. In earlier work to gain higher AES performance using GPGPU in various ways, we obtained the following two technical viewpoints: (1) 16 Bytes/Thread is the best granularity (2) Extended key and substitution table stored in shared memory and plaintext stored in register are the best memory allocation style.</p><p>However, AES is not the only cipher algorithm widely used in the real world. For this reason, this study was undertaken to test the hypothesis that these two findings are applicable to implementation of other symmetric block ciphers on two generation of GPU. In this study, we targeted five 128-bit symmetric block ciphers, AES, Camellia, CIPHERUNICORN-A, Hierocrypt-3, and SC2000, from an e-government recommended ciphers list by the CRYPTography Research and Evaluation Committees (CRYPTREC) in Japan. We evaluated the performance of these five symmetric block ciphers on the machine including a 4-core CPU and each GPU using three method: (A) throughput without data transfer, (B) throughput with data transfer and overlapping encryption processing on GPU, (C) throughput with data transfer and non-overlapping encryption processing on GPU. Results demonstrate that the throughput of implementation of SC2000 in method (A) on Tesla C2050 achieved extremely high 73.4 Gbps. Additionally, the throughput obtained using methods (B) and (C) deteriorated to 33.4 Gbps and 18.3 Gbps, respectively. Method (B) showed effective throughput with an approximately 4.7 times higher speed compared to that obtained when using 8 threads on a 4-core CPU.</p></div>
+<h2>Keywords</h2><p class="kw"><span>GPU</span><span>CUDA</span><span>Multicore CPU</span><span>Symmetric Block Cipher</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Naoki Nishikawa, Keisuke Iwai and Takakazu Kurokawa, "High-Performance Symmetric Block Ciphers on Multicore CPU and GPUs," <i>International Journal of Networking and Computing</i>, vol. 2, no. 2, pp. 251–268, 2012. doi: 10.15803/ijnc.2.2_251</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v02n02p09,
+  author  = {Naoki Nishikawa and Keisuke Iwai and Takakazu Kurokawa},
+  title   = {High-Performance Symmetric Block Ciphers on Multicore CPU and GPUs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {2},
+  number  = {2},
+  pages   = {251--268},
+  year    = {2012},
+  doi     = {10.15803/ijnc.2.2_251},
+  url     = {https://ijnc-journal.github.io/articles/v02n02p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

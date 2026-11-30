@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNN Architecture for Surgical Image Segmentation with Recursive Structure and Flip-Based Upsampling | IJNC</title>
+<meta name="description" content="Laparoscopic surgery, a less invasive camera-aided surgery, is now performed commonly. However, it requires a camera assistant who holds and maneuvers a laparoscope. By controlling the laparoscope automatically using a robot, a surgeon can perform the operation without a camera assistant, which woul">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v10n02p15/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="CNN Architecture for Surgical Image Segmentation with Recursive Structure and Flip-Based Upsampling">
+<meta name="citation_author" content="Taito Manabe">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Koki Tomonaga">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Koki Fujita">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Yuichiro Shibata">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Taiichiro Kosaka">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_author" content="Tomohiko Adachi">
+<meta name="citation_author_institution" content="Nagasaki University">
+<meta name="citation_publication_date" content="2020/07/13">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="10">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="259">
+<meta name="citation_lastpage" content="276">
+<meta name="citation_doi" content="10.15803/ijnc.10.2_259">
+<meta name="citation_keywords" content="laparoscopic surgery; semantic segmentation; CNN; recursive structure">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v10n02p15/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v10n02p15.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="CNN Architecture for Surgical Image Segmentation with Recursive Structure and Flip-Based Upsampling">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v10n02p15/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol10/no2/">Vol. 10, No. 2 (July 2020)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Seventh International Symposium on Computing and Networking</p>
+<h1>CNN Architecture for Surgical Image Segmentation with Recursive Structure and Flip-Based Upsampling</h1>
+<ul class="authors"><li><span class="name">Taito Manabe</span><span class="aff">Nagasaki University</span></li><li><span class="name">Koki Tomonaga</span><span class="aff">Nagasaki University</span></li><li><span class="name">Koki Fujita</span><span class="aff">Nagasaki University</span></li><li><span class="name">Yuichiro Shibata</span><span class="aff">Nagasaki University</span></li><li><span class="name">Taiichiro Kosaka</span><span class="aff">Nagasaki University</span></li><li><span class="name">Tomohiko Adachi</span><span class="aff">Nagasaki University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 10, No. 2, pp. 259–276, July 2020</p>
+<p class="actions"><a class="button" href="/pdf/v10n02p15.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.10.2_259">DOI: 10.15803/ijnc.10.2_259</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Laparoscopic surgery, a less invasive camera-aided surgery, is now performed commonly. However, it requires a camera assistant who holds and maneuvers a laparoscope. By controlling the laparoscope automatically using a robot, a surgeon can perform the operation without a camera assistant, which would be beneficial in areas suffering from lack of surgeons. In this paper, a prototype image segmentation architecture based on a convolutional neural network (CNN) is proposed  to realize an automated laparoscope control for cholecystectomy. Since a training dataset is annotated manually by a few surgeons, its scale is limited compared to common CNN-based systems. Therefore, we built a recursive network structure, with some sub-networks which are used multiple times, to mitigate overfitting. In addition, instead of the common transposed convolution, the flip-based subpixel reconstruction is introduced into upsampling layers. Furthermore, we applied stochastic depth regularization to the recursive structure for better accuracy. Evaluation results revealed that these improvements bring better  classification accuracy without increasing the number of parameters. The system shows a throughput sufficient for real-time laparoscope robot control with a single NVIDIA GeForce GTX 1080 GPU.</p></div>
+<h2>Keywords</h2><p class="kw"><span>laparoscopic surgery</span><span>semantic segmentation</span><span>CNN</span><span>recursive structure</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Taito Manabe, Koki Tomonaga, Koki Fujita, Yuichiro Shibata, Taiichiro Kosaka and Tomohiko Adachi, "CNN Architecture for Surgical Image Segmentation with Recursive Structure and Flip-Based Upsampling," <i>International Journal of Networking and Computing</i>, vol. 10, no. 2, pp. 259–276, 2020. doi: 10.15803/ijnc.10.2_259</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v10n02p15,
+  author  = {Taito Manabe and Koki Tomonaga and Koki Fujita and Yuichiro Shibata and Taiichiro Kosaka and Tomohiko Adachi},
+  title   = {CNN Architecture for Surgical Image Segmentation with Recursive Structure and Flip-Based Upsampling},
+  journal = {International Journal of Networking and Computing},
+  volume  = {10},
+  number  = {2},
+  pages   = {259--276},
+  year    = {2020},
+  doi     = {10.15803/ijnc.10.2_259},
+  url     = {https://ijnc-journal.github.io/articles/v10n02p15/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

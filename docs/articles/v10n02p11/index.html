@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Cache Replacement Policy with Considering Fluctuation Patterns of Total Priority Value | IJNC</title>
+<meta name="description" content="In recent computer systems, a high-performance memory system is required for improving the computing performance. To improve the performance of the memory system, the capacity and the associativity of cache memories tend to be enlarged in all the memory hierarchy. Therefore, a high-performance cache">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v10n02p11/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A Cache Replacement Policy with Considering Fluctuation Patterns of Total Priority Value">
+<meta name="citation_author" content="Jubee Tada">
+<meta name="citation_author_institution" content="Yamagata University">
+<meta name="citation_author" content="Ryosuke Higashi">
+<meta name="citation_author_institution" content="Yamagata University">
+<meta name="citation_publication_date" content="2020/07/13">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="10">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="200">
+<meta name="citation_lastpage" content="212">
+<meta name="citation_doi" content="10.15803/ijnc.10.2_200">
+<meta name="citation_keywords" content="Memory Hierarchy; Cache Memory; Cache Replacement Policy">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v10n02p11/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v10n02p11.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A Cache Replacement Policy with Considering Fluctuation Patterns of Total Priority Value">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v10n02p11/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol10/no2/">Vol. 10, No. 2 (July 2020)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Seventh International Symposium on Computing and Networking</p>
+<h1>A Cache Replacement Policy with Considering Fluctuation Patterns of Total Priority Value</h1>
+<ul class="authors"><li><span class="name">Jubee Tada</span><span class="aff">Yamagata University</span></li><li><span class="name">Ryosuke Higashi</span><span class="aff">Yamagata University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 10, No. 2, pp. 200–212, July 2020</p>
+<p class="actions"><a class="button" href="/pdf/v10n02p11.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.10.2_200">DOI: 10.15803/ijnc.10.2_200</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In recent computer systems, a high-performance memory system is required for improving the computing performance. To improve the performance of the memory system, the capacity and the associativity of cache memories tend to be enlarged in all the memory hierarchy. Therefore, a high-performance cache replacement policy is required, which can be implemented with a small overhead and can adapt the behavior of various applications.</p><p>Under such a situation, the adaptive demotion policy with considering global fluctuations of priority values (ADP-G) is proposed. ADP-G is based on the adaptive demotion policy (ADP) which can adapt the behavior of various applications by changing its insertion, promotion, demotion and selection (IPDS) policies. ADP-G selects the appropriate IPDS policies from two alternatives, one is suitable for a temporal locality and the other has a scan/thrashing tolerant. For this selection, ADP-G uses the global fluctuations of priority values of all the blocks in the cache. Although ADP-G is a high-performance cache replacement policy as compared with conventional ones, it causes a problem when the performance of the scan/thrashing tolerant IPDS policies is higher than that of the temporal locality IPDS policies.</p><p>This paper discusses a novel cache replacement policy to solve this problem. At first, the fluctuation patterns of total priority value in several benchmarks are analyzed. As a result, two characteristics are observed which are useful to detect that the running application the suitable for the temporal locality IPDS policies or the scan/thrashing tolerant IPDS policies. Based on this analysis, a cache replacement policy with considering fluctuation patterns of total priority value is proposed, and it is called ADP-P. ADP-P has two states which suitable for the temporal locality and the scan/thrashing tolerant. To detect the suitable state, ADP-P uses the total of the priority values of all the blocks in the cache, and the value is stored in the global total register (GTR). When the state is for the temporal locality, the state is changed to the scan/thrashing tolerant state if the reduction of GTR is larger than the threshold value. When the state is for the scan/thrashing tolerant, the state is changed to the temporal locality state if the fluctuation of GTR which is larger than the threshold value is not caused for a fixed number of cache accesses.</p><p>Experimental results show the proposed cache replacement policy achieves a reduction of cache misses compared to LRU policy and ADP-G. When the L3 cache size is 4MB, in the geometric mean of all the benchmarks, the proposed cache replacement policy achieves a 6.0% and 11% MPKI reduction compared to ADP-G and LRU policy, respectively.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Memory Hierarchy</span><span>Cache Memory</span><span>Cache Replacement Policy</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jubee Tada and Ryosuke Higashi, "A Cache Replacement Policy with Considering Fluctuation Patterns of Total Priority Value," <i>International Journal of Networking and Computing</i>, vol. 10, no. 2, pp. 200–212, 2020. doi: 10.15803/ijnc.10.2_200</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v10n02p11,
+  author  = {Jubee Tada and Ryosuke Higashi},
+  title   = {A Cache Replacement Policy with Considering Fluctuation Patterns of Total Priority Value},
+  journal = {International Journal of Networking and Computing},
+  volume  = {10},
+  number  = {2},
+  pages   = {200--212},
+  year    = {2020},
+  doi     = {10.15803/ijnc.10.2_200},
+  url     = {https://ijnc-journal.github.io/articles/v10n02p11/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

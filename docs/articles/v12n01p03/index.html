@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparing Distributed Termination Detection Algorithms for Modern HPC Platforms | IJNC</title>
+<meta name="description" content="This paper revisits distributed termination detection algorithms in the context of High-Performance Computing (HPC) applications. We introduce an efficient variant of the Credit Distribution Algorithm (CDA) and compare it to the original algorithm (HCDA) as well as to its two primary competitors: th">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n01p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Comparing Distributed Termination Detection Algorithms for Modern HPC Platforms">
+<meta name="citation_author" content="George Bosilca">
+<meta name="citation_author_institution" content="EECS, Innovative Computing Laboratory">
+<meta name="citation_author" content="Aurélien Bouteiller">
+<meta name="citation_author_institution" content="EECS, Innovative Computing Laboratory">
+<meta name="citation_author" content="Thomas Herault">
+<meta name="citation_author_institution" content="EECS, Innovative Computing Laboratory">
+<meta name="citation_author" content="Valentin Le Fèvre">
+<meta name="citation_author_institution" content="Barcelona Supercomputing Center">
+<meta name="citation_author" content="Yves Robert">
+<meta name="citation_author_institution" content="Laboratoire LIP, ENS Lyon; Innovative Computing Laboratory">
+<meta name="citation_author" content="Jack Dongarra">
+<meta name="citation_author_institution" content="EECS, Innovative Computing Laboratory">
+<meta name="citation_publication_date" content="2022/01/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="26">
+<meta name="citation_lastpage" content="46">
+<meta name="citation_doi" content="10.15803/ijnc.12.1_26">
+<meta name="citation_keywords" content="Termination detection; credit distribution algorithms; task-based HPC application; control messages">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n01p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n01p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Comparing Distributed Termination Detection Algorithms for Modern HPC Platforms">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n01p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no1/">Vol. 12, No. 1 (January 2022)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2021</p>
+<h1>Comparing Distributed Termination Detection Algorithms for Modern HPC Platforms</h1>
+<ul class="authors"><li><span class="name">George Bosilca</span><span class="aff">EECS, Innovative Computing Laboratory</span></li><li><span class="name">Aurélien Bouteiller</span><span class="aff">EECS, Innovative Computing Laboratory</span></li><li><span class="name">Thomas Herault</span><span class="aff">EECS, Innovative Computing Laboratory</span></li><li><span class="name">Valentin Le Fèvre</span><span class="aff">Barcelona Supercomputing Center</span></li><li><span class="name">Yves Robert</span><span class="aff">Laboratoire LIP, ENS Lyon; Innovative Computing Laboratory</span></li><li><span class="name">Jack Dongarra</span><span class="aff">EECS, Innovative Computing Laboratory</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 1, pp. 26–46, January 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n01p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.1_26">DOI: 10.15803/ijnc.12.1_26</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>This paper revisits distributed termination detection algorithms in the context of High-Performance Computing (HPC) applications. We introduce an efficient variant of the Credit Distribution Algorithm (CDA) and compare it to the original algorithm (HCDA) as well as to its two primary competitors: the Four Counters algorithm (4C) and the Efficient Delay-Optimal Distributed algorithm (EDOD). We analyze the behavior of each algorithm for some simplified task-based kernels and show the superiority of CDA in terms of the number of control messages. We then compare the implementation of these algorithms over a task-based runtime system, PaRSEC and show the advantages and limitations of each approach in a real implementation.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Termination detection</span><span>credit distribution algorithms</span><span>task-based HPC application</span><span>control messages</span></p>
+<h2>How to Cite</h2>
+<p class="cite">George Bosilca, Aurélien Bouteiller, Thomas Herault, Valentin Le Fèvre, Yves Robert and Jack Dongarra, "Comparing Distributed Termination Detection Algorithms for Modern HPC Platforms," <i>International Journal of Networking and Computing</i>, vol. 12, no. 1, pp. 26–46, 2022. doi: 10.15803/ijnc.12.1_26</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n01p03,
+  author  = {George Bosilca and Aurélien Bouteiller and Thomas Herault and Valentin Le Fèvre and Yves Robert and Jack Dongarra},
+  title   = {Comparing Distributed Termination Detection Algorithms for Modern HPC Platforms},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {1},
+  pages   = {26--46},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.1_26},
+  url     = {https://ijnc-journal.github.io/articles/v12n01p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk execution of Euclidean algorithms on the CUDA-enabled GPU | IJNC</title>
+<meta name="description" content="The bulk execution of a sequential algorithm is to execute it for many different inputs in turn or at the same time. A sequential algorithm is oblivious if the address accessed at each time unit is independent of the input. It is known that the bulk execution of an oblivious sequential algorithm can">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v06n01p04/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Bulk execution of Euclidean algorithms on the CUDA-enabled GPU">
+<meta name="citation_author" content="Toru Fujita">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Koji Nakano">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yasuaki Ito">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_publication_date" content="2016/01/12">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="6">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="42">
+<meta name="citation_lastpage" content="63">
+<meta name="citation_doi" content="10.15803/ijnc.6.1_42">
+<meta name="citation_keywords" content="Euclidean algorithm; GPGPU; CUDA; bulk execution">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v06n01p04/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v06n01p04.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Bulk execution of Euclidean algorithms on the CUDA-enabled GPU">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v06n01p04/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol6/no1/">Vol. 6, No. 1 (January 2016)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2015</p>
+<h1>Bulk execution of Euclidean algorithms on the CUDA-enabled GPU</h1>
+<ul class="authors"><li><span class="name">Toru Fujita</span><span class="aff">Hiroshima University</span></li><li><span class="name">Koji Nakano</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yasuaki Ito</span><span class="aff">Hiroshima University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 6, No. 1, pp. 42–63, January 2016</p>
+<p class="actions"><a class="button" href="/pdf/v06n01p04.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.6.1_42">DOI: 10.15803/ijnc.6.1_42</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p> The bulk execution of a sequential algorithm is to execute it for many different inputs in turn or at the same time. A sequential algorithm is oblivious if the address accessed at each time unit is independent of the input. It is known that the bulk execution of an oblivious sequential algorithm can be implemented to run on a GPU very efficiently. The main purpose of our work is to implement the bulk execution of a Euclidean algorithm computing the GCD (Greatest Common Divisor) of two large numbers in a GPU. We first present a new efficient Euclidean algorithm that we call the Approximate Euclidean algorithm. The idea of the Approximate Euclidean algorithm is to compute an approximation of quotient by just one 64-bit division and to use it for reducing the number of iterations of the Euclidean algorithm. Unfortunately, the Approximate Euclidean algorithm is not oblivious. To show that the bulk execution of the Approximate Euclidean algorithm can be implemented efficiently in the GPU, we introduce a semi-oblivious sequential algorithms, which is almost oblivious. We show that the Approximate Euclidean algorithm can be implemented as a semi-oblivious algorithm. The experimental results show that our parallel implementation of the Approximate Euclidean algorithm for 1024- bit integers running on GeForce GTX Titan X GPU is 90 times faster than the Intel Xeon CPU implementation.  </p></div>
+<h2>Keywords</h2><p class="kw"><span>Euclidean algorithm</span><span>GPGPU</span><span>CUDA</span><span>bulk execution</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Toru Fujita, Koji Nakano and Yasuaki Ito, "Bulk execution of Euclidean algorithms on the CUDA-enabled GPU," <i>International Journal of Networking and Computing</i>, vol. 6, no. 1, pp. 42–63, 2016. doi: 10.15803/ijnc.6.1_42</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v06n01p04,
+  author  = {Toru Fujita and Koji Nakano and Yasuaki Ito},
+  title   = {Bulk execution of Euclidean algorithms on the CUDA-enabled GPU},
+  journal = {International Journal of Networking and Computing},
+  volume  = {6},
+  number  = {1},
+  pages   = {42--63},
+  year    = {2016},
+  doi     = {10.15803/ijnc.6.1_42},
+  url     = {https://ijnc-journal.github.io/articles/v06n01p04/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implementation and Evaluation of an FPGA-Based NIPS with Server Response Time–Aware Dynamic Classification Ratio Control | IJNC</title>
+<meta name="description" content="In this study, we implement a machine learning–based NIPS on an FPGA to detect and block DDoS attacks, and propose a false-positive reduction method that considers server load. The proposed method periodically measures traffic volume and server response time to estimate the server load. By adopting ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v16n02p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Implementation and Evaluation of an FPGA-Based NIPS with Server Response Time–Aware Dynamic Classification Ratio Control">
+<meta name="citation_author" content="Yuma Ito">
+<meta name="citation_author_institution" content="Kogakuin University">
+<meta name="citation_author" content="Ryotaro Kobayashi">
+<meta name="citation_author_institution" content="Kogakuin University">
+<meta name="citation_publication_date" content="2026/07/08">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="16">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="99">
+<meta name="citation_lastpage" content="117">
+<meta name="citation_doi" content="10.15803/ijnc.16.2_99">
+<meta name="citation_keywords" content="NIPS; DDoS; False Positive">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v16n02p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v16n02p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Implementation and Evaluation of an FPGA-Based NIPS with Server Response Time–Aware Dynamic Classification Ratio Control">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v16n02p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol16/no2/">Vol. 16, No. 2 (July 2026)</a></p>
+<article class="article">
+<p class="section-label">Special issue on the Thirteenth International Symposium on Networking and Computing</p>
+<h1>Implementation and Evaluation of an FPGA-Based NIPS with Server Response Time–Aware Dynamic Classification Ratio Control</h1>
+<ul class="authors"><li><span class="name">Yuma Ito</span><span class="aff">Kogakuin University</span></li><li><span class="name">Ryotaro Kobayashi</span><span class="aff">Kogakuin University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 16, No. 2, pp. 99–117, July 2026</p>
+<p class="actions"><a class="button" href="/pdf/v16n02p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.16.2_99">DOI: 10.15803/ijnc.16.2_99</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In this study, we implement a machine learning–based NIPS on an FPGA to detect and block DDoS attacks, and propose a false-positive reduction method that considers server load. The proposed method periodically measures traffic volume and server response time to estimate the server load. By adopting the larger classification ratio determined from these two metrics, the system performs stepwise blocking control that suppresses unnecessary blocking under low-load conditions while ensuring detection performance under high-load conditions. In the accuracy evaluation, Precision, Recall, F1-score, FPR, and FNR were calculated for each classification ratio, and we quantitatively demonstrated the trade-off whereby Recall and F1-score improve as the classification ratio increases, while FPR also increases. Compared with the previous approach that relies solely on traffic volume as an indicator of server load, the introduction of response time provides a more flexible basis for load-dependent control and suggests the potential to better address low-traffic DDoS attacks under the evaluated conditions. However, in this study, the classification ratio update interval and threshold values are configured as representative examples for system validation. In addition, the response time measurement mechanism is applicable only to TCP traffic. Therefore, the reported results demonstrate the feasibility and effectiveness of the proposed approach within this scope, rather than providing a generalized validation across all attack types and protocols. In the implementation evaluation, a minimum latency of approximately 730 ns was achieved, and it was confirmed that throughput equivalent to approximately 10 Gbps can be processed without packet loss under multiple packet-size conditions. Furthermore, even when the classification ratio update period was changed to 0.5, 1, and 2 s, the latency variation remained below 0.5 %, and 10 Gbps traffic was processed stably, demonstrating the processing stability against changes in the update period.</p></div>
+<h2>Keywords</h2><p class="kw"><span>NIPS</span><span>DDoS</span><span>False Positive</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yuma Ito and Ryotaro Kobayashi, "Implementation and Evaluation of an FPGA-Based NIPS with Server Response Time–Aware Dynamic Classification Ratio Control," <i>International Journal of Networking and Computing</i>, vol. 16, no. 2, pp. 99–117, 2026. doi: 10.15803/ijnc.16.2_99</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v16n02p03,
+  author  = {Yuma Ito and Ryotaro Kobayashi},
+  title   = {Implementation and Evaluation of an FPGA-Based NIPS with Server Response Time–Aware Dynamic Classification Ratio Control},
+  journal = {International Journal of Networking and Computing},
+  volume  = {16},
+  number  = {2},
+  pages   = {99--117},
+  year    = {2026},
+  doi     = {10.15803/ijnc.16.2_99},
+  url     = {https://ijnc-journal.github.io/articles/v16n02p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

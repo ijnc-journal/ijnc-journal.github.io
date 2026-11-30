@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient Traffic Simulation Using Agents within the Global Cellular Automata Model | IJNC</title>
+<meta name="description" content="We present a mapping of the well known Nagel-Schreckenberg algorithm for traffic simulation onto the Global Cellular Automata (GCA) model using agents. The GCA model consists of a collection of cells which change their states synchronously depending on the states of their neighbors like in the class">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v01n01p02/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Efficient Traffic Simulation Using Agents within the Global Cellular Automata Model">
+<meta name="citation_author" content="Christian Schäck">
+<meta name="citation_author_institution" content="Technische Universität Darmstadt">
+<meta name="citation_author" content="Rolf Hoffmann">
+<meta name="citation_author_institution" content="Technische Universität Darmstadt">
+<meta name="citation_author" content="Wolfgang Heenes">
+<meta name="citation_author_institution" content="Technische Universität Darmstadt">
+<meta name="citation_publication_date" content="2011/01/14">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="2">
+<meta name="citation_lastpage" content="20">
+<meta name="citation_doi" content="10.15803/ijnc.1.1_2">
+<meta name="citation_keywords" content="Nagel-Schreckenberg; Global Cellular Automata; Multiprocessor Architecture; FPGA; multi-agent simulation">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v01n01p02/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v01n01p02.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Efficient Traffic Simulation Using Agents within the Global Cellular Automata Model">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v01n01p02/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol1/no1/">Vol. 1, No. 1 (January 2011)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the 12th Workshop on Advances in Parallel and Distributed Computational Models</p>
+<h1>Efficient Traffic Simulation Using Agents within the Global Cellular Automata Model</h1>
+<ul class="authors"><li><span class="name">Christian Schäck</span><span class="aff">Technische Universität Darmstadt</span></li><li><span class="name">Rolf Hoffmann</span><span class="aff">Technische Universität Darmstadt</span></li><li><span class="name">Wolfgang Heenes</span><span class="aff">Technische Universität Darmstadt</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 1, No. 1, pp. 2–20, January 2011</p>
+<p class="actions"><a class="button" href="/pdf/v01n01p02.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.1.1_2">DOI: 10.15803/ijnc.1.1_2</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>We present a mapping of the well known Nagel-Schreckenberg algorithm for traffic simulation onto the Global Cellular Automata (GCA) model using agents. The GCA model consists of a collection of cells which change their states synchronously depending on the states of their neighbors like in the classical CA (Cellular Automata) model. In contrast to the CA model the neighbors can be freely and dynamically selected at runtime. The vehicles are considered as agents that are modeled as GCA cells. An agent is linked to its agent in front, and an empty cell is linked to its agent behind. In the current generation <em>t</em> the position of an agent is already computed for the generation <em>t+2</em>. Thereby the agents movements and all cell updates can directly be calculated as defined by the cell rule. No searching of specific cells during the computation is necessary. Compared to an optimized CA algorithm (with searching for agents) the GCA algorithm executes significantly faster, especially for low traffic densities and high vehicle speeds. Simulating one lane with a density of 10% on an FPGA multiprocessor system resulted in a speed-up (measured in clock ticks) of 14.75 for a system with 16 NIOS II processors.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Nagel-Schreckenberg</span><span>Global Cellular Automata</span><span>Multiprocessor Architecture</span><span>FPGA</span><span>multi-agent simulation</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Christian Schäck, Rolf Hoffmann and Wolfgang Heenes, "Efficient Traffic Simulation Using Agents within the Global Cellular Automata Model," <i>International Journal of Networking and Computing</i>, vol. 1, no. 1, pp. 2–20, 2011. doi: 10.15803/ijnc.1.1_2</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v01n01p02,
+  author  = {Christian Schäck and Rolf Hoffmann and Wolfgang Heenes},
+  title   = {Efficient Traffic Simulation Using Agents within the Global Cellular Automata Model},
+  journal = {International Journal of Networking and Computing},
+  volume  = {1},
+  number  = {1},
+  pages   = {2--20},
+  year    = {2011},
+  doi     = {10.15803/ijnc.1.1_2},
+  url     = {https://ijnc-journal.github.io/articles/v01n01p02/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

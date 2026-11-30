@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A dataflow-like programming model for future hybrid clusters | IJNC</title>
+<meta name="description" content="It is expected that the first exascale supercomputer will be deployed within the next 10 years, however both its CPU architecture and programming model are not known yet. Multicore CPUs are not expected to scale to the required number of cores per node, but hybrid multicore CPUs consisting of differ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n01p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A dataflow-like programming model for future hybrid clusters">
+<meta name="citation_author" content="Jens Breitbart">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_publication_date" content="2013/01/21">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="15">
+<meta name="citation_lastpage" content="36">
+<meta name="citation_doi" content="10.15803/ijnc.3.1_15">
+<meta name="citation_keywords" content="programming model; PGAS; data flow; distributed memory; hybrid multicore; GPU">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n01p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n01p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A dataflow-like programming model for future hybrid clusters">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n01p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no1/">Vol. 3, No. 1 (January 2013)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2012</p>
+<h1>A dataflow-like programming model for future hybrid clusters</h1>
+<ul class="authors"><li><span class="name">Jens Breitbart</span><span class="aff">University of Kassel</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 1, pp. 15–36, January 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n01p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.1_15">DOI: 10.15803/ijnc.3.1_15</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>It is expected that the first exascale supercomputer will be deployed within the next 10 years, however both its CPU architecture and programming model are not known yet. Multicore CPUs are not expected to scale to the required number of cores per node, but hybrid multicore CPUs consisting of different kinds of processing elements are expected to solve this issue. They come at the cost of increased software development complexity with \eg, missing cache coherency and on-chip NUMA effects. It is unclear whether MPI and OpenMP will scale to exascale systems and support easy development and scalable and efficient programs. One of the programming models considered as an alternative is the the so-called partitioned global address space~(PGAS) model, which is targeted at easy development by providing one common memory address space across all cluster nodes. In this paper we first outline current and possible future hardware and introduce a new abstract hardware model able to describe hybrid clusters. We discuss how current shared memory, GPU and PGAS programming models can deal with the upcoming hardware challenges and describe how synchronization can generate unneeded inter- and intra-node transfers in case the memory consistency model is not optimal. As a major contribution, we introduce our variation of the PGAS model allowing implicit fine-grained pair-wise synchronization among the nodes and the different kinds of processors. We furthermore offer easy deployment of RDMA transfers and provide communication algorithms commonly used in MPI collective operations, but lift the requirement of the operations to be collective. Our model is based on single assignment variables and uses a data-flow like synchronization mechanism. Reading uninitialized variables results in the reading thread to be blocked until data are made available by another thread. That way synchronization is done implicitly when data are read. Explicit tiling is used to reduce synchronization overhead and to increase cache and network utilization. Broadcast, scatter and gather are modeled based on data distribution among the nodes, whereas reduction and scan follow a combining PRAM approach of having multiple threads write to the same memory location. We discuss the Gauß-Seidel stencil, bitonic sort, FFT and a manual scan implementation in our model. We implemented a proof-of-concept library showing the usability and scalability of the model. With this library the Gauß-Seidel stencil scaled well in initial experiments on an 8-node machine and we show that it is easy to keep two GPUs and multiple cores busy when computing a scan.</p></div>
+<h2>Keywords</h2><p class="kw"><span>programming model</span><span>PGAS</span><span>data flow</span><span>distributed memory</span><span>hybrid multicore</span><span>GPU</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jens Breitbart, "A dataflow-like programming model for future hybrid clusters," <i>International Journal of Networking and Computing</i>, vol. 3, no. 1, pp. 15–36, 2013. doi: 10.15803/ijnc.3.1_15</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n01p03,
+  author  = {Jens Breitbart},
+  title   = {A dataflow-like programming model for future hybrid clusters},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {1},
+  pages   = {15--36},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.1_15},
+  url     = {https://ijnc-journal.github.io/articles/v03n01p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

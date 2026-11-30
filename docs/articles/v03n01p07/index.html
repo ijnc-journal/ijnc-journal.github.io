@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Extended PRAM-NUMA Model of Computation for TCF Programming | IJNC</title>
+<meta name="description" content="The main problems with current multicore architectures are that they are difficult to program due to the asynchrony of the underlying model of computation and that the performance is weak with many parallel workloads due to architectural limitations. To address these problems we have introduced the ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n01p07/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An Extended PRAM-NUMA Model of Computation for TCF Programming">
+<meta name="citation_author" content="Martti Forsell">
+<meta name="citation_author_institution" content="VTT">
+<meta name="citation_author" content="Ville Leppänen">
+<meta name="citation_author_institution" content="University of Turku">
+<meta name="citation_publication_date" content="2013/01/21">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="98">
+<meta name="citation_lastpage" content="115">
+<meta name="citation_doi" content="10.15803/ijnc.3.1_98">
+<meta name="citation_keywords" content="Parallel computing; Models of computation; Programming model; PRAM; NUMA; Thick control flow">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n01p07/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n01p07.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An Extended PRAM-NUMA Model of Computation for TCF Programming">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n01p07/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no1/">Vol. 3, No. 1 (January 2013)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2012</p>
+<h1>An Extended PRAM-NUMA Model of Computation for TCF Programming</h1>
+<ul class="authors"><li><span class="name">Martti Forsell</span><span class="aff">VTT</span></li><li><span class="name">Ville Leppänen</span><span class="aff">University of Turku</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 1, pp. 98–115, January 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n01p07.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.1_98">DOI: 10.15803/ijnc.3.1_98</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The main problems with current multicore architectures are that they are difficult to program due to the asynchrony of the underlying model of computation and that the performance is weak with many parallel workloads due to architectural limitations. To address these problems we have introduced the Parallel Random Access Machine - Non Uniform Memory Access (PRAM-NUMA) model of computation that can be used to implement efficient shared memory computers for general purpose parallel applications with enough parallelism and yet support sequential and NUMA legacy code and avoid loss of performance in applications with low parallelism. While programming of computers making use of the PRAM-NUMA model is provably easy, there is still room for improvement since they make implementing time-shared multitasking expensive, sometimes replicate much of the execution unnecessarily, and force the programmer to use looping and conditional control primitives in the case the application parallelism does not match the hardware parallelism. Thick Control Flow (TCF) is a parallel programming model that does not provide a fixed number of threads like PRAM-NUMA but a number of control flows that have certain thickness that can vary according to needs of the application catching the best parts of the dynamicism and generality of the original unbounded PRAM model and simplicity of the Single Instruction Stream Multiple Data Streams (SIMD) model. In this paper we study the possibility to implement the TCF model on top of the PRAM-NUMA model and propose an extended PRAM-NUMA model that makes this straightforward. A number of variants of the extended model are identified and tied to existing execution models. Architectural implementation techniques and programming of the extended model and its variants are outlined and discussed with short examples.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Parallel computing</span><span>Models of computation</span><span>Programming model</span><span>PRAM</span><span>NUMA</span><span>Thick control flow</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Martti Forsell and Ville Leppänen, "An Extended PRAM-NUMA Model of Computation for TCF Programming," <i>International Journal of Networking and Computing</i>, vol. 3, no. 1, pp. 98–115, 2013. doi: 10.15803/ijnc.3.1_98</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n01p07,
+  author  = {Martti Forsell and Ville Leppänen},
+  title   = {An Extended PRAM-NUMA Model of Computation for TCF Programming},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {1},
+  pages   = {98--115},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.1_98},
+  url     = {https://ijnc-journal.github.io/articles/v03n01p07/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

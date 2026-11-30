@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic Access-Point Configuration Approach for Elastic Wireless Local-Area Network System and Its Implementation Using Raspberry Pi | IJNC</title>
+<meta name="description" content="Recently, Wireless Local Area Networks (WLANs) have increased popularity around the world, where users can easily access to the Internet through associations with access points (APs) using mobile devices like smart phones, tablets, and laptops. In a WLAN, it is common that the number of users is alw">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v08n02p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Dynamic Access-Point Configuration Approach for Elastic Wireless Local-Area Network System and Its Implementation Using Raspberry Pi">
+<meta name="citation_author" content="Md. Manowarul Islam">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Nobuo Funabiki">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Minoru Kuribayashi">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Sumon Kumar Debnath">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Kwenga Ismael Munene">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Kyaw Soe Lwin">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Rahardhita Widyatra Sudibyo">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Md. Selim Al Mamun">
+<meta name="citation_author_institution" content="Jatiya Kabi Kazi Nazrul Islam University">
+<meta name="citation_publication_date" content="2018/07/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="8">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="254">
+<meta name="citation_lastpage" content="281">
+<meta name="citation_doi" content="10.15803/ijnc.8.2_254">
+<meta name="citation_keywords" content="Elastic WLAN system; host join/leave; access point configuration; testbed; Raspberry Pi">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v08n02p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v08n02p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Dynamic Access-Point Configuration Approach for Elastic Wireless Local-Area Network System and Its Implementation Using Raspberry Pi">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v08n02p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol8/no2/">Vol. 8, No. 2 (July 2018)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fifth International Symposium on Computing and Networking</p>
+<h1>Dynamic Access-Point Configuration Approach for Elastic Wireless Local-Area Network System and Its Implementation Using Raspberry Pi</h1>
+<ul class="authors"><li><span class="name">Md. Manowarul Islam</span><span class="aff">Okayama University</span></li><li><span class="name">Nobuo Funabiki</span><span class="aff">Okayama University</span></li><li><span class="name">Minoru Kuribayashi</span><span class="aff">Okayama University</span></li><li><span class="name">Sumon Kumar Debnath</span><span class="aff">Okayama University</span></li><li><span class="name">Kwenga Ismael Munene</span><span class="aff">Okayama University</span></li><li><span class="name">Kyaw Soe Lwin</span><span class="aff">Okayama University</span></li><li><span class="name">Rahardhita Widyatra Sudibyo</span><span class="aff">Okayama University</span></li><li><span class="name">Md. Selim Al Mamun</span><span class="aff">Jatiya Kabi Kazi Nazrul Islam University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 8, No. 2, pp. 254–281, July 2018</p>
+<p class="actions"><a class="button" href="/pdf/v08n02p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.8.2_254">DOI: 10.15803/ijnc.8.2_254</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Recently, Wireless Local Area Networks (WLANs) have increased popularity around the world, where users can easily access to the Internet through associations with access points (APs) using mobile devices like smart phones, tablets, and laptops. In a WLAN, it is common that the number of users is always changing by time and users are not evenly distributed in the field. To optimize the number of active APs and the host associations in the network depending on traffic demands from users, previously, we proposed the AP configuration algorithm for the elastic WLAN system. Unfortunately, this algorithm can find the solution for the fixed user state in the network, although users often repeat joining and leaving the network. In this paper, we propose the extension of the AP configuration algorithm to deal with this dynamic nature. Here, as practical situations, this extension considers that at most one host may join or leave at the same time, and any communicating AP cannot be suspended and any communicating host cannot change its associated AP. Through numerical experiments using the WIMNET simulator in two network instances, the effectiveness of the proposal is demonstrated. Furthermore, it is implemented in the elastic WLAN system testbed using Raspberry Pi for the AP. The performance of this implementation is verified through experiments in four scenarios.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Elastic WLAN system</span><span>host join/leave</span><span>access point configuration</span><span>testbed</span><span>Raspberry Pi</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Md. Manowarul Islam, Nobuo Funabiki, Minoru Kuribayashi, Sumon Kumar Debnath, Kwenga Ismael Munene, Kyaw Soe Lwin, Rahardhita Widyatra Sudibyo and Md. Selim Al Mamun, "Dynamic Access-Point Configuration Approach for Elastic Wireless Local-Area Network System and Its Implementation Using Raspberry Pi," <i>International Journal of Networking and Computing</i>, vol. 8, no. 2, pp. 254–281, 2018. doi: 10.15803/ijnc.8.2_254</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v08n02p09,
+  author  = {Md. Manowarul Islam and Nobuo Funabiki and Minoru Kuribayashi and Sumon Kumar Debnath and Kwenga Ismael Munene and Kyaw Soe Lwin and Rahardhita Widyatra Sudibyo and Md. Selim Al Mamun},
+  title   = {Dynamic Access-Point Configuration Approach for Elastic Wireless Local-Area Network System and Its Implementation Using Raspberry Pi},
+  journal = {International Journal of Networking and Computing},
+  volume  = {8},
+  number  = {2},
+  pages   = {254--281},
+  year    = {2018},
+  doi     = {10.15803/ijnc.8.2_254},
+  url     = {https://ijnc-journal.github.io/articles/v08n02p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

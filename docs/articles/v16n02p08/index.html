@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research on Anomaly Detection Methods for HPC Systems | IJNC</title>
+<meta name="description" content="Detecting anomalies in high-performance computing (HPC) systems is essential to keeping them reliable. However, this task is difficult because modern systems are very complex and there is little labeled failure data. Because of this, we need unsupervised methods that can learn only from normal opera">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v16n02p08/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Research on Anomaly Detection Methods for HPC Systems">
+<meta name="citation_author" content="Seiya Yaguchi">
+<meta name="citation_author_institution" content="Tokyo Denki University">
+<meta name="citation_author" content="Ryusuke Egawa">
+<meta name="citation_author_institution" content="Tokyo Denki University">
+<meta name="citation_publication_date" content="2026/07/08">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="16">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="199">
+<meta name="citation_lastpage" content="223">
+<meta name="citation_doi" content="10.15803/ijnc.16.2_199">
+<meta name="citation_keywords" content="High-Performance Computing (HPC); Anomaly Detection; Unsupervised Learning; LSTM Autoencoder; Time-Series Analysis">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v16n02p08/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v16n02p08.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Research on Anomaly Detection Methods for HPC Systems">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v16n02p08/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol16/no2/">Vol. 16, No. 2 (July 2026)</a></p>
+<article class="article">
+<p class="section-label">Special issue on the Thirteenth International Symposium on Networking and Computing</p>
+<h1>Research on Anomaly Detection Methods for HPC Systems</h1>
+<ul class="authors"><li><span class="name">Seiya Yaguchi</span><span class="aff">Tokyo Denki University</span></li><li><span class="name">Ryusuke Egawa</span><span class="aff">Tokyo Denki University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 16, No. 2, pp. 199–223, July 2026</p>
+<p class="actions"><a class="button" href="/pdf/v16n02p08.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.16.2_199">DOI: 10.15803/ijnc.16.2_199</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Detecting anomalies in high-performance computing (HPC) systems is essential to keeping them reliable. However, this task is difficult because modern systems are very complex and there is little labeled failure data. Because of this, we need unsupervised methods that can learn only from normal operating data. Many existing methods mainly look at static system states. They often ignore the dynamic behaviors that show how faults start to develop. As a result, they may miss the first signs of problems and only detect failures after they have grown. This paper introduces a Difference Analysis (DA) method to solve this problem. This unsupervised method measures how reconstructed data from an LSTM-based autoencoder (RUAD) changes over time. Unlike methods that use only reconstruction error, DA directly models the instability of system behavior. We evaluated our method on monitoring data from the Marconi100 supercomputer. DA achieved an ROC AUC of 0.881, while the conventional reconstruction error method scored 0.770. These results show that studying dynamic state changes is a more effective way than relying only on static reconstruction error to improve the reliability of large-scale HPC systems. DA may also provide useful signals for anomaly anticipation, which we leave for future study.</p></div>
+<h2>Keywords</h2><p class="kw"><span>High-Performance Computing (HPC)</span><span>Anomaly Detection</span><span>Unsupervised Learning</span><span>LSTM Autoencoder</span><span>Time-Series Analysis</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Seiya Yaguchi and Ryusuke Egawa, "Research on Anomaly Detection Methods for HPC Systems," <i>International Journal of Networking and Computing</i>, vol. 16, no. 2, pp. 199–223, 2026. doi: 10.15803/ijnc.16.2_199</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v16n02p08,
+  author  = {Seiya Yaguchi and Ryusuke Egawa},
+  title   = {Research on Anomaly Detection Methods for HPC Systems},
+  journal = {International Journal of Networking and Computing},
+  volume  = {16},
+  number  = {2},
+  pages   = {199--223},
+  year    = {2026},
+  doi     = {10.15803/ijnc.16.2_199},
+  url     = {https://ijnc-journal.github.io/articles/v16n02p08/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

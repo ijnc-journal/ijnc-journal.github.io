@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Composing resilience techniques: ABFT, periodic and incremental checkpointing | IJNC</title>
+<meta name="description" content="Algorithm Based Fault Tolerant (ABFT) approaches promise unparalleled scalability and performance in failure-prone environments. Thanks to recent advances in the understanding of the involved mechanisms, a growing number of important algorithms (including all widely used factorizations) have been pr">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v05n01p02/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Composing resilience techniques: ABFT, periodic and incremental checkpointing">
+<meta name="citation_author" content="George Bosilca">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_author" content="Aurelien Bouteiller">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_author" content="Thomas Herault">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_author" content="Yves Robert">
+<meta name="citation_author_institution" content="University of Tennessee / Ecole Normale Supérieure de Lyon">
+<meta name="citation_author" content="Jack Dongarra">
+<meta name="citation_author_institution" content="University of Tennessee">
+<meta name="citation_publication_date" content="2015/01/09">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="5">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="2">
+<meta name="citation_lastpage" content="25">
+<meta name="citation_doi" content="10.15803/ijnc.5.1_2">
+<meta name="citation_keywords" content="fault-tolerance; resilience; high-performance computing; checkpoint; ABFT; model; performance evaluation">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v05n01p02/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v05n01p02.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Composing resilience techniques: ABFT, periodic and incremental checkpointing">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v05n01p02/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol5/no1/">Vol. 5, No. 1 (January 2015)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2014</p>
+<h1>Composing resilience techniques: ABFT, periodic and incremental checkpointing</h1>
+<ul class="authors"><li><span class="name">George Bosilca</span><span class="aff">University of Tennessee</span></li><li><span class="name">Aurelien Bouteiller</span><span class="aff">University of Tennessee</span></li><li><span class="name">Thomas Herault</span><span class="aff">University of Tennessee</span></li><li><span class="name">Yves Robert</span><span class="aff">University of Tennessee / Ecole Normale Supérieure de Lyon</span></li><li><span class="name">Jack Dongarra</span><span class="aff">University of Tennessee</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 5, No. 1, pp. 2–25, January 2015</p>
+<p class="actions"><a class="button" href="/pdf/v05n01p02.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.5.1_2">DOI: 10.15803/ijnc.5.1_2</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p> Algorithm Based Fault Tolerant (ABFT) approaches promise unparalleled scalability and performance in failure-prone environments. Thanks to recent advances in the understanding of the involved mechanisms, a growing number of important algorithms (including all widely used factorizations) have been proven ABFT-capable. In the context of larger applications, these algorithms provide a temporal section of the execution, where the data is protected by its own intrinsic properties, and can therefore be algorithmically recomputed without the need of checkpoints. However, while typical scientific applications spend a significant fraction of their execution time in library calls that can be ABFT-protected, they interleave sections that are difficult or even impossible to protect with ABFT. As a consequence, the only practical fault-tolerance approach for these applications is checkpoint/restart. In this paper we propose a model to investigate the efficiency of a composite protocol, that alternates between ABFT and checkpoint/restart for the effective protection of an iterative application composed of ABFT- aware and ABFT-unaware sections. We also consider an incremental checkpointing composite approach in which the algorithmic knowledge is leveraged by a novel optimal dynamic program- ming to compute checkpoint dates. We validate these models using a simulator. The model and simulator show that the composite approach drastically increases the performance delivered by an execution platform, especially at scale, by providing the means to increase the interval between checkpoints while simultaneously decreasing the volume of each checkpoint.  </p></div>
+<h2>Keywords</h2><p class="kw"><span>fault-tolerance</span><span>resilience</span><span>high-performance computing</span><span>checkpoint</span><span>ABFT</span><span>model</span><span>performance evaluation</span></p>
+<h2>How to Cite</h2>
+<p class="cite">George Bosilca, Aurelien Bouteiller, Thomas Herault, Yves Robert and Jack Dongarra, "Composing resilience techniques: ABFT, periodic and incremental checkpointing," <i>International Journal of Networking and Computing</i>, vol. 5, no. 1, pp. 2–25, 2015. doi: 10.15803/ijnc.5.1_2</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v05n01p02,
+  author  = {George Bosilca and Aurelien Bouteiller and Thomas Herault and Yves Robert and Jack Dongarra},
+  title   = {Composing resilience techniques: ABFT, periodic and incremental checkpointing},
+  journal = {International Journal of Networking and Computing},
+  volume  = {5},
+  number  = {1},
+  pages   = {2--25},
+  year    = {2015},
+  doi     = {10.15803/ijnc.5.1_2},
+  url     = {https://ijnc-journal.github.io/articles/v05n01p02/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

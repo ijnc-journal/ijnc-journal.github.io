@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Parallel FDFM Processor Core Approach for CRT-based RSA Decryption | IJNC</title>
+<meta name="description" content="One of the key points of success in high performance computation using an FPGA is the efficient usage of DSP slices and block RAMs in it. This paper presents a FDFM (Few DSP slices and Few block RAMs) processor core approach for implementing RSA encryption. In our approach, an efficient hardware alg">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v02n01p06/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="The Parallel FDFM Processor Core Approach for CRT-based RSA Decryption">
+<meta name="citation_author" content="Yasuaki Ito">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Koji Nakano">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Song Bo">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_publication_date" content="2012/01/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="2">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="79">
+<meta name="citation_lastpage" content="96">
+<meta name="citation_doi" content="10.15803/ijnc.2.1_79">
+<meta name="citation_keywords" content="RSA decryption; FPGA; Montgomery modular multiplication; Chinese Remainder Theorem; DSP slice">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v02n01p06/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v02n01p06.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="The Parallel FDFM Processor Core Approach for CRT-based RSA Decryption">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v02n01p06/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol2/no1/">Vol. 2, No. 1 (January 2012)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the 13th Workshop on Advances in Parallel and Distributed Computational Models</p>
+<h1>The Parallel FDFM Processor Core Approach for CRT-based RSA Decryption</h1>
+<ul class="authors"><li><span class="name">Yasuaki Ito</span><span class="aff">Hiroshima University</span></li><li><span class="name">Koji Nakano</span><span class="aff">Hiroshima University</span></li><li><span class="name">Song Bo</span><span class="aff">Hiroshima University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 2, No. 1, pp. 79–96, January 2012</p>
+<p class="actions"><a class="button" href="/pdf/v02n01p06.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.2.1_79">DOI: 10.15803/ijnc.2.1_79</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>One of the key points of success in high performance computation using an FPGA is the efficient usage of DSP slices and block RAMs in it. This paper presents a FDFM (Few DSP slices and Few block RAMs) processor core approach for implementing RSA encryption. In our approach, an efficient hardware algorithm for Chinese Remainder Theorem (CRT) based RSA decryption using Montgomery multiplication algorithm is implemented. Our hardware algorithm supporting up-to 2048-bit RSA decryption is designed to be implemented using one DSP slice, one block RAM and few logic blocks in the Xilinx Virtex-6 FPGA. The implementation results show that our RSA core for 1024-bit RSA decryption runs in 13.74ms. Quite surprisingly, the multiplier in the DSP slice used to compute Montgomery multiplication works in more than 95% clock cycles during the processing. Hence, our implementation is close to optimal in the sense that it has only less than 5% overhead in multiplication and no further improvement is possible as long as CRT-based Montgomery multiplication based algorithm is applied. We have also succeeded in implementing 320 RSA decryption cores in one Xilinx Virtex-6 FPGA XC6VLX240T-1 which work in parallel. The implemented parallel 320 RSA cores achieve 23.03 Mbits/s throughput for 1024-bit RSA decryption.</p></div>
+<h2>Keywords</h2><p class="kw"><span>RSA decryption</span><span>FPGA</span><span>Montgomery modular multiplication</span><span>Chinese Remainder Theorem</span><span>DSP slice</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yasuaki Ito, Koji Nakano and Song Bo, "The Parallel FDFM Processor Core Approach for CRT-based RSA Decryption," <i>International Journal of Networking and Computing</i>, vol. 2, no. 1, pp. 79–96, 2012. doi: 10.15803/ijnc.2.1_79</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v02n01p06,
+  author  = {Yasuaki Ito and Koji Nakano and Song Bo},
+  title   = {The Parallel FDFM Processor Core Approach for CRT-based RSA Decryption},
+  journal = {International Journal of Networking and Computing},
+  volume  = {2},
+  number  = {1},
+  pages   = {79--96},
+  year    = {2012},
+  doi     = {10.15803/ijnc.2.1_79},
+  url     = {https://ijnc-journal.github.io/articles/v02n01p06/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

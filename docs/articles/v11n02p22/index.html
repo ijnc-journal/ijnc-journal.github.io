@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning | IJNC</title>
+<meta name="description" content="In distributed deep neural network using remote GPU nodes, communication occurs iteratively between remote nodes for gradient aggregation. This communication latency limits the benefit of distributed training with faster GPUs. In this paper, we therefore propose to offload the gradient aggregation t">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p22/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning">
+<meta name="citation_author" content="Masaki Furukawa">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Tomoya Itsubo">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Hiroki Matsutani">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="516">
+<meta name="citation_lastpage" content="532">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_516">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p22/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p22.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p22/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning</h1>
+<ul class="authors"><li><span class="name">Masaki Furukawa</span><span class="aff">Keio University</span></li><li><span class="name">Tomoya Itsubo</span><span class="aff">Keio University</span></li><li><span class="name">Hiroki Matsutani</span><span class="aff">Keio University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 516–532, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p22.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_516">DOI: 10.15803/ijnc.11.2_516</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In distributed deep neural network using remote GPU nodes, communication occurs iteratively between remote nodes for gradient aggregation. This communication latency limits the benefit of distributed training with faster GPUs. In this paper, we therefore propose to offload the gradient aggregation to a DPDK (Data Plane Development Kit) based network switch between a host machine and remote GPUs. In this approach, the aggregation process is completed in the network using extra computation resources in the network switch and efficiently overlapped without increasing workload on remote nodes. The proposed DPDK-based switch supports reliable communication protocols for exchanging gradients data and can handle a part of MPI over TCP-based communication. We evaluate the proposed switch when GPUs and the host communicate with a standard IP communication over 40GbE, a PCI Express (PCIe) over 40Gbit Ethernet (40GbE) product and MPI communication over 10GbE, respectively. The evaluation results using a standard IP communication show that the aggregation is accelerated by 2.2-2.5x compared to the aggregation executed by a host machine. The results using the PCIe over 40GbE product show that the proposed switch outperforms the aggregation done by the host machine by 1.16x. The evaluations using MPI communication using Jetson Xaviers cluster show that the proposed switch provides up to 5.5-5.8x faster reduction operations than the conventional method.</p></div>
+
+<h2>How to Cite</h2>
+<p class="cite">Masaki Furukawa, Tomoya Itsubo and Hiroki Matsutani, "An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 516–532, 2021. doi: 10.15803/ijnc.11.2_516</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p22,
+  author  = {Masaki Furukawa and Tomoya Itsubo and Hiroki Matsutani},
+  title   = {An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {516--532},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_516},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p22/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

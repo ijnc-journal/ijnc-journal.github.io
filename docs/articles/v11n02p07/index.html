@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExtraFerns: Fully Parallel Ensemble Learning Technique with Random Projection and Non-Greedy yet Minimal Memory Access Training | IJNC</title>
+<meta name="description" content="Training machine learning models on edge devices is always a conflict with power consumption and computing cost. This paper introduces a hardware-oriented training method called ExtraFerns for a unique subset of decision tree ensembles, which significantly decreases memory access and optimizes each ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p07/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="ExtraFerns: Fully Parallel Ensemble Learning Technique with Random Projection and Non-Greedy yet Minimal Memory Access Training">
+<meta name="citation_author" content="Shungo Kumazawa">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Kazushi Kawamura">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Thiem Van Chu">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Masato Motomura">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Jaehoon Yu">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="215">
+<meta name="citation_lastpage" content="230">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_215">
+<meta name="citation_keywords" content="ensemble learning; fern ensemble; decision tree ensemble; non-greedy optimization; parallel optimization; random projection">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p07/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p07.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="ExtraFerns: Fully Parallel Ensemble Learning Technique with Random Projection and Non-Greedy yet Minimal Memory Access Training">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p07/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>ExtraFerns: Fully Parallel Ensemble Learning Technique with Random Projection and Non-Greedy yet Minimal Memory Access Training</h1>
+<ul class="authors"><li><span class="name">Shungo Kumazawa</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Kazushi Kawamura</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Thiem Van Chu</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Masato Motomura</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Jaehoon Yu</span><span class="aff">Tokyo Institute of Technology</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 215–230, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p07.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_215">DOI: 10.15803/ijnc.11.2_215</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Training machine learning models on edge devices is always a conflict with power consumption and computing cost. This paper introduces a hardware-oriented training method called ExtraFerns for a unique subset of decision tree ensembles, which significantly decreases memory access and optimizes each tree in parallel. ExtraFerns benefits from the advantages of both extraTrees and randomFerns. As extraTrees does, it generates nodes by randomly selecting attributes and generating thresholds. Then, as randomFerns does, it builds ferns, which are decision trees that share identical nodes at each depth. In contrast to other ensemble methods using greedy optimization, ExtraFerns attempts global optimization of each fern. Experimental results show that ExtraFerns requires only 4.3% and 4.1% memory access for training models with 3.0% and 1.2% accuracy drops compared with randomForest and extraTrees, respectively. This paper also proposes applying lightweight random projection to ExtraFerns as a preprocessing step, which achieved a further accuracy improvement of up to 2.0% for image datasets.</p></div>
+<h2>Keywords</h2><p class="kw"><span>ensemble learning</span><span>fern ensemble</span><span>decision tree ensemble</span><span>non-greedy optimization</span><span>parallel optimization</span><span>random projection</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Shungo Kumazawa, Kazushi Kawamura, Thiem Van Chu, Masato Motomura and Jaehoon Yu, "ExtraFerns: Fully Parallel Ensemble Learning Technique with Random Projection and Non-Greedy yet Minimal Memory Access Training," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 215–230, 2021. doi: 10.15803/ijnc.11.2_215</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p07,
+  author  = {Shungo Kumazawa and Kazushi Kawamura and Thiem Van Chu and Masato Motomura and Jaehoon Yu},
+  title   = {ExtraFerns: Fully Parallel Ensemble Learning Technique with Random Projection and Non-Greedy yet Minimal Memory Access Training},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {215--230},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_215},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p07/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

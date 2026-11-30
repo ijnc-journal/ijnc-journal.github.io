@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neural Architecture Search based on Genetic Algorithm and Deployed in a Bare-Metal Kubernetes Cluster | IJNC</title>
+<meta name="description" content="The interest in Deep Neural Networks has dramatically increased, especially e. g. in Computer Vision or Neural Language Processing tasks. Due to the heavy influence of the Neural Networks architecture on its predictive accuracy, Neural Architecture Search has gained much attention in recent years. N">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n01p08/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Neural Architecture Search based on Genetic Algorithm and Deployed in a Bare-Metal Kubernetes Cluster">
+<meta name="citation_author" content="Andreas Klos">
+<meta name="citation_author_institution" content="FernUniversität in Hagen">
+<meta name="citation_author" content="Marius Rosenbaum">
+<meta name="citation_author_institution" content="FernUniversität in Hagen">
+<meta name="citation_author" content="Wolfram Schiffmann">
+<meta name="citation_author_institution" content="FernUniversität in Hagen">
+<meta name="citation_publication_date" content="2022/01/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="164">
+<meta name="citation_lastpage" content="187">
+<meta name="citation_doi" content="10.15803/ijnc.12.1_164">
+<meta name="citation_keywords" content="neural architecture search; genetic algorithm; island model; kubernetes; microservices; high availability">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n01p08/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n01p08.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Neural Architecture Search based on Genetic Algorithm and Deployed in a Bare-Metal Kubernetes Cluster">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n01p08/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no1/">Vol. 12, No. 1 (January 2022)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2021</p>
+<h1>Neural Architecture Search based on Genetic Algorithm and Deployed in a Bare-Metal Kubernetes Cluster</h1>
+<ul class="authors"><li><span class="name">Andreas Klos</span><span class="aff">FernUniversität in Hagen</span></li><li><span class="name">Marius Rosenbaum</span><span class="aff">FernUniversität in Hagen</span></li><li><span class="name">Wolfram Schiffmann</span><span class="aff">FernUniversität in Hagen</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 1, pp. 164–187, January 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n01p08.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.1_164">DOI: 10.15803/ijnc.12.1_164</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The interest in Deep Neural Networks has dramatically increased, especially e. g. in Computer Vision or Neural Language Processing tasks. Due to the heavy influence of the Neural Networks architecture on its predictive accuracy, Neural Architecture Search has gained much attention in recent years. Neural Architecture Search typically comes along with a high computational demand and thus, requires scalability as well as high availability to ensure no data loss or waste of computational power. Hence, we developed a scalable and highly available multi-objective Neural Architecture Search and adopted it to the modern thinking of developing applications by subdividing an already existing, monolithic approach – based on a Genetic Algorithm – into microservices. Moreover, we adjusted the initial population creation by mutating each individual 1,000 times, extended the approach by inception layers, implemented it as island model and achieved on MNIST, Fashion-MNIST and CIFAR-10 dataset 99.75%, 94.35% and 89.90% test accuracy, respectively. Furthermore, we analyzed nine different configurations of the Genetic Algorithm – with only one subpopulation – to identify well performing settings. Besides, our model is strongly focused on high availability empowered by the deployment in our bare-metal Kubernetes cluster. Our results show that the introduced Neural Architecture Search can easily handle and recover – without the necessity of human interaction – from the exceptional loss of Kubernetes pods within seconds and no loss of results or the algorithms state.</p></div>
+<h2>Keywords</h2><p class="kw"><span>neural architecture search</span><span>genetic algorithm</span><span>island model</span><span>kubernetes</span><span>microservices</span><span>high availability</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Andreas Klos, Marius Rosenbaum and Wolfram Schiffmann, "Neural Architecture Search based on Genetic Algorithm and Deployed in a Bare-Metal Kubernetes Cluster," <i>International Journal of Networking and Computing</i>, vol. 12, no. 1, pp. 164–187, 2022. doi: 10.15803/ijnc.12.1_164</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n01p08,
+  author  = {Andreas Klos and Marius Rosenbaum and Wolfram Schiffmann},
+  title   = {Neural Architecture Search based on Genetic Algorithm and Deployed in a Bare-Metal Kubernetes Cluster},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {1},
+  pages   = {164--187},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.1_164},
+  url     = {https://ijnc-journal.github.io/articles/v12n01p08/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

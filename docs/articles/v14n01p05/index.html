@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLMD: Making Lock Manager Predictable and Concurrent for Deterministic Concurrency Control | IJNC</title>
+<meta name="description" content="Transaction processing is common in our daily lives, and various protocols have been studied to manage concurrency control. One such protocol is the deterministic concurrency control protocol, which is highly efficient in handling workloads with high contention because of its deterministic transacti">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v14n01p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="CLMD: Making Lock Manager Predictable and Concurrent for Deterministic Concurrency Control">
+<meta name="citation_author" content="Masaru Uchida">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Hideyuki Kawashima">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_publication_date" content="2024/01/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="14">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="81">
+<meta name="citation_lastpage" content="92">
+<meta name="citation_doi" content="10.15803/ijnc.14.1_81">
+<meta name="citation_keywords" content="Transaction; Concurrency Control; Determinism">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v14n01p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v14n01p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="CLMD: Making Lock Manager Predictable and Concurrent for Deterministic Concurrency Control">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v14n01p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol14/no1/">Vol. 14, No. 1 (January 2024)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2023</p>
+<h1>CLMD: Making Lock Manager Predictable and Concurrent for Deterministic Concurrency Control</h1>
+<ul class="authors"><li><span class="name">Masaru Uchida</span><span class="aff">Keio University</span></li><li><span class="name">Hideyuki Kawashima</span><span class="aff">Keio University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 14, No. 1, pp. 81–92, January 2024</p>
+<p class="actions"><a class="button" href="/pdf/v14n01p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.14.1_81">DOI: 10.15803/ijnc.14.1_81</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Transaction processing is common in our daily lives, and various protocols have been studied to manage concurrency control. One such protocol is the deterministic concurrency control protocol, which is highly efficient in handling workloads with high contention because of its deterministic transaction scheduling nature. This paper introduces a new lock manager, the concurrent lock manager for determinism or CLMD. CLMD allows non-conflicting transactions to be executed concurrently on deterministic concurrency control protocols. The concept is to check for conflicts between the current and all future transactions while the conventional scheme checks only the current and the following ones. The CLMD eliminates the bottleneck present in the conventional locking scheme used in the original Calvin paper. We evaluated CLMD with Calvin in experiments. The results showed that the proposed method outperformed SS2PL under high-contention workloads and performed better than Calvin under low and high-contention workloads. The maximum performance improvement observed was approximately 44.4 times using 64 logical cores.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Transaction</span><span>Concurrency Control</span><span>Determinism</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Masaru Uchida and Hideyuki Kawashima, "CLMD: Making Lock Manager Predictable and Concurrent for Deterministic Concurrency Control," <i>International Journal of Networking and Computing</i>, vol. 14, no. 1, pp. 81–92, 2024. doi: 10.15803/ijnc.14.1_81</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v14n01p05,
+  author  = {Masaru Uchida and Hideyuki Kawashima},
+  title   = {CLMD: Making Lock Manager Predictable and Concurrent for Deterministic Concurrency Control},
+  journal = {International Journal of Networking and Computing},
+  volume  = {14},
+  number  = {1},
+  pages   = {81--92},
+  year    = {2024},
+  doi     = {10.15803/ijnc.14.1_81},
+  url     = {https://ijnc-journal.github.io/articles/v14n01p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

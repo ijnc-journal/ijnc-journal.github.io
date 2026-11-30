@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Implementation of ECC with Twisted Montgomery Curve over 32nd Degree Tower Field on Arduino Uno | IJNC</title>
+<meta name="description" content="The security of Internet of Things (IoT) devices is one of the most important problems to be addressed by the cryptographers and security engineers. The processing ability of IoT devices is limited, therefore light-weight and secure cryptographic tools are necessary for security of them. This paper ">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v08n02p13/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An Implementation of ECC with Twisted Montgomery Curve over 32nd Degree Tower Field on Arduino Uno">
+<meta name="citation_author" content="Yuta Hashimoto">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Md. Al-Amin Khandaker">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Yuta Kodera">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Taehwan Park">
+<meta name="citation_author_institution" content="Pusan National University">
+<meta name="citation_author" content="Takuya Kusaka">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_author" content="Howon Kim">
+<meta name="citation_author_institution" content="Pusan National University">
+<meta name="citation_author" content="Yasuyuki Nogami">
+<meta name="citation_author_institution" content="Okayama University">
+<meta name="citation_publication_date" content="2018/07/05">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="8">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="341">
+<meta name="citation_lastpage" content="350">
+<meta name="citation_doi" content="10.15803/ijnc.8.2_341">
+<meta name="citation_keywords" content="ECC; Twisted Montgomery Curve; Montgomery ladder; Tower of fields; IoT security; Microcontroller">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v08n02p13/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v08n02p13.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An Implementation of ECC with Twisted Montgomery Curve over 32nd Degree Tower Field on Arduino Uno">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v08n02p13/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol8/no2/">Vol. 8, No. 2 (July 2018)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fifth International Symposium on Computing and Networking</p>
+<h1>An Implementation of ECC with Twisted Montgomery Curve over 32nd Degree Tower Field on Arduino Uno</h1>
+<ul class="authors"><li><span class="name">Yuta Hashimoto</span><span class="aff">Okayama University</span></li><li><span class="name">Md. Al-Amin Khandaker</span><span class="aff">Okayama University</span></li><li><span class="name">Yuta Kodera</span><span class="aff">Okayama University</span></li><li><span class="name">Taehwan Park</span><span class="aff">Pusan National University</span></li><li><span class="name">Takuya Kusaka</span><span class="aff">Okayama University</span></li><li><span class="name">Howon Kim</span><span class="aff">Pusan National University</span></li><li><span class="name">Yasuyuki Nogami</span><span class="aff">Okayama University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 8, No. 2, pp. 341–350, July 2018</p>
+<p class="actions"><a class="button" href="/pdf/v08n02p13.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.8.2_341">DOI: 10.15803/ijnc.8.2_341</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The security of Internet of Things (IoT) devices is one of the most important problems to be addressed by the cryptographers and security engineers. The processing ability of IoT devices is limited, therefore light-weight and secure cryptographic tools are necessary for security of them. This paper shows the implementation of 256-bit Elliptic Curve Cryptography (ECC) on an 8-bit microcontroller. The proposed implementation applies towering technique for extension field of degree 32 with a certain 8-bit prime characteristic instead of the 256-bit prime characteristic. It enables to execute 256-bit ECC operations without complicated multiple-precision arithmetic on small computers like 8-bit microcontrollers. This approach efficiently realizes the scalability of the ECC encryption strength. In addition, the authors use a twisted Montgomery curve with a Montgomery ladder technique which enables fast calculations without inversions referring to Curve25519. It is considered resistant to the Side Channel Attack (SCA) since it applies the Montgomery ladder technique for scalar multiplication (SCM). This ECC implementation on Arduino UNO, an 8-bit microcontroller board, can be utilized for a key agreement protocol among IoT devices.</p></div>
+<h2>Keywords</h2><p class="kw"><span>ECC</span><span>Twisted Montgomery Curve</span><span>Montgomery ladder</span><span>Tower of fields</span><span>IoT security</span><span>Microcontroller</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yuta Hashimoto, Md. Al-Amin Khandaker, Yuta Kodera, Taehwan Park, Takuya Kusaka, Howon Kim and Yasuyuki Nogami, "An Implementation of ECC with Twisted Montgomery Curve over 32nd Degree Tower Field on Arduino Uno," <i>International Journal of Networking and Computing</i>, vol. 8, no. 2, pp. 341–350, 2018. doi: 10.15803/ijnc.8.2_341</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v08n02p13,
+  author  = {Yuta Hashimoto and Md. Al-Amin Khandaker and Yuta Kodera and Taehwan Park and Takuya Kusaka and Howon Kim and Yasuyuki Nogami},
+  title   = {An Implementation of ECC with Twisted Montgomery Curve over 32nd Degree Tower Field on Arduino Uno},
+  journal = {International Journal of Networking and Computing},
+  volume  = {8},
+  number  = {2},
+  pages   = {341--350},
+  year    = {2018},
+  doi     = {10.15803/ijnc.8.2_341},
+  url     = {https://ijnc-journal.github.io/articles/v08n02p13/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

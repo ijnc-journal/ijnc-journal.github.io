@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unified Performance Profiling of an Entire Virtualized Environment | IJNC</title>
+<meta name="description" content="Performance analysis and troubleshooting of cloud applications are challenging. In particular, identifying the root causes of performance problems is quite difficult. This is because profiling tools based on processor performance counters do not yet work well for an entire virtualized environment, w">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v06n01p08/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Unified Performance Profiling of an Entire Virtualized Environment">
+<meta name="citation_author" content="Masao Yamamoto">
+<meta name="citation_author_institution" content="Fujitsu Laboratories Ltd.">
+<meta name="citation_author" content="Miyuki Ono">
+<meta name="citation_author_institution" content="Fujitsu Laboratories Ltd.">
+<meta name="citation_author" content="Kohta Nakashima">
+<meta name="citation_author_institution" content="Fujitsu Laboratories Ltd.">
+<meta name="citation_author" content="Akira Hirai">
+<meta name="citation_author_institution" content="Fujitsu Laboratories Ltd.">
+<meta name="citation_publication_date" content="2016/01/12">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="6">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="124">
+<meta name="citation_lastpage" content="147">
+<meta name="citation_doi" content="10.15803/ijnc.6.1_124">
+<meta name="citation_keywords" content="Performance; Profiling; Measurement; Analysis; Virtual machine; Cloud computing">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v06n01p08/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v06n01p08.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Unified Performance Profiling of an Entire Virtualized Environment">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v06n01p08/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol6/no1/">Vol. 6, No. 1 (January 2016)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>Unified Performance Profiling of an Entire Virtualized Environment</h1>
+<ul class="authors"><li><span class="name">Masao Yamamoto</span><span class="aff">Fujitsu Laboratories Ltd.</span></li><li><span class="name">Miyuki Ono</span><span class="aff">Fujitsu Laboratories Ltd.</span></li><li><span class="name">Kohta Nakashima</span><span class="aff">Fujitsu Laboratories Ltd.</span></li><li><span class="name">Akira Hirai</span><span class="aff">Fujitsu Laboratories Ltd.</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 6, No. 1, pp. 124–147, January 2016</p>
+<p class="actions"><a class="button" href="/pdf/v06n01p08.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.6.1_124">DOI: 10.15803/ijnc.6.1_124</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p> Performance analysis and troubleshooting of cloud applications are challenging. In particular, identifying the root causes of performance problems is quite difficult. This is because profiling tools based on processor performance counters do not yet work well for an entire virtualized environment, which is the underlying infrastructure in cloud computing. In this work, we explore an approach for unified performance profiling of an entire virtualized environment by sampling only at the virtual machine monitor (VMM) level and applying common-time-based analysis across the entire virtualized environment from a VMM to all guests on a host machine. Our approach involves three parts, each with novel techniques: centralized data sampling at the VMM-level, generation of symbol maps for programs running in both guests and a VMM, and unified analysis of the entire virtualized environment with common time by the host-time-axis. We also describe the design of unified profiling for an entire virtual machine (VM) environment, and we actually implement a unified VM profiler based on hardware performance counters. Finally, our results demonstrate accurate profiling. In addition, we achieved a lower overhead than in a previous study as a result of having no additional context switches by the virtual interrupt injections into the guests during measurement.  </p></div>
+<h2>Keywords</h2><p class="kw"><span>Performance</span><span>Profiling</span><span>Measurement</span><span>Analysis</span><span>Virtual machine</span><span>Cloud computing</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Masao Yamamoto, Miyuki Ono, Kohta Nakashima and Akira Hirai, "Unified Performance Profiling of an Entire Virtualized Environment," <i>International Journal of Networking and Computing</i>, vol. 6, no. 1, pp. 124–147, 2016. doi: 10.15803/ijnc.6.1_124</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v06n01p08,
+  author  = {Masao Yamamoto and Miyuki Ono and Kohta Nakashima and Akira Hirai},
+  title   = {Unified Performance Profiling of an Entire Virtualized Environment},
+  journal = {International Journal of Networking and Computing},
+  volume  = {6},
+  number  = {1},
+  pages   = {124--147},
+  year    = {2016},
+  doi     = {10.15803/ijnc.6.1_124},
+  url     = {https://ijnc-journal.github.io/articles/v06n01p08/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimal Periods for Probing Convergence of Infinite-stage Dynamic Programmings on GPUs | IJNC</title>
+<meta name="description" content="In this paper, we propose a basic technique to minimize the computational time in executing the infinite-stage dynamic programming (DP) on a GPU. The infinite-stage DP involves computations to probe whether a value function gets sufficiently close to the optimal one. Such computations for probing co">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v04n02p10/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Optimal Periods for Probing Convergence of Infinite-stage Dynamic Programmings on GPUs">
+<meta name="citation_author" content="Tsutomu Inamoto">
+<meta name="citation_author_institution" content="Ehime University">
+<meta name="citation_author" content="Yoshinobu Higami">
+<meta name="citation_author_institution" content="Ehime University">
+<meta name="citation_author" content="Shin-ya Kobayashi">
+<meta name="citation_author_institution" content="Ehime University">
+<meta name="citation_publication_date" content="2014/07/10">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="4">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="321">
+<meta name="citation_lastpage" content="335">
+<meta name="citation_doi" content="10.15803/ijnc.4.2_321">
+<meta name="citation_keywords" content="dynamic programming; value iteration; GPU">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v04n02p10/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v04n02p10.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Optimal Periods for Probing Convergence of Infinite-stage Dynamic Programmings on GPUs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v04n02p10/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol4/no2/">Vol. 4, No. 2 (July 2014)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the First International Symposium on Computing and Networking</p>
+<h1>Optimal Periods for Probing Convergence of Infinite-stage Dynamic Programmings on GPUs</h1>
+<ul class="authors"><li><span class="name">Tsutomu Inamoto</span><span class="aff">Ehime University</span></li><li><span class="name">Yoshinobu Higami</span><span class="aff">Ehime University</span></li><li><span class="name">Shin-ya Kobayashi</span><span class="aff">Ehime University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 4, No. 2, pp. 321–335, July 2014</p>
+<p class="actions"><a class="button" href="/pdf/v04n02p10.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.4.2_321">DOI: 10.15803/ijnc.4.2_321</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In this paper, we propose a basic technique to minimize the computational time in executing the infinite-stage dynamic programming (DP) on a GPU. The infinite-stage DP involves computations to probe whether a value function gets sufficiently close to the optimal one. Such computations for probing convergence become obvious when an infinite-stage DP is executed on a GPU, since those computations are not necessary for finite-stage DPs, and hide behind loops for updating state values when a DP is executed on a CPU. The heart of the proposed technique is to suppress those computations for probing by thinning out them. By the proposed technique, differences between state values before and after being updated are periodically transferred to the main memory, then are checked to probe convergence. This intermittent probing makes contrast to ordinary methods in which computations for probing are processed every time. The technique also proposes a formulation to determine optimal periods for probing based on simple statistics given by preliminary experiments. The effectiveness of the proposed technique is examined on two problems; the one is a kind of the animat problem in which an agent moves around in a maze to collect foods, and the other is the mountain-car problem in which a pow- erless car on a slope struggles to pass over a higher peak. Computational results display that a method with the proposed technique decreases computational times for both problems compared to methods in which computations for probing convergence are processed every time, and the degree of decreasing seems remarkable when the state space is larger.</p></div>
+<h2>Keywords</h2><p class="kw"><span>dynamic programming</span><span>value iteration</span><span>GPU</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Tsutomu Inamoto, Yoshinobu Higami and Shin-ya Kobayashi, "Optimal Periods for Probing Convergence of Infinite-stage Dynamic Programmings on GPUs," <i>International Journal of Networking and Computing</i>, vol. 4, no. 2, pp. 321–335, 2014. doi: 10.15803/ijnc.4.2_321</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v04n02p10,
+  author  = {Tsutomu Inamoto and Yoshinobu Higami and Shin-ya Kobayashi},
+  title   = {Optimal Periods for Probing Convergence of Infinite-stage Dynamic Programmings on GPUs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {4},
+  number  = {2},
+  pages   = {321--335},
+  year    = {2014},
+  doi     = {10.15803/ijnc.4.2_321},
+  url     = {https://ijnc-journal.github.io/articles/v04n02p10/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

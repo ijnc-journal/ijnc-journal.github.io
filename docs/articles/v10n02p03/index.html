@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Hardware-efficient Weight Sampling Circuit for Bayesian Neural Networks | IJNC</title>
+<meta name="description" content="The main problems of deep learning are requiring a large amount of data for learning, and prediction with excessive confidence. A Bayesian neural network (BNN), in which a Bayesian approach is incorporated into a neural network (NN), has drawn attention as a method for solving these problems. In a B">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v10n02p03/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A Hardware-efficient Weight Sampling Circuit for Bayesian Neural Networks">
+<meta name="citation_author" content="Yuki Hirayama">
+<meta name="citation_author_institution" content="Hokkaido University">
+<meta name="citation_author" content="Tetsuya Asai">
+<meta name="citation_author_institution" content="Hokkaido University">
+<meta name="citation_author" content="Masato Motomura">
+<meta name="citation_author_institution" content="Tokyo Institute of Technology">
+<meta name="citation_author" content="Shinya Takamaeda">
+<meta name="citation_author_institution" content="The University of Tokyo">
+<meta name="citation_publication_date" content="2020/07/13">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="10">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="84">
+<meta name="citation_lastpage" content="93">
+<meta name="citation_doi" content="10.15803/ijnc.10.2_84">
+<meta name="citation_keywords" content="Bayesian Neural Network; Lookup Table; Inversion Transform Sampling">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v10n02p03/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v10n02p03.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A Hardware-efficient Weight Sampling Circuit for Bayesian Neural Networks">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v10n02p03/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol10/no2/">Vol. 10, No. 2 (July 2020)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Seventh International Symposium on Computing and Networking</p>
+<h1>A Hardware-efficient Weight Sampling Circuit for Bayesian Neural Networks</h1>
+<ul class="authors"><li><span class="name">Yuki Hirayama</span><span class="aff">Hokkaido University</span></li><li><span class="name">Tetsuya Asai</span><span class="aff">Hokkaido University</span></li><li><span class="name">Masato Motomura</span><span class="aff">Tokyo Institute of Technology</span></li><li><span class="name">Shinya Takamaeda</span><span class="aff">The University of Tokyo</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 10, No. 2, pp. 84–93, July 2020</p>
+<p class="actions"><a class="button" href="/pdf/v10n02p03.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.10.2_84">DOI: 10.15803/ijnc.10.2_84</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The main problems of deep learning are requiring a large amount of data for learning, and prediction with excessive confidence. A Bayesian neural network (BNN), in which a Bayesian approach is incorporated into a neural network (NN), has drawn attention as a method for solving these problems. In a BNN, the probability distribution is assumed for the weight, in contrast to a conventional NN, in which the weight is point estimated. This makes it possible to obtain the prediction as a distribution and to evaluate how uncertain the prediction is. However, a BNN has more computational complexity and a greater number of parameters than an NN. To obtain an inference result as a distribution, a BNN uses weight sampling to generate the respective weight values, and thus, a BNN accelerator requires weight sampling hardware based on a random number generator in addition to the standard components of a deep learning neural network accelerator. Therefore, the throughput of weight sampling must be sufficiently high at a low hardware resource cost. We propose a resource-efficient weight sampling method using inversion transform sampling and a lookup-table (LUT)-based function approximation for hardware implementation of a BNN. Inversion transform sampling simplifies the mechanism of generating a Gaussian random number from a uniform random number provided by a common random number generator, such as a linear feedback shift register. Employing an LUT-based low-bit precision function approximation enables inversion transform sampling to be implemented at a low hardware cost. The evaluation results indicate that this approach effectively reduces the occupied hardware resources while maintaining accuracy and prediction variance equivalent to that with a non-approximated sampling method.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Bayesian Neural Network</span><span>Lookup Table</span><span>Inversion Transform Sampling</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yuki Hirayama, Tetsuya Asai, Masato Motomura and Shinya Takamaeda, "A Hardware-efficient Weight Sampling Circuit for Bayesian Neural Networks," <i>International Journal of Networking and Computing</i>, vol. 10, no. 2, pp. 84–93, 2020. doi: 10.15803/ijnc.10.2_84</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v10n02p03,
+  author  = {Yuki Hirayama and Tetsuya Asai and Masato Motomura and Shinya Takamaeda},
+  title   = {A Hardware-efficient Weight Sampling Circuit for Bayesian Neural Networks},
+  journal = {International Journal of Networking and Computing},
+  volume  = {10},
+  number  = {2},
+  pages   = {84--93},
+  year    = {2020},
+  doi     = {10.15803/ijnc.10.2_84},
+  url     = {https://ijnc-journal.github.io/articles/v10n02p03/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

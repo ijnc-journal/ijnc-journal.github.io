@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient Multicore Algorithms For Identifying Biconnected Components | IJNC</title>
+<meta name="description" content="In this paper we design and implement an algorithm for finding the biconnected components of a given graph. Our algorithm is based on experimental evidence that finding the bridges of a graph is usually easier and faster in the parallel setting. We use this property to first decompose the graph into">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v06n01p06/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Efficient Multicore Algorithms For Identifying Biconnected Components">
+<meta name="citation_author" content="Meher Chaitanya">
+<meta name="citation_author_institution" content="International Institute of Information Technology Hyderabad">
+<meta name="citation_author" content="Kishore Kothapalli">
+<meta name="citation_author_institution" content="International Institute of Information Technology Hyderabad">
+<meta name="citation_publication_date" content="2016/01/12">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="6">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="87">
+<meta name="citation_lastpage" content="106">
+<meta name="citation_doi" content="10.15803/ijnc.6.1_87">
+<meta name="citation_keywords" content="Biconnected components; Least common ancestor; 2-edge connected components; Articulation points">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v06n01p06/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v06n01p06.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Efficient Multicore Algorithms For Identifying Biconnected Components">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v06n01p06/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol6/no1/">Vol. 6, No. 1 (January 2016)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2015</p>
+<h1>Efficient Multicore Algorithms For Identifying Biconnected Components</h1>
+<ul class="authors"><li><span class="name">Meher Chaitanya</span><span class="aff">International Institute of Information Technology Hyderabad</span></li><li><span class="name">Kishore Kothapalli</span><span class="aff">International Institute of Information Technology Hyderabad</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 6, No. 1, pp. 87–106, January 2016</p>
+<p class="actions"><a class="button" href="/pdf/v06n01p06.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.6.1_87">DOI: 10.15803/ijnc.6.1_87</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p> In this paper we design and implement an algorithm for finding the biconnected components of a given graph. Our algorithm is based on experimental evidence that finding the bridges of a graph is usually easier and faster in the parallel setting. We use this property to first decompose the graph into independent and maximal 2-edge-connected subgraphs. To identify the articulation points in these 2-edge connected subgraphs, we again convert this into a problem of finding the bridges on an auxiliary graph. </p><p> It is interesting to note that during the conversion process, the size of the graph may increase. However, we show that this small increase in size and the run time is offset by the consideration that finding bridges is easier in a parallel setting. We implement our algorithm on an Intel i7 980X CPU running 12 threads. We show that our algorithm is on average 2.45x faster than the best known current algorithms implemented on the same platform. Finally, we extend our approach to dense graphs by applying the sparsification technique suggested by Cong and Bader in [7].  </p></div>
+<h2>Keywords</h2><p class="kw"><span>Biconnected components</span><span>Least common ancestor</span><span>2-edge connected components</span><span>Articulation points</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Meher Chaitanya and Kishore Kothapalli, "Efficient Multicore Algorithms For Identifying Biconnected Components," <i>International Journal of Networking and Computing</i>, vol. 6, no. 1, pp. 87–106, 2016. doi: 10.15803/ijnc.6.1_87</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v06n01p06,
+  author  = {Meher Chaitanya and Kishore Kothapalli},
+  title   = {Efficient Multicore Algorithms For Identifying Biconnected Components},
+  journal = {International Journal of Networking and Computing},
+  volume  = {6},
+  number  = {1},
+  pages   = {87--106},
+  year    = {2016},
+  doi     = {10.15803/ijnc.6.1_87},
+  url     = {https://ijnc-journal.github.io/articles/v06n01p06/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

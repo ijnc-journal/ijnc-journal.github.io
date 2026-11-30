@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Java Task Pool Framework providing Fault-Tolerant Global Load Balancing | IJNC</title>
+<meta name="description" content="Fault tolerance is gaining importance in parallel computing, especially on large clusters. Traditional approaches handle the issue on system-level. Application-level approaches are becoming increasingly popular, since they may be more efficient. This paper presents a fault-tolerant work stealing tec">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v08n01p02/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A Java Task Pool Framework providing Fault-Tolerant Global Load Balancing">
+<meta name="citation_author" content="Jonas Posner">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_author" content="Claudia Fohry">
+<meta name="citation_author_institution" content="University of Kassel">
+<meta name="citation_publication_date" content="2018/01/12">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="8">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="2">
+<meta name="citation_lastpage" content="31">
+<meta name="citation_doi" content="10.15803/ijnc.8.1_2">
+<meta name="citation_keywords" content="fault tolerance; resiliency; load balancing; task pool; Java; APGAS; Hazelcast">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v08n01p02/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v08n01p02.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A Java Task Pool Framework providing Fault-Tolerant Global Load Balancing">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v08n01p02/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol8/no1/">Vol. 8, No. 1 (January 2018)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Workshop on Advances in Parallel and Distributed Computational Models 2017</p>
+<h1>A Java Task Pool Framework providing Fault-Tolerant Global Load Balancing</h1>
+<ul class="authors"><li><span class="name">Jonas Posner</span><span class="aff">University of Kassel</span></li><li><span class="name">Claudia Fohry</span><span class="aff">University of Kassel</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 8, No. 1, pp. 2–31, January 2018</p>
+<p class="actions"><a class="button" href="/pdf/v08n01p02.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.8.1_2">DOI: 10.15803/ijnc.8.1_2</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Fault tolerance is gaining importance in parallel computing, especially on large clusters. Traditional approaches handle the issue on system-level. Application-level approaches are becoming increasingly popular, since they may be more efficient. This paper presents a fault-tolerant work stealing technique on application level, and describes its implementation in a generic reusable task pool framework for Java. When using this framework, programmers can focus on writing sequential code to solve their actual problem. The framework is written in Java and utilizes the APGAS library for parallel programming. It implements a comparatively simple algorithm that relies on a resilient data structure for storing backups of local pools and other information. Our implementation uses Hazelcast's IMap for this purpose, which is an automatically distributed and fault-tolerant key-value store.?The number of backup copies is configurable and determines how many simultaneous failures can be tolerated. Our algorithm is shown to be correct in the sense that failures are either tolerated and the computed result is the same as in non-failure case, or the program aborts with an error message. Experiments were conducted with the UTS, NQueens and BC benchmarks on up to 144 workers. First, we compared the performance of our framework with that of a non-fault-tolerant variant during failure-free operation. Depending on the parameter settings, the overhead was at most 46.06%. The particular value tended to increase with the number of steals. Second, we compared our framework's performance with that of a related, but less flexible fault-tolerant X10 framework. Here, we did not observe a clear winner. Finally, we measured the overheads for restoring a failed worker and for raising the number of backup copies from one to six, and found both to be negligible.</p></div>
+<h2>Keywords</h2><p class="kw"><span>fault tolerance</span><span>resiliency</span><span>load balancing</span><span>task pool</span><span>Java</span><span>APGAS</span><span>Hazelcast</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jonas Posner and Claudia Fohry, "A Java Task Pool Framework providing Fault-Tolerant Global Load Balancing," <i>International Journal of Networking and Computing</i>, vol. 8, no. 1, pp. 2–31, 2018. doi: 10.15803/ijnc.8.1_2</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v08n01p02,
+  author  = {Jonas Posner and Claudia Fohry},
+  title   = {A Java Task Pool Framework providing Fault-Tolerant Global Load Balancing},
+  journal = {International Journal of Networking and Computing},
+  volume  = {8},
+  number  = {1},
+  pages   = {2--31},
+  year    = {2018},
+  doi     = {10.15803/ijnc.8.1_2},
+  url     = {https://ijnc-journal.github.io/articles/v08n01p02/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

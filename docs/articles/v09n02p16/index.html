@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implementation of high speed hash function Keccak on GPU | IJNC</title>
+<meta name="description" content="Nowadays, a hash function is used for password management. The hash function is desired to possess the following three characteristics: Pre-Image Resistance, Second Pre-Image Resistance, and Collision Resistance. They are set on the assumption that it is computationally difficult to find the origina">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v09n02p16/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Implementation of high speed hash function Keccak on GPU">
+<meta name="citation_author" content="Thuong Nguyen Dat">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Keisuke Iwai">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Takashi Matsubara">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_author" content="Takakazu Kurokawa">
+<meta name="citation_author_institution" content="National Defense Academy">
+<meta name="citation_publication_date" content="2019/07/10">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="9">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="370">
+<meta name="citation_lastpage" content="389">
+<meta name="citation_doi" content="10.15803/ijnc.9.2_370">
+<meta name="citation_keywords" content="Implementation; High speed; Keccak; GPU; CUDA; Password management">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v09n02p16/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v09n02p16.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Implementation of high speed hash function Keccak on GPU">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v09n02p16/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol9/no2/">Vol. 9, No. 2 (July 2019)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>Implementation of high speed hash function Keccak on GPU</h1>
+<ul class="authors"><li><span class="name">Thuong Nguyen Dat</span><span class="aff">National Defense Academy</span></li><li><span class="name">Keisuke Iwai</span><span class="aff">National Defense Academy</span></li><li><span class="name">Takashi Matsubara</span><span class="aff">National Defense Academy</span></li><li><span class="name">Takakazu Kurokawa</span><span class="aff">National Defense Academy</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 9, No. 2, pp. 370–389, July 2019</p>
+<p class="actions"><a class="button" href="/pdf/v09n02p16.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.9.2_370">DOI: 10.15803/ijnc.9.2_370</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Nowadays, a hash function is used for password management. The hash function is desired to possess the following three characteristics: Pre-Image Resistance, Second Pre-Image Resistance, and Collision Resistance. They are set on the assumption that it is computationally difficult to find the original message from a given hash value. However, the security level of the password management will be further reduced by implementing a high speed hash function on GPU. In this paper, the implementation of high speed hash function Keccak-512 using the integrated development environment CUDA for GPU is proposed. The following four techniques are used in order to speed up its implementation. The first one is reforming lookup tables from 2 dimensional arrays to 1 dimensional arrays at step rho and pi. The second is an investigation into the effect of using constant memory and shared memory for constant values. The third is the finding out the optimal configuration of blocks-threads, then evaluate the implementation according to the occupancy. And the last one is using CUDA streams with overlapping to hide the overhead of data transfer and GPU processing.</p><p>As the result, the throughput of implemented Keccak on GeForce GTX 1080 achieved up to maximum 64.58 GB/s. It is about 14.0 times faster than the previous research result. In addition, the safety level of Keccak is also discussed at the point of Pre-Image Resistance especially. In order to implement a high speed hash function for password cracking, we developed a special program for passwords up to 71 characters. Moreover, the throughputs of 2 times as well as 3 times hash are also evaluated. It is proved that multiple times hash is possible to greatly improved the security level of Keccak with password management. The throughput of hashing password with a large number of iterations confirmed the effect was about 90%. That is the time required to hash one password for 1000 times was almost the same as the total time to sequentially hash 900 passwords.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Implementation</span><span>High speed</span><span>Keccak</span><span>GPU</span><span>CUDA</span><span>Password management</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Thuong Nguyen Dat, Keisuke Iwai, Takashi Matsubara and Takakazu Kurokawa, "Implementation of high speed hash function Keccak on GPU," <i>International Journal of Networking and Computing</i>, vol. 9, no. 2, pp. 370–389, 2019. doi: 10.15803/ijnc.9.2_370</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v09n02p16,
+  author  = {Thuong Nguyen Dat and Keisuke Iwai and Takashi Matsubara and Takakazu Kurokawa},
+  title   = {Implementation of high speed hash function Keccak on GPU},
+  journal = {International Journal of Networking and Computing},
+  volume  = {9},
+  number  = {2},
+  pages   = {370--389},
+  year    = {2019},
+  doi     = {10.15803/ijnc.9.2_370},
+  url     = {https://ijnc-journal.github.io/articles/v09n02p16/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

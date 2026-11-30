@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Face-Image Anonymization as an Application of Multidimensional Data k-anonymizer | IJNC</title>
+<meta name="description" content="Recently, the developments of data communication networks and advancements in the processing capacity of computers have significantly increased the amount of data that can be applied to a service. These data might result in future innovations. However, the privacy violation of data has become a prob">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n01p06/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Face-Image Anonymization as an Application of Multidimensional Data k-anonymizer">
+<meta name="citation_author" content="Taichi Nakamura">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Yuiko Sakuma">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Hiroaki Nishi">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_publication_date" content="2021/01/08">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="102">
+<meta name="citation_lastpage" content="119">
+<meta name="citation_doi" content="10.15803/ijnc.11.1_102">
+<meta name="citation_keywords" content="k-anonymization; Facial Image; High-Dimension; StyleGAN; Neural Network">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n01p06/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n01p06.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Face-Image Anonymization as an Application of Multidimensional Data k-anonymizer">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n01p06/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no1/">Vol. 11, No. 1 (January 2021)</a></p>
+<article class="article">
+<p class="section-label">Regular Papers</p>
+<h1>Face-Image Anonymization as an Application of Multidimensional Data k-anonymizer</h1>
+<ul class="authors"><li><span class="name">Taichi Nakamura</span><span class="aff">Keio University</span></li><li><span class="name">Yuiko Sakuma</span><span class="aff">Keio University</span></li><li><span class="name">Hiroaki Nishi</span><span class="aff">Keio University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 1, pp. 102–119, January 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n01p06.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.1_102">DOI: 10.15803/ijnc.11.1_102</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Recently, the developments of data communication networks and advancements in the processing capacity of computers have significantly increased the amount of data that can be applied to a service. These data might result in future innovations. However, the privacy violation of data has become a problem. For example, images of customers’ faces captured with a surveillance camera may lead to new marketing strategies, as the reactions of the customers can be measured from their facial expressions. However, we must consider the privacy of customers when entrusting the images to a third-party data analyst. For solving this privacy problem, researchers have been developing anonymization technologies that are used to preserve privacy by deleting the private information from the original data. However, conventional anonymization techniques cannot appropriately anonymize high-dimensional data such as facial images. This is attributed to the fact that conventional anonymization techniques do not consider the complex relationships between dimensions and the semantic loss of data. However, studies regarding machine learning have been actively conducted; particularly, neural networks (NN) have developed remarkably since the advent of AlexNet[8]. Both machine learning and anonymization share the common idea in their bases to abstract statistical information from a given dataset . Therefore, the machine learning technology might enhance the functionality of anonymization techniques. In this study, we propose a method to apply the results of machine learning to anonymization based on the aforementioned common idea , and the method is named multi-input k-anonymizer unit (MIKU). Notably, MIKU has two modules called S and G maps for mapping a given data, and NNs are used for these modules to generate more natural anonymized data for humans than directly anonymized data, which is generated only by processing the pixel values of facial images. To evaluate MIKU, a direct anonymization method is used, without any NN, for the facial images. The facial images of CelebA [9] are used for both qualitative and quantitative evaluations. The qualitative evaluation is conducted by analyzing the anonymized facial images obtained using different methods, and the quantitative evaluation is performed using the Fr ́echet inception distance(FID) [4]. In the qualitative evaluation, there are cases where the quality of the anonymized images generated using the comparison method is low because unnatural edges and blurs are created on the anonymized facial images. However, MIKU maintains the quality and attributes of the original facial images even in those cases. In the quantitative evaluation, a different result is obtained when k = 2 anonymity. However, on anonymity greater than 2, the facial images anonymized using MIKU have higher quality than those anonymized using the comparison method.</p></div>
+<h2>Keywords</h2><p class="kw"><span>k-anonymization</span><span>Facial Image</span><span>High-Dimension</span><span>StyleGAN</span><span>Neural Network</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Taichi Nakamura, Yuiko Sakuma and Hiroaki Nishi, "Face-Image Anonymization as an Application of Multidimensional Data k-anonymizer," <i>International Journal of Networking and Computing</i>, vol. 11, no. 1, pp. 102–119, 2021. doi: 10.15803/ijnc.11.1_102</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n01p06,
+  author  = {Taichi Nakamura and Yuiko Sakuma and Hiroaki Nishi},
+  title   = {Face-Image Anonymization as an Application of Multidimensional Data k-anonymizer},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {1},
+  pages   = {102--119},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.1_102},
+  url     = {https://ijnc-journal.github.io/articles/v11n01p06/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

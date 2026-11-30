@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Implementation and Evaluation of a System Call Moving Target Defense Applied Multiple Times at Runtime for Binary Injections | IJNC</title>
+<meta name="description" content="We propose and evaluate a system call-based Moving Target Defense (MTD) mechanism as a countermeasure against code injection attacks that exploit unknown vulnerabilities. Although integrating the proposed MTD mechanism into the OS kernel would be more ideal, we implemented it in userland for this st">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v15n02p05/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Implementation and Evaluation of a System Call Moving Target Defense Applied Multiple Times at Runtime for Binary Injections">
+<meta name="citation_author" content="Yuta Minato">
+<meta name="citation_author_institution" content="Kyushu University">
+<meta name="citation_author" content="Takeshi Masumoto">
+<meta name="citation_author_institution" content="Kyushu University">
+<meta name="citation_author" content="Hiroshi Koide">
+<meta name="citation_author_institution" content="Kyushu University">
+<meta name="citation_publication_date" content="2025/07/14">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="15">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="118">
+<meta name="citation_lastpage" content="137">
+<meta name="citation_doi" content="10.15803/ijnc.15.2_118">
+<meta name="citation_keywords" content="information security; Moving Target Defense; system call randomization; code injection attack">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v15n02p05/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v15n02p05.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Implementation and Evaluation of a System Call Moving Target Defense Applied Multiple Times at Runtime for Binary Injections">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v15n02p05/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol15/no2/">Vol. 15, No. 2 (July 2025)</a></p>
+<article class="article">
+<p class="section-label">Special issue on the Twelfth International Symposium on Networking and Computing</p>
+<h1>Implementation and Evaluation of a System Call Moving Target Defense Applied Multiple Times at Runtime for Binary Injections</h1>
+<ul class="authors"><li><span class="name">Yuta Minato</span><span class="aff">Kyushu University</span></li><li><span class="name">Takeshi Masumoto</span><span class="aff">Kyushu University</span></li><li><span class="name">Hiroshi Koide</span><span class="aff">Kyushu University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 15, No. 2, pp. 118–137, July 2025</p>
+<p class="actions"><a class="button" href="/pdf/v15n02p05.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.15.2_118">DOI: 10.15803/ijnc.15.2_118</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>We propose and evaluate a system call-based Moving Target Defense (MTD) mechanism as a countermeasure against code injection attacks that exploit unknown vulnerabilities. Although integrating the proposed MTD mechanism into the OS kernel would be more ideal, we implemented it in userland for this study in order to demonstrate its feasibility and evaluate its effectiveness. The proposed system randomizes the mapping between system call numbers and their corresponding functions, thereby invalidating system calls issued by injected malicious code. Since system calls serve as the primary interface through which user applications access system resources, this randomization prevents attackers from achieving their objectives, even if they successfully inject code into a process. This approach, categorized as an MTD technique, is particularly promising against zero-day attacks, where vulnerabilities are exploited before they are patched. By dynamically altering the mapping at each system call invocation, the system increases its runtime diversity and unpredictability. While kernel-level implementation remains a future goal, our evaluation—conducted by remapping system call invocations through a userland wrapper—demonstrates that the proposed method can detect and mitigate code injection attacks in a wide range of existing compiled programs, without requiring specialized hardware support.</p></div>
+<h2>Keywords</h2><p class="kw"><span>information security</span><span>Moving Target Defense</span><span>system call randomization</span><span>code injection attack</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Yuta Minato, Takeshi Masumoto and Hiroshi Koide, "Implementation and Evaluation of a System Call Moving Target Defense Applied Multiple Times at Runtime for Binary Injections," <i>International Journal of Networking and Computing</i>, vol. 15, no. 2, pp. 118–137, 2025. doi: 10.15803/ijnc.15.2_118</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v15n02p05,
+  author  = {Yuta Minato and Takeshi Masumoto and Hiroshi Koide},
+  title   = {Implementation and Evaluation of a System Call Moving Target Defense Applied Multiple Times at Runtime for Binary Injections},
+  journal = {International Journal of Networking and Computing},
+  volume  = {15},
+  number  = {2},
+  pages   = {118--137},
+  year    = {2025},
+  doi     = {10.15803/ijnc.15.2_118},
+  url     = {https://ijnc-journal.github.io/articles/v15n02p05/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

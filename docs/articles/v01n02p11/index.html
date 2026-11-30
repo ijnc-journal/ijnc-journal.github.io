@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA | IJNC</title>
+<meta name="description" content="The main contribution of this paper is to present an efficient hardware algorithm for RSA encryption/decryption based on Montgomery multiplication. Modern FPGAs have a number of embedded DSP blocks (DSP48E1) and embedded memory blocks (BRAM). Our hardware algorithm supporting 2048-bit RSA encryption">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v01n02p11/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA">
+<meta name="citation_author" content="Song Bo">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Kensuke Kawakami">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Koji Nakano">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yasuaki Ito">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_publication_date" content="2011/07/09">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="277">
+<meta name="citation_lastpage" content="289">
+<meta name="citation_doi" content="10.15803/ijnc.1.2_277">
+<meta name="citation_keywords" content="Modular exponentiation; Montgomery multiplication; FPGA; RSA; DSP">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v01n02p11/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v01n02p11.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v01n02p11/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol1/no2/">Vol. 1, No. 2 (July 2011)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Selected Papers from the First International Conference on Networking and Computing</p>
+<h1>An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA</h1>
+<ul class="authors"><li><span class="name">Song Bo</span><span class="aff">Hiroshima University</span></li><li><span class="name">Kensuke Kawakami</span><span class="aff">Hiroshima University</span></li><li><span class="name">Koji Nakano</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yasuaki Ito</span><span class="aff">Hiroshima University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 1, No. 2, pp. 277–289, July 2011</p>
+<p class="actions"><a class="button" href="/pdf/v01n02p11.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.1.2_277">DOI: 10.15803/ijnc.1.2_277</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The main contribution of this paper is to present an efficient hardware algorithm for RSA encryption/decryption based on Montgomery multiplication. Modern FPGAs have a number of embedded DSP blocks (DSP48E1) and embedded memory blocks (BRAM). Our hardware algorithm supporting 2048-bit RSA encryption/decryption is designed to be implemented using one DSP48E1, one BRAM and few logic blocks (slices) in the Xilinx Virtex-6 family FPGA. The implementation results showed that our RSA module for 2048-bit RSA encryption/decryption runs in 277.26ms. Quite surprisingly, the multiplier in DSP48E1 used to compute Montgomery multiplication works in more than 97% clock cycles over all clock cycles. Hence, our implementation is close to optimal in the sense that it has only less than 3% overhead in multiplication and no further improvement is possible as long as Montgomery multiplication based algorithm is used. Also, since our circuit uses only one DSP48E1 block and one Block RAM, we can implement a number of RSA modules in an FPGA that can work in parallel to attain high throughput RSA encryption/decryption.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Modular exponentiation</span><span>Montgomery multiplication</span><span>FPGA</span><span>RSA</span><span>DSP</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Song Bo, Kensuke Kawakami, Koji Nakano and Yasuaki Ito, "An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA," <i>International Journal of Networking and Computing</i>, vol. 1, no. 2, pp. 277–289, 2011. doi: 10.15803/ijnc.1.2_277</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v01n02p11,
+  author  = {Song Bo and Kensuke Kawakami and Koji Nakano and Yasuaki Ito},
+  title   = {An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA},
+  journal = {International Journal of Networking and Computing},
+  volume  = {1},
+  number  = {2},
+  pages   = {277--289},
+  year    = {2011},
+  doi     = {10.15803/ijnc.1.2_277},
+  url     = {https://ijnc-journal.github.io/articles/v01n02p11/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

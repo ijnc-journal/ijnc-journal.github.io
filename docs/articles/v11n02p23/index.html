@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Control Method for Transmission Timing of Control Packets to Prevent the Concentration of Control Packets for Bluetooth MANETs | IJNC</title>
+<meta name="description" content="Bluetooth MANETs are Bluetooth-based mobile ad hoc networks (MANETs) which consist of mobile terminals such as Bluetooth-enabled smartphones. In Bluetooth MANETs, a method to quickly establish a connection for Classic Bluetooth (Classic), which has a wide communication bandwidth, and by using Blueto">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v11n02p23/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A Control Method for Transmission Timing of Control Packets to Prevent the Concentration of Control Packets for Bluetooth MANETs">
+<meta name="citation_author" content="Akifumi Nomasaki">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_author" content="Eitaro Kohno">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_author" content="Reo Morishige">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_author" content="Yoshiaki Kakuda">
+<meta name="citation_author_institution" content="Hiroshima City University">
+<meta name="citation_publication_date" content="2021/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="533">
+<meta name="citation_lastpage" content="555">
+<meta name="citation_doi" content="10.15803/ijnc.11.2_533">
+<meta name="citation_keywords" content="Bluetooth MANETs; Control packet; Data packet delivery">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v11n02p23/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v11n02p23.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A Control Method for Transmission Timing of Control Packets to Prevent the Concentration of Control Packets for Bluetooth MANETs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v11n02p23/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol11/no2/">Vol. 11, No. 2 (July 2021)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Eighth International Symposium on Networking and Computing</p>
+<h1>A Control Method for Transmission Timing of Control Packets to Prevent the Concentration of Control Packets for Bluetooth MANETs</h1>
+<ul class="authors"><li><span class="name">Akifumi Nomasaki</span><span class="aff">Hiroshima City University</span></li><li><span class="name">Eitaro Kohno</span><span class="aff">Hiroshima City University</span></li><li><span class="name">Reo Morishige</span><span class="aff">Hiroshima City University</span></li><li><span class="name">Yoshiaki Kakuda</span><span class="aff">Hiroshima City University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 11, No. 2, pp. 533–555, July 2021</p>
+<p class="actions"><a class="button" href="/pdf/v11n02p23.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.11.2_533">DOI: 10.15803/ijnc.11.2_533</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Bluetooth MANETs are Bluetooth-based mobile ad hoc networks (MANETs) which consist of mobile terminals such as Bluetooth-enabled smartphones. In Bluetooth MANETs, a method to quickly establish a connection for Classic Bluetooth (Classic), which has a wide communication bandwidth, and by using Bluetooth Low Energy (BLE) for terminal discovery (Existing method) has been proposed. Bluetooth MANETs are effective as a temporary communication method in time of disaster because terminals can communicate without using communication infrastructure such as base stations. The existing method improves the speed of connection establishment and re-establishment of Classic between terminals, which is expected to occur more frequently compared to Wi-Fi and other technologies in the communication range of Bluetooth. On the other hand, there is a problem of establishing connections with a large number of terminals in high density areas, which is likely to occur when the network size increases. However, the existing method does not consider the problem of establishing connections with a large number of terminals in a high terminal density area. In this paper, we provided the following contributions. (1) By conducting real terminal-based experiments, we observed the problems that occur when Bluetooth MANETs are applied to a large network size, i.e., when the network size of the existing method is increased, and discussed the causes. In addition, we proposed a method to mitigate the problem and verified the effect of the method using actual terminals. In this paper, we first prepared 50 Android terminals to check the problems that occur when the network size increases, and carefully measured the behavior and problems of the existing method. As a result, in an environment where there are many terminals that applied the existing method, while a terminal executes the process of a Classic connection establishment, requests from other terminals to establish a Classic connection (hereinafter referred to as “control packets”) are concentrated. Terminals must execute processes of connection establishment with multiple terminals simultaneously (hereinafter referred to as “concentration of control packets”). At that time, due to the specification of the profile used in Bluetooth MANETs, the success rate of established connections drops rapidly when multiple connection establishment processes are performed simultaneously. As a result, we found that it is difficult to establish connections in an environment where there are many terminals around, making it difficult to disseminate data packets. (2) To solve this problem, we propose a method to establish a connection more reliably by controlling the transmission of control packets (hereinafter referred to as “our proposed method”). First, we investigated the least number of terminals that can reproduce the situation where connection establishment becomes difficult in order to evaluate our proposed method. As a result, we confirmed that when the existing method is conducted with 6 terminals, the same problem occurs as when 50 terminals are used. Therefore, in this paper, we first implement our proposed method on 6 Android terminals and evaluate the performance. (3) In order to evaluate the applicability of our proposed method in an environment with many terminals, we increased the number of terminals from 6 and conducted experiments on actual terminals. As a result, we confirmed that our proposed method can be applied even when there are up to 14 terminals in the communication range.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Bluetooth MANETs</span><span>Control packet</span><span>Data packet delivery</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Akifumi Nomasaki, Eitaro Kohno, Reo Morishige and Yoshiaki Kakuda, "A Control Method for Transmission Timing of Control Packets to Prevent the Concentration of Control Packets for Bluetooth MANETs," <i>International Journal of Networking and Computing</i>, vol. 11, no. 2, pp. 533–555, 2021. doi: 10.15803/ijnc.11.2_533</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v11n02p23,
+  author  = {Akifumi Nomasaki and Eitaro Kohno and Reo Morishige and Yoshiaki Kakuda},
+  title   = {A Control Method for Transmission Timing of Control Packets to Prevent the Concentration of Control Packets for Bluetooth MANETs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {11},
+  number  = {2},
+  pages   = {533--555},
+  year    = {2021},
+  doi     = {10.15803/ijnc.11.2_533},
+  url     = {https://ijnc-journal.github.io/articles/v11n02p23/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

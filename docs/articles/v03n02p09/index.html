@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptive Flux Calculation Scheme in Advection Term Computation Using Partial Reconfiguration | IJNC</title>
+<meta name="description" content="In aerospace industry, computational fluid dynamics (CFD) is used as a common design tool. Fast Aerodynamics Routines (FaSTAR) is one of the most recent CFD software package, convenient for users with various solvers and automatic generation of grid data. The problem of FaSTAR is hard to be executed">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v03n02p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Adaptive Flux Calculation Scheme in Advection Term Computation Using Partial Reconfiguration">
+<meta name="citation_author" content="Mohamad Sofian Abu Talip">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Takayuki Akamine">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Mao Hatto">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_author" content="Yasunori Osana">
+<meta name="citation_author_institution" content="University of the Ryukyus">
+<meta name="citation_author" content="Naoyuki Fujita">
+<meta name="citation_author_institution" content="Japan Aerospace Exploration Agency">
+<meta name="citation_author" content="Hideharu Amano">
+<meta name="citation_author_institution" content="Keio University">
+<meta name="citation_publication_date" content="2013/07/10">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="3">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="289">
+<meta name="citation_lastpage" content="306">
+<meta name="citation_doi" content="10.15803/ijnc.3.2_289">
+<meta name="citation_keywords" content="Computational Fluid Dynamics (CFD); Field-Programmable Gate Array (FPGA); Scientific Computation; Reconfigurable Hardware; Partial Reconfiguration">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v03n02p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v03n02p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Adaptive Flux Calculation Scheme in Advection Term Computation Using Partial Reconfiguration">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v03n02p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol3/no2/">Vol. 3, No. 2 (July 2013)</a></p>
+<article class="article">
+<p class="section-label">Regular Paper(s)</p>
+<h1>Adaptive Flux Calculation Scheme in Advection Term Computation Using Partial Reconfiguration</h1>
+<ul class="authors"><li><span class="name">Mohamad Sofian Abu Talip</span><span class="aff">Keio University</span></li><li><span class="name">Takayuki Akamine</span><span class="aff">Keio University</span></li><li><span class="name">Mao Hatto</span><span class="aff">Keio University</span></li><li><span class="name">Yasunori Osana</span><span class="aff">University of the Ryukyus</span></li><li><span class="name">Naoyuki Fujita</span><span class="aff">Japan Aerospace Exploration Agency</span></li><li><span class="name">Hideharu Amano</span><span class="aff">Keio University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 3, No. 2, pp. 289–306, July 2013</p>
+<p class="actions"><a class="button" href="/pdf/v03n02p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.3.2_289">DOI: 10.15803/ijnc.3.2_289</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>In aerospace industry, computational fluid dynamics (CFD) is used as a common design tool. Fast Aerodynamics Routines (FaSTAR) is one of the most recent CFD software package, convenient for users with various solvers and automatic generation of grid data. The problem of FaSTAR is hard to be executed in parallel machines because of its irregular and unpredictable data structure. Exploiting reconfigurable hardware with their advantages to make up for the inadequacy of the existing high performance computers had gradually become the solutions and trends. However, a single FPGA is not enough for the FaSTAR package because the whole module is very large. Instead of using a large number of chips, partially reconfigurable hardware available in recent FPGAs is explored for this application. Advection term computation module in FaSTAR is chosen as a target subroutine. We proposed a reconfigurable flux calculation scheme using partial reconfiguration technique to save hardware resources to fit in a single FPGA. We developed flux computational module and three flux calculation schemes are implemented as reconfigurable modules. This implementation has advantages of up to 42% resource saving and enhancing the configuration speed by 6.28 times. Performance evaluation also shows that 2.65 times acceleration is achieved compared to Intel Core 2 Duo at 2.4GHz.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Computational Fluid Dynamics (CFD)</span><span>Field-Programmable Gate Array (FPGA)</span><span>Scientific Computation</span><span>Reconfigurable Hardware</span><span>Partial Reconfiguration</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Mohamad Sofian Abu Talip, Takayuki Akamine, Mao Hatto, Yasunori Osana, Naoyuki Fujita and Hideharu Amano, "Adaptive Flux Calculation Scheme in Advection Term Computation Using Partial Reconfiguration," <i>International Journal of Networking and Computing</i>, vol. 3, no. 2, pp. 289–306, 2013. doi: 10.15803/ijnc.3.2_289</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v03n02p09,
+  author  = {Mohamad Sofian Abu Talip and Takayuki Akamine and Mao Hatto and Yasunori Osana and Naoyuki Fujita and Hideharu Amano},
+  title   = {Adaptive Flux Calculation Scheme in Advection Term Computation Using Partial Reconfiguration},
+  journal = {International Journal of Networking and Computing},
+  volume  = {3},
+  number  = {2},
+  pages   = {289--306},
+  year    = {2013},
+  doi     = {10.15803/ijnc.3.2_289},
+  url     = {https://ijnc-journal.github.io/articles/v03n02p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceleration of Hessenberg Reduction for Nonsymmetric Eigenvalue Problems in a Hybrid CPU-GPU Computing Environment | IJNC</title>
+<meta name="description" content="Solution of large-scale dense nonsymmetric eigenvalue problem is required in many areas of scientific and engineering computing, such as vibration analysis of automobiles and analysis of electronic diffraction patterns. In this study, we focus on the Hessenberg reduction step and consider accelerati">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v01n02p02/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Acceleration of Hessenberg Reduction for Nonsymmetric Eigenvalue Problems in a Hybrid CPU-GPU Computing Environment">
+<meta name="citation_author" content="Jun-ichi Muramatsu">
+<meta name="citation_author_institution" content="Nagoya University">
+<meta name="citation_author" content="Takeshi Fukaya">
+<meta name="citation_author_institution" content="Nagoya University">
+<meta name="citation_author" content="Shao-Liang Zhang">
+<meta name="citation_author_institution" content="Nagoya University">
+<meta name="citation_author" content="Kinji Kimura">
+<meta name="citation_author_institution" content="Kyoto University">
+<meta name="citation_author" content="Yusaku Yamamoto">
+<meta name="citation_author_institution" content="Kobe University">
+<meta name="citation_publication_date" content="2011/07/09">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="132">
+<meta name="citation_lastpage" content="143">
+<meta name="citation_doi" content="10.15803/ijnc.1.2_132">
+<meta name="citation_keywords" content="Eigenvalue problem; Hessenberg reduction; GPU">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v01n02p02/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v01n02p02.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Acceleration of Hessenberg Reduction for Nonsymmetric Eigenvalue Problems in a Hybrid CPU-GPU Computing Environment">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v01n02p02/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol1/no2/">Vol. 1, No. 2 (July 2011)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on Selected Papers from the First International Conference on Networking and Computing</p>
+<h1>Acceleration of Hessenberg Reduction for Nonsymmetric Eigenvalue Problems in a Hybrid CPU-GPU Computing Environment</h1>
+<ul class="authors"><li><span class="name">Jun-ichi Muramatsu</span><span class="aff">Nagoya University</span></li><li><span class="name">Takeshi Fukaya</span><span class="aff">Nagoya University</span></li><li><span class="name">Shao-Liang Zhang</span><span class="aff">Nagoya University</span></li><li><span class="name">Kinji Kimura</span><span class="aff">Kyoto University</span></li><li><span class="name">Yusaku Yamamoto</span><span class="aff">Kobe University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 1, No. 2, pp. 132–143, July 2011</p>
+<p class="actions"><a class="button" href="/pdf/v01n02p02.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.1.2_132">DOI: 10.15803/ijnc.1.2_132</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Solution of large-scale dense nonsymmetric eigenvalue problem is required in many areas of scientific and engineering computing, such as vibration analysis of automobiles and analysis of electronic diffraction patterns. In this study, we focus on the Hessenberg reduction step and consider accelerating it in a hybrid CPU-GPU computing environment. Considering that the Hessenberg reduction algorithm consists almost entirely of BLAS (Basic Linear Algebra Subprograms) operations, we propose three approaches for distributing the BLAS operations between CPU and GPU. Among them, the third approach, which assigns small-size BLAS operations to CPU and distributes large-size BLAS operations between CPU and GPU in some optimal manner, was found to be consistently faster than the other two approaches. On a machine with an Intel Core i7 processor and an NVIDIA Tesla C1060 GPU, this approach achieved 3.2 times speedup over the CPU-only case when computing the Hessenberg form of a 8,192×8,192 real matrix.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Eigenvalue problem</span><span>Hessenberg reduction</span><span>GPU</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Jun-ichi Muramatsu, Takeshi Fukaya, Shao-Liang Zhang, Kinji Kimura and Yusaku Yamamoto, "Acceleration of Hessenberg Reduction for Nonsymmetric Eigenvalue Problems in a Hybrid CPU-GPU Computing Environment," <i>International Journal of Networking and Computing</i>, vol. 1, no. 2, pp. 132–143, 2011. doi: 10.15803/ijnc.1.2_132</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v01n02p02,
+  author  = {Jun-ichi Muramatsu and Takeshi Fukaya and Shao-Liang Zhang and Kinji Kimura and Yusaku Yamamoto},
+  title   = {Acceleration of Hessenberg Reduction for Nonsymmetric Eigenvalue Problems in a Hybrid CPU-GPU Computing Environment},
+  journal = {International Journal of Networking and Computing},
+  volume  = {1},
+  number  = {2},
+  pages   = {132--143},
+  year    = {2011},
+  doi     = {10.15803/ijnc.1.2_132},
+  url     = {https://ijnc-journal.github.io/articles/v01n02p02/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

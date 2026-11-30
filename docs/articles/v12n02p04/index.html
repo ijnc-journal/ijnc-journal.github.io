@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNN Models Acceleration Using Filter Pruning and Sparse Tensor Core | IJNC</title>
+<meta name="description" content="Convolutional neural network (CNN) is a state-of-the-art technique in machine learning and has achieved high accuracy in many computer vision applications. The number of the parameters of the CNN models is fast increasing for improving accuracy; therefore, it requires more computation time and memor">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v12n02p04/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="CNN Models Acceleration Using Filter Pruning and Sparse Tensor Core">
+<meta name="citation_author" content="Hong-Xuan Wei">
+<meta name="citation_author_institution" content="National Taiwan University">
+<meta name="citation_author" content="Pangfeng Liu">
+<meta name="citation_author_institution" content="National Taiwan University">
+<meta name="citation_author" content="Ding-Yong Hong">
+<meta name="citation_author_institution" content="Academia Sinica">
+<meta name="citation_author" content="Jan-Jan Wu">
+<meta name="citation_author_institution" content="Academia Sinica">
+<meta name="citation_author" content="An-Tai Chen">
+<meta name="citation_author_institution" content="National Taiwan University">
+<meta name="citation_publication_date" content="2022/07/04">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="12">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="270">
+<meta name="citation_lastpage" content="294">
+<meta name="citation_doi" content="10.15803/ijnc.12.2_270">
+<meta name="citation_keywords" content="Model Compression; Filter Pruning; CNN; Machine Learning; Sparse Tensor Core">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v12n02p04/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v12n02p04.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="CNN Models Acceleration Using Filter Pruning and Sparse Tensor Core">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v12n02p04/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol12/no2/">Vol. 12, No. 2 (July 2022)</a></p>
+<article class="article">
+<p class="section-label">Special issued on the Ninth International Symposium on Networking and Computing</p>
+<h1>CNN Models Acceleration Using Filter Pruning and Sparse Tensor Core</h1>
+<ul class="authors"><li><span class="name">Hong-Xuan Wei</span><span class="aff">National Taiwan University</span></li><li><span class="name">Pangfeng Liu</span><span class="aff">National Taiwan University</span></li><li><span class="name">Ding-Yong Hong</span><span class="aff">Academia Sinica</span></li><li><span class="name">Jan-Jan Wu</span><span class="aff">Academia Sinica</span></li><li><span class="name">An-Tai Chen</span><span class="aff">National Taiwan University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 12, No. 2, pp. 270–294, July 2022</p>
+<p class="actions"><a class="button" href="/pdf/v12n02p04.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.12.2_270">DOI: 10.15803/ijnc.12.2_270</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Convolutional neural network (CNN) is a state-of-the-art technique in machine learning and has achieved high accuracy in many computer vision applications. The number of the parameters of the CNN models is fast increasing for improving accuracy; therefore, it requires more computation time and memory space for both training and inference. As a result, reducing the model size and improving the inference speed have become critical issues for CNN. This paper focuses on filter pruning and special optimization for NVIDIA sparse tensor core. Filter pruning is a model compression technique that evaluates the importance of filters in the CNN model and removes the less critical filters. NVIDIA sparse tensor core is special hardware for CNN computation from NVIDIA Ampere GPU architecture, which can speed up a matrix multiplication if the matrix has a structure that manifests as a 2:4 pattern. This paper proposed hybrid pruning to prune the CNN models. The hybrid pruning combines filter pruning and 2:4 pruning. We apply filter pruning to remove the redundant filters to reduce the model size. Next, we use 2:4 pruning to prune the model according to a 2:4 pattern to utilize the sparse tensor core hardware for speedup. In this hybrid pruning scenario, we also proposed two hybrid metrics to decide the filter’s importance during filter pruning. The hybrid ranking metrics preserve the essential filters for both pruning steps and achieve higher accuracy than traditional filter prunings by considering both metrics. We test our hybrid pruning algorithm on MNIST, SVHN, CIFAR-10 datasets using AlexNet. Our experiments concluded that our hybrid metrics achieve better accuracy than the classic L1-norm metric and the output L1-norm metric. When we prune away 40 percent of filters in the model, our methods have 2.8% to 3.3%, 2.9% to 3.5%, 2.5% to 2.7% higher accuracy than the classic L1-norm metric and the output L1-norm metric on these three datasets. We also evaluate the inference speed of the model from our hybrid pruning. We compare the hybrid pruning model with the models that result from either filter pruning or 2:4 pruning. We find that a hybrid pruning model runs up to 1.3x faster than the traditional filter pruning model with similar accuracy.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Model Compression</span><span>Filter Pruning</span><span>CNN</span><span>Machine Learning</span><span>Sparse Tensor Core</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Hong-Xuan Wei, Pangfeng Liu, Ding-Yong Hong, Jan-Jan Wu and An-Tai Chen, "CNN Models Acceleration Using Filter Pruning and Sparse Tensor Core," <i>International Journal of Networking and Computing</i>, vol. 12, no. 2, pp. 270–294, 2022. doi: 10.15803/ijnc.12.2_270</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v12n02p04,
+  author  = {Hong-Xuan Wei and Pangfeng Liu and Ding-Yong Hong and Jan-Jan Wu and An-Tai Chen},
+  title   = {CNN Models Acceleration Using Filter Pruning and Sparse Tensor Core},
+  journal = {International Journal of Networking and Computing},
+  volume  = {12},
+  number  = {2},
+  pages   = {270--294},
+  year    = {2022},
+  doi     = {10.15803/ijnc.12.2_270},
+  url     = {https://ijnc-journal.github.io/articles/v12n02p04/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

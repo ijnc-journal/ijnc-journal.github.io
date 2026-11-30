@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Memory-Efficient Implementation of a Plasmonics Simulation Application on SX-ACE | IJNC</title>
+<meta name="description" content="Since recent scientific and engineering simulations require heavy computations with large volumes of data, High-performance Computing (HPC) systems need a high computational capability with a large memory capacity. Most recent HPC systems adopt a parallel processing architecture, where the computati">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v06n02p08/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="A Memory-Efficient Implementation of a Plasmonics Simulation Application on SX-ACE">
+<meta name="citation_author" content="Raghunandan Mathur">
+<meta name="citation_author_institution" content="NEC Technologies India">
+<meta name="citation_author" content="Hiroshi Matsuoka">
+<meta name="citation_author_institution" content="Tohoku University; NEC Corporation Tokyo">
+<meta name="citation_author" content="Osamu Watanabe">
+<meta name="citation_author_institution" content="Tohoku University; NEC Corporation Tokyo">
+<meta name="citation_author" content="Akihiro Musa">
+<meta name="citation_author_institution" content="Tohoku University; NEC Corporation Tokyo">
+<meta name="citation_author" content="Ryusuke Egawa">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_author" content="Hiroaki Kobayashi">
+<meta name="citation_author_institution" content="Tohoku University">
+<meta name="citation_publication_date" content="2016/07/26">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="6">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="243">
+<meta name="citation_lastpage" content="262">
+<meta name="citation_doi" content="10.15803/ijnc.6.2_243">
+<meta name="citation_keywords" content="Memory Management; High Performance Computing; Software Performance">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v06n02p08/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v06n02p08.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="A Memory-Efficient Implementation of a Plasmonics Simulation Application on SX-ACE">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v06n02p08/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol6/no2/">Vol. 6, No. 2 (July 2016)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Third International Symposium on Computing and Networking</p>
+<h1>A Memory-Efficient Implementation of a Plasmonics Simulation Application on SX-ACE</h1>
+<ul class="authors"><li><span class="name">Raghunandan Mathur</span><span class="aff">NEC Technologies India</span></li><li><span class="name">Hiroshi Matsuoka</span><span class="aff">Tohoku University; NEC Corporation Tokyo</span></li><li><span class="name">Osamu Watanabe</span><span class="aff">Tohoku University; NEC Corporation Tokyo</span></li><li><span class="name">Akihiro Musa</span><span class="aff">Tohoku University; NEC Corporation Tokyo</span></li><li><span class="name">Ryusuke Egawa</span><span class="aff">Tohoku University</span></li><li><span class="name">Hiroaki Kobayashi</span><span class="aff">Tohoku University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 6, No. 2, pp. 243–262, July 2016</p>
+<p class="actions"><a class="button" href="/pdf/v06n02p08.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.6.2_243">DOI: 10.15803/ijnc.6.2_243</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Since recent scientific and engineering simulations require heavy computations with large volumes of data, High-performance Computing (HPC) systems need a high computational capability with a large memory capacity. Most recent HPC systems adopt a parallel processing architecture, where the computational capability of the processors is increasing, however, the performance of the memory system is constrained. The bytes per flop (B/F), which is a ratio of the memory bandwidth to the flop/s, for the HPC systems have been reduced with the evolution of the HPC systems. To fully exploit the potential of the recent HPC systems, and to meet the increasing demand for large memory, it is necessary to optimize practical scientific and engineering applications, considering not only the parallelism of the applications, but also the limitations of the memory subsystems of the HPC systems. In this paper, we discuss a set of approaches to optimization of the memory access behavior of the applications, which enable their executions with improved performance on the recent HPC systems. Our approaches include memory optimizations through memory footprint controlling, restructuring of data structures for active elements, redundant data structure elimination through combined calculations and optimized re-calculation of data. To validate the effectiveness of our approaches, a plasmonics simulation application is evaluated on vector platforms NEC SX-ACE, NEC SX-9, and Intel Xeon based platform NEC LX 406-Re2. By applying our approaches to the implementation, the memory usage of the plasmonics simulation application can be reduced up to nearly 1/71 of the original, and its execution can be possible on a single node of a distributed parallel system with smaller memory capacity. The optimization results in 1.14 times faster execution on SX-ACE and 1.81 times faster execution on LX 406-Re2.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Memory Management</span><span>High Performance Computing</span><span>Software Performance</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Raghunandan Mathur, Hiroshi Matsuoka, Osamu Watanabe, Akihiro Musa, Ryusuke Egawa and Hiroaki Kobayashi, "A Memory-Efficient Implementation of a Plasmonics Simulation Application on SX-ACE," <i>International Journal of Networking and Computing</i>, vol. 6, no. 2, pp. 243–262, 2016. doi: 10.15803/ijnc.6.2_243</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v06n02p08,
+  author  = {Raghunandan Mathur and Hiroshi Matsuoka and Osamu Watanabe and Akihiro Musa and Ryusuke Egawa and Hiroaki Kobayashi},
+  title   = {A Memory-Efficient Implementation of a Plasmonics Simulation Application on SX-ACE},
+  journal = {International Journal of Networking and Computing},
+  volume  = {6},
+  number  = {2},
+  pages   = {243--262},
+  year    = {2016},
+  doi     = {10.15803/ijnc.6.2_243},
+  url     = {https://ijnc-journal.github.io/articles/v06n02p08/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

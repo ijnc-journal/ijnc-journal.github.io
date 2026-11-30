@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient Algorithms for Stream Compaction on GPUs | IJNC</title>
+<meta name="description" content="Stream compaction, also known as stream filtering or selection, produces a smaller output array which contains the indices of the only wanted elements from the input array for further processing. With the tremendous amount of data elements to be filtered, the performance of selection is of great con">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v07n02p08/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="Efficient Algorithms for Stream Compaction on GPUs">
+<meta name="citation_author" content="Darius Bakunas-Milanowski">
+<meta name="citation_author_institution" content="IBM Corporation">
+<meta name="citation_author" content="Vernon Rego">
+<meta name="citation_author_institution" content="Purdue University">
+<meta name="citation_author" content="Janche Sang">
+<meta name="citation_author_institution" content="Cleveland State University">
+<meta name="citation_author" content="Chansu Yu">
+<meta name="citation_author_institution" content="Cleveland State University">
+<meta name="citation_publication_date" content="2017/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="7">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="208">
+<meta name="citation_lastpage" content="226">
+<meta name="citation_doi" content="10.15803/ijnc.7.2_208">
+<meta name="citation_keywords" content="Stream Compaction; Parallel Selection; CUDA Thrust Library; GPU; SIMT">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v07n02p08/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v07n02p08.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="Efficient Algorithms for Stream Compaction on GPUs">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v07n02p08/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol7/no2/">Vol. 7, No. 2 (July 2017)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fourth International Symposium on Computing and Networking</p>
+<h1>Efficient Algorithms for Stream Compaction on GPUs</h1>
+<ul class="authors"><li><span class="name">Darius Bakunas-Milanowski</span><span class="aff">IBM Corporation</span></li><li><span class="name">Vernon Rego</span><span class="aff">Purdue University</span></li><li><span class="name">Janche Sang</span><span class="aff">Cleveland State University</span></li><li><span class="name">Chansu Yu</span><span class="aff">Cleveland State University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 7, No. 2, pp. 208–226, July 2017</p>
+<p class="actions"><a class="button" href="/pdf/v07n02p08.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.7.2_208">DOI: 10.15803/ijnc.7.2_208</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>Stream compaction, also known as stream filtering or selection, produces a smaller output array which contains the indices of the only wanted elements from the input array for further processing. With the tremendous amount of data elements to be filtered, the performance of selection is of great concern.  Recently, modern Graphics Processing Units (GPUs) have been increasingly used to accelerate the execution of massively large, data parallel applications. In this paper, we designed and implemented two new algorithms for stream compaction on GPU. The first algorithm, which can preserve the relative order of the input elements, uses a multi-level prefix-sum approach. The second algorithm, which is non-order-preserving, is based the hybrid use of the prefix-sum and the atomics approaches. We compared their performance with other parallel selection algorithms on the current generation of NVIDIA GPUs. The experimental results show that both algorithms run faster than Thrust, an open-source parallel algorithms library. Furthermore, the hybrid method performs the best among all existing selection algorithms on GPU and can be two orders of magnitude faster than the sequential selection on CPU, especially when the data size is large.</p></div>
+<h2>Keywords</h2><p class="kw"><span>Stream Compaction</span><span>Parallel Selection</span><span>CUDA Thrust Library</span><span>GPU</span><span>SIMT</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Darius Bakunas-Milanowski, Vernon Rego, Janche Sang and Chansu Yu, "Efficient Algorithms for Stream Compaction on GPUs," <i>International Journal of Networking and Computing</i>, vol. 7, no. 2, pp. 208–226, 2017. doi: 10.15803/ijnc.7.2_208</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v07n02p08,
+  author  = {Darius Bakunas-Milanowski and Vernon Rego and Janche Sang and Chansu Yu},
+  title   = {Efficient Algorithms for Stream Compaction on GPUs},
+  journal = {International Journal of Networking and Computing},
+  volume  = {7},
+  number  = {2},
+  pages   = {208--226},
+  year    = {2017},
+  doi     = {10.15803/ijnc.7.2_208},
+  url     = {https://ijnc-journal.github.io/articles/v07n02p08/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

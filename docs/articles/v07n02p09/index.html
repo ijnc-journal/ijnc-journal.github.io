@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Efficient GPU Implementation of Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices | IJNC</title>
+<meta name="description" content="The main contribution of this paper is to present an efficient GPU implementation of bulk computation of eigenvalues for many small, non-symmetric, real matrices. This work is motivated by the necessity of such bulk computation in designing of control systems, which requires to compute the eigenvalu">
+<link rel="canonical" href="https://ijnc-journal.github.io/articles/v07n02p09/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/favicon.png">
+<meta name="citation_title" content="An Efficient GPU Implementation of Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices">
+<meta name="citation_author" content="Hiroki Tokura">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Takumi Honda">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yasuaki Ito">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Koji Nakano">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Mitsuya Nishino">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Yushiro Hirota">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_author" content="Masami Saeki">
+<meta name="citation_author_institution" content="Hiroshima University">
+<meta name="citation_publication_date" content="2017/07/06">
+<meta name="citation_journal_title" content="International Journal of Networking and Computing">
+<meta name="citation_journal_abbrev" content="IJNC">
+<meta name="citation_issn" content="2185-2839">
+<meta name="citation_issn" content="2185-2847">
+<meta name="citation_publisher" content="Department of Information Engineering, Hiroshima University">
+<meta name="citation_volume" content="7">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="227">
+<meta name="citation_lastpage" content="247">
+<meta name="citation_doi" content="10.15803/ijnc.7.2_227">
+<meta name="citation_keywords" content="GPGPU; CUDA; eigenvalue problem; bulk computation; QR algorithm">
+<meta name="citation_abstract_html_url" content="https://ijnc-journal.github.io/articles/v07n02p09/">
+<meta name="citation_pdf_url" content="https://ijnc-journal.github.io/pdf/v07n02p09.pdf">
+<meta name="citation_language" content="en">
+<meta property="og:title" content="An Efficient GPU Implementation of Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ijnc-journal.github.io/articles/v07n02p09/">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><img src="/assets/ijnc.png" alt="IJNC" width="116" height="59"><span>International Journal of Networking and Computing</span></a>
+    <nav class="nav"><a href="/">Home</a><a href="/current/">Current</a><a href="/issues/">Archives</a><a href="/about/">About</a><a href="/editorial-team/">Editorial Team</a><a href="/submission/">Submission</a><a href="/indexing/">Indexing</a><a href="/search/">Search</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<p class="crumbs"><a href="/issues/">Archives</a> / <a href="/vol7/no2/">Vol. 7, No. 2 (July 2017)</a></p>
+<article class="article">
+<p class="section-label">Special Issue on the Fourth International Symposium on Computing and Networking</p>
+<h1>An Efficient GPU Implementation of Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices</h1>
+<ul class="authors"><li><span class="name">Hiroki Tokura</span><span class="aff">Hiroshima University</span></li><li><span class="name">Takumi Honda</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yasuaki Ito</span><span class="aff">Hiroshima University</span></li><li><span class="name">Koji Nakano</span><span class="aff">Hiroshima University</span></li><li><span class="name">Mitsuya Nishino</span><span class="aff">Hiroshima University</span></li><li><span class="name">Yushiro Hirota</span><span class="aff">Hiroshima University</span></li><li><span class="name">Masami Saeki</span><span class="aff">Hiroshima University</span></li></ul>
+<p class="where"><i>International Journal of Networking and Computing</i>, Vol. 7, No. 2, pp. 227–247, July 2017</p>
+<p class="actions"><a class="button" href="/pdf/v07n02p09.pdf">Download PDF</a> <a class="button ghost" href="https://doi.org/10.15803/ijnc.7.2_227">DOI: 10.15803/ijnc.7.2_227</a></p>
+<h2>Abstract</h2>
+<div class="abstract"><p>The main contribution of this paper is to present an efficient GPU implementation of bulk computation of eigenvalues for many small, non-symmetric, real matrices. This work is motivated by the necessity of such bulk computation in designing of control systems, which requires to compute the eigenvalues of hundreds of thousands non-symmetric real matrices of size up to 30x30. Several efforts have been devoted to accelerating the eigenvalue computation including computer languages, systems, environments supporting matrix manipulation offering specific libraries/function calls. Some of them are optimized for computing the eigenvalues of a very large matrix by parallel processing. However, such libraries/function calls are not aimed at accelerating the eigenvalues computation for a lot of small matrices. In our GPU implementation, we considered programming issues of the GPU architecture including warp divergence, coalesced access of the global memory, utilization of the shared memory, and so forth. In particular, we present two types of assignments of GPU threads to matrices and introduce three memory arrangements in the global memory. Furthermore, to hide CPU-GPU data transfer latency, overlapping computation on the GPU with the transfer is employed. Experimental results on NVIDIA TITAN~X show that our GPU implementation attains a speed-up factor of up to 83.50 and 17.67 over the sequential CPU implementation and the parallel CPU implementation with eight threads on Intel Core i7-6700K, respectively.</p></div>
+<h2>Keywords</h2><p class="kw"><span>GPGPU</span><span>CUDA</span><span>eigenvalue problem</span><span>bulk computation</span><span>QR algorithm</span></p>
+<h2>How to Cite</h2>
+<p class="cite">Hiroki Tokura, Takumi Honda, Yasuaki Ito, Koji Nakano, Mitsuya Nishino, Yushiro Hirota and Masami Saeki, "An Efficient GPU Implementation of Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices," <i>International Journal of Networking and Computing</i>, vol. 7, no. 2, pp. 227–247, 2017. doi: 10.15803/ijnc.7.2_227</p>
+<details><summary>BibTeX</summary><pre>@article{ijnc.v07n02p09,
+  author  = {Hiroki Tokura and Takumi Honda and Yasuaki Ito and Koji Nakano and Mitsuya Nishino and Yushiro Hirota and Masami Saeki},
+  title   = {An Efficient GPU Implementation of Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices},
+  journal = {International Journal of Networking and Computing},
+  volume  = {7},
+  number  = {2},
+  pages   = {227--247},
+  year    = {2017},
+  doi     = {10.15803/ijnc.7.2_227},
+  url     = {https://ijnc-journal.github.io/articles/v07n02p09/}
+}</pre></details>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>International Journal of Networking and Computing</strong> · ISSN 2185-2839 (Print) · ISSN 2185-2847 (Online)</p>
+    <p>Published by Department of Information Engineering, Hiroshima University, Kagamiyama 1-4-1, Higashi-Hiroshima, 739-8527, Japan.</p>
+  </div>
+</footer>
+</body>
+</html>

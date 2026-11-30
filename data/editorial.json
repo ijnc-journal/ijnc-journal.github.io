@@ -1,0 +1,56 @@
+[
+ {
+  "title": "Editor-in-Chief",
+  "members": [
+   {
+    "name": "Koji Nakano",
+    "affiliation": "Hiroshima University"
+   }
+  ]
+ },
+ {
+  "title": "Editors",
+  "members": [
+   {
+    "name": "Hideharu Amano",
+    "affiliation": "Keio University"
+   },
+   {
+    "name": "Jacir Luiz Bordim",
+    "affiliation": "University of Brasilia"
+   },
+   {
+    "name": "Satoshi Fujita",
+    "affiliation": "Hiroshima University"
+   },
+   {
+    "name": "Akihiro Fujiwara",
+    "affiliation": "Kyushu Institute of Technology"
+   },
+   {
+    "name": "Shuichi Ichikawa",
+    "affiliation": "Toyohashi University of Technology"
+   },
+   {
+    "name": "Yasuaki Ito",
+    "affiliation": "Hiroshima University"
+   },
+   {
+    "name": "Sayaka Kamei",
+    "affiliation": "Hiroshima University"
+   },
+   {
+    "name": "Yoshiaki Katayama",
+    "affiliation": "Nagoya Institute of Technology"
+   },
+   {
+    "name": "Toru Nakanishi",
+    "affiliation": "Hiroshima University"
+   },
+   {
+    "name": "Tsutomu Yoshinaga",
+    "affiliation": "The University of Electro-Communications"
+   }
+  ]
+ }
+]
